@@ -76,6 +76,7 @@ header nav .cta{background:var(--gold);color:var(--g);font-weight:700;opacity:1;
 .app .lead{font-size:18px;color:var(--sub);margin:14px 0 20px}
 .app ul.pts{margin:0 0 26px;padding:0;list-style:none;display:grid;gap:10px}
 .app ul.pts li{padding-left:30px;position:relative}
+.bigic{width:min(200px,50%);border-radius:44px;box-shadow:0 10px 30px #0002;background:#fff;margin:40px auto}
 .price1{font-size:14px;font-weight:700;color:var(--g2);margin:14px 0 0}
 .app ul.pts li::before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:50%;background:var(--g2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10l3.5 3.5L15 7' fill='none' stroke='white' stroke-width='2.4'/%3E%3C/svg%3E")}
 .app .note{font-size:13px;color:var(--sub);margin-top:14px}
@@ -159,7 +160,7 @@ footer .links a{padding:0 2px}
 <section class="hero" id="top"><div class="wrap">
 <div>
 <h1>찾고, 적고, 정리하는 일을<br><em>앱 하나씩</em> 덜어 드립니다</h1>
-<p>입찰 공고 찾기, 거래처 방문 기록, 흩어진 자산 정리, 외국인 여행 안내, 사업에 쓸 공공데이터까지. 곳간링크가 직접 만들고 매일 고치는 앱 다섯 개입니다.</p>
+<p>입찰 공고 찾기, 거래처 방문 기록, 흩어진 자산 정리, 외국인 여행 안내, 사업에 쓸 시장 소식까지. 곳간링크가 직접 만들고 매일 고치는 앱 다섯 개입니다.</p>
 <div class="btns"><a class="btn y" href="#apps">앱 둘러보기</a><a class="btn o" href="#contact">도입·제휴 문의</a></div>
 <ul class="facts"><li>웹에서 바로 사용</li><li>입찰AI Google Play 출시</li><li>개인정보처리방침 공개</li></ul>
 </div>
@@ -175,7 +176,7 @@ footer .links a{padding:0 2px}
 <li><a href="apps/note.html"><img class="ic" src="shots/i-note.png" alt="" width="56" height="56">업무노트<small>방문·거래처 기록</small></a></li>
 <li><a href="apps/asset.html"><img class="ic" src="shots/i-asset.png" alt="" width="56" height="56">자산을 한눈에<small>예금·주식·코인</small></a></li>
 <li><a href="apps/near.html"><img class="ic" src="shots/i-near.png" alt="" width="56" height="56">Korea Near Me<small>외국인 여행 지도</small></a></li>
-<li><a href="apps/data.html"><img class="ic" src="shots/i-data.png" alt="" width="56" height="56">곳간링크 데이터<small>공공데이터 레이더</small></a></li>
+<li><a href="apps/data.html"><img class="ic" src="shots/i-data.png" alt="" width="56" height="56">곳간링크 데이터<small>사업 소식 레이더</small></a></li>
 </ul></nav>
 
 <main id="apps">
@@ -184,7 +185,7 @@ footer .links a{padding:0 2px}
 <div class="tag"><img src="shots/i-bid.png" alt="">공공입찰AI · 사업자용</div>
 <h2><a class="dl" href="apps/bid.html">나라장터 공고, 우리 회사에 맞는 것만 받아 보세요</a></h2>
 <p class="lead">수백 건의 공고를 일일이 열어 보지 않아도 됩니다. 관심키워드와 지역·면허에 맞는 공고를 모아 보여 주고, 예상 경쟁과 AI 제안 투찰가를 미리 알려 드립니다.</p>
-<ul class="pts"><li>관심키워드·지역·면허에 맞는 공고만 모아 보기</li><li>예상 경쟁과 AI 제안 투찰가 확인</li><li>새 공고 휴대폰 알림 (개찰 결과 알림은 곧 제공 예정)</li></ul>
+<ul class="pts"><li>관심키워드·지역·면허에 맞는 공고만 모아 보기</li><li>예상 경쟁과 AI 예상 투찰가 확인</li><li>새 공고·투찰 마감·개찰 결과 휴대폰 알림</li></ul>
 <div class="btns"><a class="btn gr" href="https://play.google.com/store/apps/details?id=kr.gotganlink.bid">Google Play에서 받기</a><a class="btn ln" href="https://bid.gotganlink.com/">웹에서 시작하기</a><a class="btn ln" href="apps/bid.html">자세히 보기 →</a></div>
 <p class="price1">무료: 공고 검색·개찰결과, AI 하루 1회 · 유료: AI 이용권(Google Play 앱에서 구매, 판매 시작 시 안내)</p>
 <p class="note"><a href="https://bid.gotganlink.com/privacy.html">개인정보처리방침</a></p>
@@ -232,14 +233,14 @@ footer .links a{padding:0 2px}
 
 <section class="app" id="data"><div class="wrap">
 <div class="txt">
-<div class="tag"><img src="shots/i-data.png" alt="">곳간링크 데이터 · 공공데이터</div>
-<h2><a class="dl" href="apps/data.html">사업과 영업에 쓸 공공데이터만 골라서</a></h2>
-<p class="lead">개업·폐업, 수입 원가, 축제·행사처럼 매출과 바로 이어지는 공공데이터 소식을 모아 알려 드립니다.</p>
+<div class="tag"><img src="shots/i-data.png" alt="">곳간링크 데이터 · 사업 소식</div>
+<h2><a class="dl" href="apps/data.html">사업과 영업에 쓸 소식만 골라서</a></h2>
+<p class="lead">개업·폐업, 수입 원가, 축제·행사처럼 매출과 바로 이어지는 시장 소식을 모아 알려 드립니다.</p>
 <ul class="pts"><li>수입 원가 변화</li><li>지역 축제·행사 일정</li><li>새로 연 가게와 문 닫은 가게</li></ul>
 <p class="price1">준비 중 · 처음 4주는 무료로 운영할 계획</p>
 <div class="btns"><span class="btn off">곧 열립니다</span><a class="btn ln" href="apps/data.html">자세히 보기 →</a></div>
 </div>
-<a class="stage" href="apps/data.html" aria-label="자세히 보기" data-bg="img/data.webp" style="background:#173b28 center/cover"><div class="ph"><img src="shots/data.jpg" alt="곳간링크 데이터 홈 화면" width="540" height="960" loading="lazy"></div></a>
+<a class="stage" href="apps/data.html" aria-label="자세히 보기"><img class="bigic" src="shots/i-data.png" alt="곳간링크 데이터 아이콘" width="256" height="256" loading="lazy"></a>
 </div></section>
 </main>
 
@@ -254,7 +255,7 @@ footer .links a{padding:0 2px}
 <div class="tgrid">
 <div><b>개인정보처리방침 공개</b><span>공공입찰AI, 자산을 한눈에, Korea Near Me는 처리방침을 공개했습니다. 업무노트는 공개 준비 중입니다.</span></div>
 <div><b>언제든 계정 삭제</b><span>앱 안에서, 또는 <a href="delete-account.html">삭제 안내</a>로 요청하세요.</span></div>
-<div><b>공식 공공데이터 사용</b><span>나라장터·공공데이터포털 등 공개된 출처를 씁니다.</span></div>
+<div><b>공개된 공식 자료 사용</b><span>나라장터처럼 공개된 공식 출처의 자료를 씁니다.</span></div>
 <div><b>사업자 정보 공개</b><span>등록번호와 통신판매업 신고번호를 아래에 밝힙니다.</span></div>
 </div>
 </div>
