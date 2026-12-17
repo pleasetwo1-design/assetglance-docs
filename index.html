@@ -56,7 +56,7 @@ header nav .cta{background:var(--gold);color:var(--g);font-weight:700;opacity:1;
 .row a{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;padding:10px 4px;border-radius:14px;text-align:center;font-size:14px;font-weight:700}
 .row a:hover{background:var(--bg)}
 .row small{display:block;font-weight:400;color:var(--sub);font-size:13px}
-.ic{width:56px;height:56px;border-radius:15px;box-shadow:0 2px 6px #0002}
+.ic{width:56px;height:56px;border-radius:15px;box-shadow:0 2px 6px #0002;background:#fff}
 .ic.t{display:grid;place-items:center;background:#2b5ea7;color:#fff;font-weight:800;font-size:22px}
 
 .app{padding:72px 0;border-bottom:1px solid var(--line)}
@@ -64,7 +64,7 @@ header nav .cta{background:var(--gold);color:var(--g);font-weight:700;opacity:1;
 .app .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
 .app:nth-of-type(even) .txt{order:2}
 .tag{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--g2);font-size:15px;margin-bottom:14px}
-.tag img{width:40px;height:40px;border-radius:11px}
+.tag img{width:40px;height:40px;border-radius:11px;box-shadow:0 1px 4px #0002;background:#fff}
 .app h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
 .app .lead{font-size:18px;color:var(--sub);margin:14px 0 20px}
 .app ul.pts{margin:0 0 26px;padding:0;list-style:none;display:grid;gap:10px}
@@ -155,7 +155,7 @@ footer .cp{color:#8fa597;font-size:13px;margin:0}
 <li><a href="#note"><img class="ic" src="shots/i-note.png" alt="" width="56" height="56">업무노트<small>방문·거래처 기록</small></a></li>
 <li><a href="#asset"><img class="ic" src="shots/i-asset.png" alt="" width="56" height="56">자산을 한눈에<small>예금·주식·코인</small></a></li>
 <li><a href="#near"><img class="ic" src="shots/i-near.png" alt="" width="56" height="56">Korea Near Me<small>외국인 여행 지도</small></a></li>
-<li><a href="#data"><span class="ic t">D</span>곳간링크 데이터<small>공공데이터 레이더</small></a></li>
+<li><a href="#data"><img class="ic" src="shots/i-data.png" alt="" width="56" height="56">곳간링크 데이터<small>공공데이터 레이더</small></a></li>
 </ul></nav>
 
 <main id="apps">
@@ -208,7 +208,7 @@ footer .cp{color:#8fa597;font-size:13px;margin:0}
 
 <section class="app" id="data"><div class="wrap">
 <div class="txt">
-<div class="tag"><span class="ic t" style="width:40px;height:40px;font-size:17px;border-radius:11px">D</span>곳간링크 데이터 · 공공데이터</div>
+<div class="tag"><img src="shots/i-data.png" alt="">곳간링크 데이터 · 공공데이터</div>
 <h2>장사와 영업에 쓸 공공데이터만 골라서</h2>
 <p class="lead">수입 원가, 축제·행사, 노후 아파트 보수처럼 매출과 바로 이어지는 공공데이터 소식을 모아 알려 드립니다.</p>
 <ul class="pts"><li>수입 원가 변화</li><li>지역 축제·행사 일정</li><li>노후 아파트 보수 수요</li></ul>
