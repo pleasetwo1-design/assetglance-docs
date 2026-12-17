@@ -8,147 +8,252 @@
 <meta property="og:title" content="곳간링크">
 <meta property="og:description" content="일과 생활에 바로 쓰는 앱 모음 — 산지프레시(곳간링크)">
 <meta property="og:url" content="https://gotganlink.com/">
+<meta property="og:image" content="https://gotganlink.com/img/apps.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <style>
-:root{--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--green:#166534;--green-bg:#f0fdf4;--card:#fff;--bg:#f8faf8}
-*{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
-a{color:var(--green)}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-header{background:#fff;border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.brand{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
-.brand span{color:var(--green)}
-nav a{margin-left:18px;font-size:15px;color:var(--sub);text-decoration:none}
-nav a:hover{color:var(--green)}
-.hero{padding:56px 0 36px}
-.hero h1{font-size:32px;line-height:1.3;margin:0 0 12px}
-.hero p{font-size:17px;color:var(--sub);margin:0;max-width:620px}
-h2{font-size:22px;margin:40px 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
-.card .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--green);background:var(--green-bg);border-radius:999px;padding:2px 10px;margin-bottom:10px;align-self:flex-start}
-.card h3{margin:0 0 6px;font-size:18px}
-.card p{margin:0 0 14px;font-size:15px;color:#374151;flex:1}
-.links{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.btn{display:inline-block;font-size:14px;font-weight:700;padding:9px 14px;border-radius:10px;text-decoration:none;min-height:40px}
-.btn.main{background:var(--green);color:#fff}
-.btn.ghost{border:1px solid var(--line);color:var(--ink);background:#fff}
-.btn.off{background:#f3f4f6;color:var(--sub);cursor:default}
-.small{font-size:13px;color:var(--sub)}
-.small a{color:var(--sub)}
-.info{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;font-size:15px}
-.info dl{display:grid;grid-template-columns:150px 1fr;gap:6px 12px;margin:0}
-.info dt{color:var(--sub)}
-.info dd{margin:0}
-footer{margin-top:48px;border-top:1px solid var(--line);background:#fff}
-footer .wrap{padding:20px;font-size:13px;color:var(--sub)}
-footer a{color:var(--sub);margin-right:14px}
-.pic{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px;display:block;border:1px solid var(--line)}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
-.sec-pic{margin:0 0 18px}
-.wide{aspect-ratio:21/8}
-@media (max-width:560px){.wide{aspect-ratio:3/2}}
-.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:center}
-@media (max-width:760px){.hero,.duo{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:560px){.hero h1{font-size:26px}nav a{margin-left:12px;font-size:14px}.info dl{grid-template-columns:1fr}.info dt{margin-top:8px}}
+:root{--g:#12452b;--g2:#1d6b43;--bg:#f7f3ea;--ink:#16231b;--sub:#5d6a61;--gold:#e0a526;--line:#e4ddcc;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.02em}
+
+header{position:sticky;top:0;z-index:9;background:var(--g);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{font-weight:800;font-size:21px;text-decoration:none}
+.brand b{color:var(--gold)}
+header nav{display:flex;gap:4px;align-items:center}
+header nav a{text-decoration:none;font-size:15px;padding:10px;border-radius:8px;opacity:.9}
+header nav a:hover{background:#ffffff1a}
+header nav .cta{background:var(--gold);color:var(--g);font-weight:700;opacity:1;padding:9px 14px}
+
+.hero{background:var(--g);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:center;padding-top:56px;padding-bottom:0}
+.hero h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{font-size:18px;opacity:.88;margin:18px 0 28px;max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.y{background:var(--gold);color:var(--g)}
+.btn.o{border:1.5px solid #ffffff66;color:#fff}
+.btn.gr{background:var(--g2);color:#fff}
+.btn.ln{border:1.5px solid var(--line);background:#fff;color:var(--ink)}
+.btn.off{background:#ece6d8;color:var(--sub)}
+.hero .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:30px 0 48px;padding:0;list-style:none;font-size:14px;opacity:.85}
+.hero .facts li::before{content:"✓ ";color:var(--gold);font-weight:800}
+.phones{position:relative;height:520px}
+.ph{position:absolute;bottom:-40px;width:clamp(150px,18vw,220px);border-radius:30px;background:#0b1f14;padding:8px;box-shadow:0 24px 50px #0006}
+.ph img{width:100%;height:auto;border-radius:23px;background:#fff}
+.ph.a{left:4%;bottom:-70px;transform:rotate(-6deg)}
+.ph.b{left:50%;transform:translateX(-50%);bottom:-10px;z-index:2}
+.ph.c{right:4%;bottom:-70px;transform:rotate(6deg)}
+
+.row{background:#fff;border-bottom:1px solid var(--line)}
+.row ul{list-style:none;margin:0 auto;padding:18px 20px;max-width:1160px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.row a{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;padding:10px 4px;border-radius:14px;text-align:center;font-size:14px;font-weight:700}
+.row a:hover{background:var(--bg)}
+.row small{display:block;font-weight:400;color:var(--sub);font-size:13px}
+.ic{width:56px;height:56px;border-radius:15px;box-shadow:0 2px 6px #0002}
+.ic.t{display:grid;place-items:center;background:#2b5ea7;color:#fff;font-weight:800;font-size:22px}
+
+.app{padding:72px 0;border-bottom:1px solid var(--line)}
+.app:nth-of-type(even){background:#fff}
+.app .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.app:nth-of-type(even) .txt{order:2}
+.tag{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--g2);font-size:15px;margin-bottom:14px}
+.tag img{width:40px;height:40px;border-radius:11px}
+.app h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+.app .lead{font-size:18px;color:var(--sub);margin:14px 0 20px}
+.app ul.pts{margin:0 0 26px;padding:0;list-style:none;display:grid;gap:10px}
+.app ul.pts li{padding-left:30px;position:relative}
+.app ul.pts li::before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:50%;background:var(--g2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10l3.5 3.5L15 7' fill='none' stroke='white' stroke-width='2.4'/%3E%3C/svg%3E")}
+.app .note{font-size:13px;color:var(--sub);margin-top:14px}
+.app .note a{color:var(--sub)}
+.stage{background:var(--bg);border-radius:28px;padding:36px 0;display:grid;place-items:center}
+.app:nth-of-type(odd) .stage{background:#e9e2d2}
+.stage .ph{position:static;width:min(260px,62%);transform:none}
+
+.band{position:relative;color:#fff;background:var(--g) center/cover no-repeat}
+.band::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d2e1ef2 0%,#0d2e1ecc 55%,#0d2e1e40 100%)}
+.band .wrap{position:relative;padding:80px 20px;max-width:1160px}
+.band h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;max-width:16em}
+.band p{font-size:18px;opacity:.9;max-width:32em;margin:16px 0 0}
+
+.trust{padding:72px 0}
+.trust .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.trust h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;margin-bottom:24px}
+.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tgrid div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.tgrid b{display:block;font-size:17px;margin-bottom:4px}
+.tgrid span{font-size:14px;color:var(--sub)}
+.trust .pic{border-radius:24px;aspect-ratio:4/3;object-fit:cover;width:100%}
+
+.contact{background:var(--gold);color:var(--g)}
+.contact .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;padding:44px 20px}
+.contact h2{font-size:clamp(24px,3vw,32px);font-weight:800}
+.contact p{margin:6px 0 0}
+.contact .btn{background:var(--g);color:#fff}
+
+footer{background:#0d2e1e;color:#c9d6cd;font-size:14px}
+footer .wrap{padding:40px 20px 48px}
+footer .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-bottom:22px}
+footer .brand{color:#fff}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer .links a{text-decoration:none;color:#fff}
+footer dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:6px 24px;margin:0 0 20px}
+footer dl div{display:flex;gap:10px}
+footer dt{color:#8fa597;flex:none}
+footer dd{margin:0}
+footer .cp{color:#8fa597;font-size:13px;margin:0}
+
+@media (max-width:860px){
+ .hero .wrap,.app .wrap,.trust .wrap{grid-template-columns:minmax(0,1fr)}
+ .app:nth-of-type(even) .txt{order:0}
+ .phones{height:380px}
+ .ph{width:150px}
+ .app{padding:52px 0}
+ header nav a:not(.cta){display:none}
+}
+@media (max-width:560px){
+ .row ul{grid-template-columns:repeat(5,minmax(0,1fr));padding:14px 8px;gap:2px}
+ .row small{display:none}
+ .row a{font-size:12px;padding:8px 2px}
+ .ic{width:46px;height:46px}
+ .phones{height:330px}
+ .ph{width:132px;border-radius:24px;padding:6px}
+ .ph img{border-radius:19px}
+ .tgrid{grid-template-columns:minmax(0,1fr)}
+ .hero p,.app .lead,.band p{font-size:17px}
+}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-<a class="brand" href="/">곳간<span>링크</span></a>
-<nav><a href="#apps">앱</a><a href="#company">회사 정보</a><a href="#contact">문의</a></nav>
+<a class="brand" href="#top">곳간<b>링크</b></a>
+<nav><a href="#apps">앱</a><a href="#trust">개인정보 보호</a><a href="#company">회사 정보</a><a class="cta" href="#contact">문의하기</a></nav>
 </div></header>
 
-<main class="wrap">
-<section class="hero">
+<section class="hero" id="top"><div class="wrap">
 <div>
-<h1>일과 생활에 바로 쓰는 앱,<br>곳간링크</h1>
-<p>곳간에 필요한 것을 채워 두듯, 매일 쓰는 정보를 한곳에 모았습니다. 공공입찰부터 영업 기록, 자산 정리, 여행자 안내, 공공데이터 알림까지 산지프레시가 직접 만들고 운영합니다.</p>
+<h1>찾고, 적고, 정리하는 일을<br><em>앱 하나씩</em> 덜어 드립니다</h1>
+<p>입찰 공고 찾기, 거래처 방문 기록, 흩어진 자산 정리, 외국인 여행 안내, 장사에 쓸 공공데이터까지. 곳간링크가 직접 만들고 매일 고치는 앱 다섯 개입니다.</p>
+<div class="btns"><a class="btn y" href="#apps">앱 둘러보기</a><a class="btn o" href="#contact">도입·제휴 문의</a></div>
+<ul class="facts"><li>웹에서 바로 사용</li><li>Google Play 출시 준비 중</li><li>앱마다 개인정보처리방침 공개</li></ul>
 </div>
-<img class="pic" src="img/hero.jpg" alt="한옥 곳간이 디지털 허브처럼 빛나며 문서·차트·지도 아이콘과 이어진 그림" width="1536" height="1024">
-</section>
+<div class="phones" aria-hidden="true">
+<div class="ph a"><img src="shots/asset.jpg" alt=""></div>
+<div class="ph b"><img src="shots/bid.jpg" alt=""></div>
+<div class="ph c"><img src="shots/near.jpg" alt=""></div>
+</div>
+</div></section>
 
-<section id="apps">
-<h2>곳간링크 앱</h2>
-<img class="pic sec-pic wide" src="img/apps.jpg" alt="나무 책상 위에 떠 있는 곳간링크 앱 화면 네 개" width="1536" height="1024" loading="lazy">
-<div class="grid">
+<nav class="row" aria-label="앱 바로가기"><ul>
+<li><a href="#bid"><img class="ic" src="shots/i-bid.png" alt="" width="56" height="56">공공입찰AI<small>맞는 입찰만</small></a></li>
+<li><a href="#note"><img class="ic" src="shots/i-note.png" alt="" width="56" height="56">영업노트<small>방문·거래처 기록</small></a></li>
+<li><a href="#asset"><img class="ic" src="shots/i-asset.png" alt="" width="56" height="56">자산을 한눈에<small>예금·주식·코인</small></a></li>
+<li><a href="#near"><img class="ic" src="shots/i-near.png" alt="" width="56" height="56">Korea Near Me<small>외국인 여행 지도</small></a></li>
+<li><a href="#data"><span class="ic t">D</span>곳간링크 데이터<small>공공데이터 레이더</small></a></li>
+</ul></nav>
 
-<article class="card">
-<span class="tag">사업자용</span>
-<h3>공공입찰AI</h3>
-<p>나라장터 공고를 AI가 읽고 우리 회사에 맞는 입찰만 골라 알려 줍니다. 공고 요약과 마감 알림도 함께 받아 보세요.</p>
-<div class="links">
-<a class="btn main" href="https://bid.gotganlink.com/">웹에서 열기</a>
-<a class="small" href="https://bid.gotganlink.com/privacy.html">개인정보처리방침</a>
+<main id="apps">
+<section class="app" id="bid"><div class="wrap">
+<div class="txt">
+<div class="tag"><img src="shots/i-bid.png" alt="">공공입찰AI · 사업자용</div>
+<h2>나라장터 공고, 우리 회사에 맞는 것만 받아 보세요</h2>
+<p class="lead">수백 건의 공고를 일일이 열어 보지 않아도 됩니다. AI가 공고를 읽고 조건에 맞는 입찰만 골라 요약해 드립니다.</p>
+<ul class="pts"><li>업종·지역·금액 조건에 맞는 공고만 추천</li><li>긴 공고문을 핵심만 요약</li><li>마감이 다가오면 알림</li></ul>
+<div class="btns"><a class="btn gr" href="https://bid.gotganlink.com/">웹에서 시작하기</a></div>
+<p class="note"><a href="https://bid.gotganlink.com/privacy.html">개인정보처리방침</a></p>
 </div>
-</article>
+<div class="stage"><div class="ph"><img src="shots/bid.jpg" alt="공공입찰AI 대시보드 화면" width="540" height="960" loading="lazy"></div></div>
+</div></section>
 
-<article class="card">
-<span class="tag">영업·현장</span>
-<h3>영업노트</h3>
-<p>거래처, 방문 기록, 해야 할 일을 휴대폰 하나로 정리하는 영업 수첩입니다. 다음에 누구를 찾아가야 할지 한눈에 보입니다.</p>
-<div class="links">
-<a class="btn main" href="https://note.gotganlink.com/">웹에서 열기</a>
+<section class="app" id="note"><div class="wrap">
+<div class="txt">
+<div class="tag"><img src="shots/i-note.png" alt="">영업노트 · 영업·현장</div>
+<h2>다음에 누구를 찾아갈지, 휴대폰이 기억합니다</h2>
+<p class="lead">거래처, 방문 기록, 해야 할 일을 한곳에 적어 두는 영업 수첩입니다. 현장에서 바로 적고 사무실에서 이어 봅니다.</p>
+<ul class="pts"><li>거래처별 방문 기록을 한 화면에</li><li>해야 할 일과 다음 방문 정리</li><li>휴대폰과 PC에서 같은 기록</li></ul>
+<div class="btns"><a class="btn gr" href="https://note.gotganlink.com/">웹에서 시작하기</a></div>
 </div>
-</article>
+<div class="stage"><div class="ph"><img src="shots/note.jpg" alt="영업노트 거래처 목록 화면(예시 데이터)" width="540" height="1169" loading="lazy"></div></div>
+</div></section>
 
-<article class="card">
-<span class="tag">개인 자산</span>
-<h3>자산을 한눈에</h3>
-<p>흩어진 예금, 주식, 코인을 한곳에 정리하고 AI가 현황을 쉽게 풀어 알려 줍니다.</p>
-<div class="links">
-<a class="btn main" href="https://asset.gotganlink.com/">웹에서 열기</a>
-<a class="small" href="privacy.html">개인정보처리방침</a>
-<a class="small" href="delete-account.html">계정 삭제</a>
+<section class="app" id="asset"><div class="wrap">
+<div class="txt">
+<div class="tag"><img src="shots/i-asset.png" alt="">자산을 한눈에 · 개인 자산</div>
+<h2>흩어진 예금·주식·코인을 한 장에</h2>
+<p class="lead">여러 곳에 나뉜 자산을 한곳에 모아 보고, AI가 지금 상황을 쉬운 말로 풀어 드립니다.</p>
+<ul class="pts"><li>예금, 주식, 코인을 한 화면에서</li><li>AI가 자산 현황을 쉽게 설명</li><li>원할 때 계정과 데이터 삭제</li></ul>
+<div class="btns"><a class="btn gr" href="https://asset.gotganlink.com/">웹에서 시작하기</a></div>
+<p class="note"><a href="privacy.html">개인정보처리방침</a> · <a href="delete-account.html">계정 삭제</a></p>
 </div>
-</article>
+<div class="stage"><div class="ph"><img src="shots/asset.jpg" alt="자산을 한눈에 포트폴리오 화면" width="540" height="1169" loading="lazy"></div></div>
+</div></section>
 
-<article class="card">
-<span class="tag">외국인 여행자</span>
-<h3>Korea Near Me</h3>
-<p>한국을 여행하는 외국인을 위해 주변 와이파이, 화장실, 병원, 약국, 숙소를 10개 언어 지도로 보여 주고 112·119·1330 긴급 전화를 바로 연결합니다.</p>
-<div class="links">
-<a class="btn main" href="https://near.gotganlink.com/">웹에서 열기</a>
-<a class="small" href="https://near.gotganlink.com/privacy.html">Privacy</a>
+<section class="app" id="near"><div class="wrap">
+<div class="txt">
+<div class="tag"><img src="shots/i-near.png" alt="">Korea Near Me · 외국인 여행자</div>
+<h2>한국 여행 중 필요한 곳, 10개 언어 지도로</h2>
+<p class="lead">주변 무료 와이파이, 화장실, 병원, 약국, 숙소를 지도에서 바로 찾고, 급할 때는 112·119·1330에 한 번에 전화합니다.</p>
+<ul class="pts"><li>10개 언어 지원</li><li>와이파이·화장실·병원·약국·숙소 지도</li><li>112·119·1330 긴급 전화 바로 연결</li></ul>
+<div class="btns"><a class="btn gr" href="https://near.gotganlink.com/">Open on the web</a></div>
+<p class="note"><a href="https://near.gotganlink.com/privacy.html">Privacy</a></p>
 </div>
-</article>
+<div class="stage"><div class="ph"><img src="shots/near.jpg" alt="Korea Near Me 와이파이 지도 화면" width="540" height="960" loading="lazy"></div></div>
+</div></section>
 
-<article class="card">
-<span class="tag">공공데이터</span>
-<h3>곳간링크 데이터</h3>
-<p>수입 원가, 축제·행사, 노후 아파트 보수처럼 장사와 영업에 쓸 만한 공공데이터 소식을 골라 알려 주는 레이더입니다.</p>
-<div class="links">
-<span class="btn off">곧 열립니다</span>
+<section class="app" id="data"><div class="wrap">
+<div class="txt">
+<div class="tag"><span class="ic t" style="width:40px;height:40px;font-size:17px;border-radius:11px">D</span>곳간링크 데이터 · 공공데이터</div>
+<h2>장사와 영업에 쓸 공공데이터만 골라서</h2>
+<p class="lead">수입 원가, 축제·행사, 노후 아파트 보수처럼 매출과 바로 이어지는 공공데이터 소식을 모아 알려 드립니다.</p>
+<ul class="pts"><li>수입 원가 변화</li><li>지역 축제·행사 일정</li><li>노후 아파트 보수 수요</li></ul>
+<div class="btns"><span class="btn off">곧 열립니다</span></div>
 </div>
-</article>
-
-</div>
-<img class="pic wide" style="margin-top:16px" src="img/data.jpg" alt="해질녘 도시 위로 공공데이터 점과 그래프가 떠오르는 그림" width="1536" height="1024" loading="lazy">
-<p class="small" style="margin-top:14px">플레이스토어 앱은 심사가 끝나는 대로 이곳에 설치 링크를 추가합니다.</p>
-</section>
-
-<section id="company">
-<h2>회사 정보</h2>
-<div class="duo">
-<div class="info">
-<dl>
-<dt>상호</dt><dd>산지프레시 (SANJI FRESH) · 브랜드 곳간링크</dd>
-<dt>대표자</dt><dd>양준모</dd>
-<dt>사업자등록번호</dt><dd>831-79-00598</dd>
-<dt>통신판매업 신고</dt><dd>제2026-서울강동-1206호</dd>
-<dt>소재지</dt><dd>서울특별시 강동구</dd>
-<dt>개인정보 보호책임자</dt><dd>양준모</dd>
-<dt id="contact">문의</dt><dd><a href="mailto:pleasetwo1@gmail.com">pleasetwo1@gmail.com</a></dd>
-</dl>
-</div>
-<img class="pic" src="img/trust.jpg" alt="방패와 자물쇠, 정리된 서류로 개인정보 보호를 나타낸 그림" width="1536" height="1024" loading="lazy">
-</div>
-</section>
+<div class="stage" style="background:url(img/data.jpg) center/cover"><div class="ph"><img src="shots/data.jpg" alt="곳간링크 데이터 홈 화면" width="540" height="960" loading="lazy"></div></div>
+</div></section>
 </main>
 
-<footer><div class="wrap">
-<a href="#apps">앱별 개인정보처리방침</a><a href="delete-account.html">계정·데이터 삭제 안내</a><a href="mailto:pleasetwo1@gmail.com">문의</a>
-<p style="margin:10px 0 0">© 2026 산지프레시 (SANJI FRESH). 곳간링크는 산지프레시의 앱 브랜드입니다. 앱마다 개인정보처리방침이 따로 있으며, 각 앱 화면에서도 볼 수 있습니다.</p>
+<section class="band" style="background-image:url(img/hero.jpg)"><div class="wrap">
+<h2>곳간에 필요한 것을 채워 두듯</h2>
+<p>매일 쓰는 정보를 한곳에 모아 두는 곳, 그래서 이름이 곳간링크입니다. 큰 회사의 기능 목록보다, 오늘 한 번 덜 찾아보게 만드는 일에 집중합니다.</p>
+</div></section>
+
+<section class="trust" id="trust"><div class="wrap">
+<div>
+<h2>믿고 맡기실 수 있도록</h2>
+<div class="tgrid">
+<div><b>앱마다 처리방침 공개</b><span>무엇을 왜 모으는지 앱별로 밝힙니다.</span></div>
+<div><b>언제든 계정 삭제</b><span>앱 안에서, 또는 <a href="delete-account.html">삭제 안내</a>로 요청하세요.</span></div>
+<div><b>공식 공공데이터 사용</b><span>나라장터·공공데이터포털 등 공개된 출처를 씁니다.</span></div>
+<div><b>사업자 정보 공개</b><span>등록번호와 통신판매업 신고번호를 아래에 밝힙니다.</span></div>
+</div>
+</div>
+<img class="pic" src="img/trust.jpg" alt="방패와 자물쇠, 정리된 서류로 개인정보 보호를 나타낸 그림" width="1536" height="1024" loading="lazy">
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<div><h2>도입, 제휴, 불편한 점 모두 들려주세요</h2><p>보내 주신 메일은 대표가 직접 읽고 답합니다. pleasetwo1@gmail.com</p></div>
+<a class="btn" href="mailto:pleasetwo1@gmail.com">메일 보내기</a>
+</div></section>
+
+<footer id="company"><div class="wrap">
+<div class="top"><a class="brand" href="#top">곳간<b>링크</b></a>
+<div class="links"><a href="#apps">앱별 개인정보처리방침</a><a href="delete-account.html">계정·데이터 삭제 안내</a><a href="mailto:pleasetwo1@gmail.com">문의</a></div></div>
+<dl>
+<div><dt>상호</dt><dd>산지프레시 (SANJI FRESH) · 브랜드 곳간링크</dd></div>
+<div><dt>대표자</dt><dd>양준모</dd></div>
+<div><dt>사업자등록번호</dt><dd>831-79-00598</dd></div>
+<div><dt>통신판매업 신고</dt><dd>제2026-서울강동-1206호</dd></div>
+<div><dt>소재지</dt><dd>서울특별시 강동구</dd></div>
+<div><dt>개인정보 보호책임자</dt><dd>양준모</dd></div>
+<div><dt>문의</dt><dd>pleasetwo1@gmail.com</dd></div>
+</dl>
+<p class="cp">© 2026 산지프레시 (SANJI FRESH). 곳간링크는 산지프레시의 앱 브랜드입니다. 앱마다 개인정보처리방침이 따로 있으며, 각 앱 화면에서도 볼 수 있습니다.</p>
 </div></footer>
 </body>
 </html>
