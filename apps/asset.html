@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>자산을 한눈에 · 곳간링크</title>
+<meta name="description" content="흩어진 예금·주식·코인을 한 화면에 모아 보고, AI가 자산 현황을 쉽게 설명해 주는 앱입니다.">
+<meta property="og:title" content="자산을 한눈에 · 곳간링크">
+<meta property="og:description" content="흩어진 예금·주식·코인을 한 화면에 모아 보고, AI가 자산 현황을 쉽게 설명해 주는 앱입니다.">
+<meta property="og:url" content="https://gotganlink.com/apps/asset.html">
+<meta property="og:image" content="https://gotganlink.com/img/apps.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--g:#12452b;--g2:#1d6b43;--bg:#f7f3ea;--ink:#16231b;--sub:#5d6a61;--gold:#e0a526;--line:#e4ddcc;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.02em}
+
+header{position:sticky;top:0;z-index:9;background:var(--g);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{font-weight:800;font-size:21px;text-decoration:none}
+.brand b{color:var(--gold)}
+header nav{display:flex;gap:4px;align-items:center}
+header nav a{text-decoration:none;font-size:15px;padding:10px;border-radius:8px;opacity:.9}
+header nav a:hover{background:#ffffff1a}
+header nav .cta{background:var(--gold);color:var(--g);font-weight:700;opacity:1;padding:9px 14px}
+
+.hero{background:var(--g);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:center;padding-top:56px;padding-bottom:0}
+.hero h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{font-size:18px;opacity:.88;margin:18px 0 28px;max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.y{background:var(--gold);color:var(--g)}
+.btn.o{border:1.5px solid #ffffff66;color:#fff}
+.btn.gr{background:var(--g2);color:#fff}
+.btn.ln{border:1.5px solid var(--line);background:#fff;color:var(--ink)}
+.btn.off{background:#ece6d8;color:var(--sub)}
+.hero .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:30px 0 48px;padding:0;list-style:none;font-size:14px;opacity:.85}
+.hero .facts li::before{content:"✓ ";color:var(--gold);font-weight:800}
+.phones{position:relative;height:520px}
+.ph{position:absolute;bottom:-40px;width:clamp(150px,18vw,220px);border-radius:30px;background:#0b1f14;padding:8px;box-shadow:0 24px 50px #0006}
+.ph img{width:100%;height:auto;border-radius:23px;background:#fff}
+.ph.a{left:4%;bottom:-70px;transform:rotate(-6deg)}
+.ph.b{left:50%;transform:translateX(-50%);bottom:-10px;z-index:2}
+.ph.c{right:4%;bottom:-70px;transform:rotate(6deg)}
+
+.row{background:#fff;border-bottom:1px solid var(--line)}
+.row ul{list-style:none;margin:0 auto;padding:18px 20px;max-width:1160px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.row a{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;padding:10px 4px;border-radius:14px;text-align:center;font-size:14px;font-weight:700}
+.row a:hover{background:var(--bg)}
+.row small{display:block;font-weight:400;color:var(--sub);font-size:13px}
+.ic{width:56px;height:56px;border-radius:15px;box-shadow:0 2px 6px #0002;background:#fff}
+.ic.t{display:grid;place-items:center;background:#2b5ea7;color:#fff;font-weight:800;font-size:22px}
+
+.app{padding:72px 0;border-bottom:1px solid var(--line)}
+.app:nth-of-type(even){background:#fff}
+.app .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.app:nth-of-type(even) .txt{order:2}
+.tag{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--g2);font-size:15px;margin-bottom:14px}
+.tag img{width:40px;height:40px;border-radius:11px;box-shadow:0 1px 4px #0002;background:#fff}
+.app h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+.app .lead{font-size:18px;color:var(--sub);margin:14px 0 20px}
+.app ul.pts{margin:0 0 26px;padding:0;list-style:none;display:grid;gap:10px}
+.app ul.pts li{padding-left:30px;position:relative}
+.app ul.pts li::before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:50%;background:var(--g2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10l3.5 3.5L15 7' fill='none' stroke='white' stroke-width='2.4'/%3E%3C/svg%3E")}
+.app .note{font-size:13px;color:var(--sub);margin-top:14px}
+.app .note a{color:var(--sub)}
+.stage{background:var(--bg);border-radius:28px;padding:36px 0;display:grid;place-items:center}
+.app:nth-of-type(odd) .stage{background:#e9e2d2}
+.stage .ph{position:static;width:min(260px,62%);transform:none}
+
+.band{position:relative;color:#fff;background:var(--g) center/cover no-repeat}
+.band::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d2e1ef2 0%,#0d2e1ecc 55%,#0d2e1e40 100%)}
+.band .wrap{position:relative;padding:80px 20px;max-width:1160px}
+.band h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;max-width:16em}
+.band p{font-size:18px;opacity:.9;max-width:32em;margin:16px 0 0}
+
+.trust{padding:72px 0}
+.trust .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.trust h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;margin-bottom:24px}
+.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tgrid div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.tgrid b{display:block;font-size:17px;margin-bottom:4px}
+.tgrid span{font-size:14px;color:var(--sub)}
+.trust .pic{border-radius:24px;aspect-ratio:4/3;object-fit:cover;width:100%}
+
+.contact{background:var(--gold);color:var(--g)}
+.contact .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;padding:44px 20px}
+.contact h2{font-size:clamp(24px,3vw,32px);font-weight:800}
+.contact p{margin:6px 0 0}
+.contact .btn{background:var(--g);color:#fff}
+
+footer{background:#0d2e1e;color:#c9d6cd;font-size:14px}
+footer .wrap{padding:40px 20px 48px}
+footer .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-bottom:22px}
+footer .brand{color:#fff}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer .links a{text-decoration:none;color:#fff}
+footer dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:6px 24px;margin:0 0 20px}
+footer dl div{display:flex;gap:10px}
+footer dt{color:#8fa597;flex:none}
+footer dd{margin:0}
+footer .cp{color:#8fa597;font-size:13px;margin:0}
+
+@media (max-width:860px){
+ .hero .wrap,.app .wrap,.trust .wrap{grid-template-columns:minmax(0,1fr)}
+ .app:nth-of-type(even) .txt{order:0}
+ .phones{height:380px}
+ .ph{width:150px}
+ .app{padding:52px 0}
+ header nav a:not(.cta){display:none}
+}
+@media (max-width:560px){
+ .row ul{grid-template-columns:repeat(5,minmax(0,1fr));padding:14px 8px;gap:2px}
+ .row small{display:none}
+ .row a{font-size:12px;padding:8px 2px}
+ .ic{width:46px;height:46px}
+ .phones{height:330px}
+ .ph{width:132px;border-radius:24px;padding:6px}
+ .ph img{border-radius:19px}
+ .tgrid{grid-template-columns:minmax(0,1fr)}
+ .hero p,.app .lead,.band p{font-size:17px}
+}
+
+.crumb{font-size:14px;margin:0 0 18px;opacity:.85}.crumb a{text-decoration:none}
+.dhero{background:var(--g);color:#fff}
+.dhero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:center;padding-top:40px;padding-bottom:48px}
+.dhero .icon{width:72px;height:72px;border-radius:20px;background:#fff;margin-bottom:16px;box-shadow:0 4px 14px #0004}
+.dhero h1{font-size:clamp(30px,4.6vw,48px);font-weight:800}
+.dhero .one{font-size:19px;opacity:.9;margin:14px 0 24px;max-width:32em}
+.dhero .pnote{font-size:13px;opacity:.75;margin:12px 0 0}
+.dhero .ph{position:static;width:min(250px,70%);margin:0 auto;transform:none}
+.soon{display:inline-block;background:var(--gold);color:var(--g);font-weight:800;font-size:13px;border-radius:999px;padding:3px 12px;margin-bottom:12px}
+.sec{padding:60px 0;border-bottom:1px solid var(--line)}
+.sec.w{background:#fff}
+.sec h2{font-size:clamp(26px,3.4vw,36px);font-weight:800;margin-bottom:22px}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.who div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;font-size:16px}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding:28px 0;border-top:1px solid var(--line)}
+.feat:first-of-type{border-top:0}
+.feat:nth-of-type(even) .ft{order:2}
+.feat h3{font-size:clamp(22px,2.6vw,28px);font-weight:800;margin:6px 0 10px}
+.feat .n{color:var(--g2);font-weight:800;font-size:15px}
+.feat p{font-size:17px;color:var(--sub);margin:0}
+.feat .stage{padding:28px 0}
+.feat.noimg{grid-template-columns:minmax(0,1fr)}
+.minis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-top:8px}
+.minis div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.minis b{display:block;font-size:18px;margin-bottom:6px}.minis span{color:var(--sub);font-size:15px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;counter-reset:s}
+ol.steps li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 18px 18px;counter-increment:s;font-size:16px}
+ol.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--g2);color:#fff;font-weight:800;margin-bottom:10px}
+.price{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;max-width:760px}
+.price table{width:100%;border-collapse:collapse;margin:12px 0}.price td,.price th{border-bottom:1px solid var(--line);padding:10px 6px;text-align:left}
+.price p{margin:8px 0 0;color:var(--sub);font-size:15px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:16px 0;font-size:17px;min-height:44px}
+details p{margin:0 0 16px;color:var(--sub)}
+.en{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.en h2{font-size:24px;margin-bottom:10px}
+.links2{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+@media (max-width:860px){.dhero .wrap,.feat{grid-template-columns:minmax(0,1fr)}.feat:nth-of-type(even) .ft{order:0}.dhero .ph{width:min(220px,62%)}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="../">곳간<b>링크</b></a>
+<nav><a href="../#apps">앱</a><a href="../#trust">개인정보 보호</a><a href="../#company">회사 정보</a><a class="cta" href="../#contact">문의하기</a></nav>
+</div></header>
+<section class="dhero"><div class="wrap">
+<div>
+<p class="crumb"><a href="../">홈</a> › <a href="../#apps">앱</a> › 자산을 한눈에</p>
+<img class="icon" src="../shots/i-asset.png" alt="" width="72" height="72">
+<h1>자산을 한눈에</h1>
+<p class="one">은행, 증권사, 거래소에 나뉜 자산을 한 장에 모아 보고, 지금 상황을 쉬운 말로 풀어 드립니다.</p>
+<div class="btns"><a class="btn y" href="https://asset.gotganlink.com/">웹에서 시작하기</a><a class="btn o" href="../#asset">홈으로</a></div>
+<p class="pnote">Google Play 앱은 출시 준비 중입니다. 화면의 이름과 숫자는 모두 예시입니다.</p>
+</div>
+<div class="ph"><img src="img/asset-1.jpg" alt="자산을 한눈에 첫 화면" width="480" height="1039"></div>
+</div></section>
+<main>
+<section class="sec"><div class="wrap"><h2>이런 분께 맞아요</h2><div class="who"><div>여러 은행·증권사·거래소에 자산이 흩어져 있는 분</div><div>매달 전체 자산이 얼마인지 한 번에 보고 싶은 분</div><div>내 자산 구성이 한쪽에 몰려 있지 않은지 궁금한 분</div></div></div></section>
+<section class="sec w"><div class="wrap"><h2>주요 기능</h2><div class="feat"><div class="ft"><span class="n">기능 1</span><h3>자산현황 한 장</h3><p>총 투자자산, 투자원금, 평가손익, 수익률을 한눈에 보고, 자산 유형별 비중을 도넛 그래프로 봅니다.</p></div><div class="stage"><div class="ph"><img src="img/asset-1.jpg" alt="자산을 한눈에 자산현황 한 장 화면" width="480" height="1039" loading="lazy"></div></div></div><div class="feat"><div class="ft"><span class="n">기능 2</span><h3>계좌 현황과 변동 추이</h3><p>금융사별 계좌를 펼쳐 보고, 자산과 수익률이 어떻게 변했는지 일별·주별·월별 그래프로 확인합니다.</p></div><div class="stage"><div class="ph"><img src="img/asset-2.jpg" alt="자산을 한눈에 계좌 현황과 변동 추이 화면" width="480" height="1039" loading="lazy"></div></div></div><div class="feat"><div class="ft"><span class="n">기능 3</span><h3>스크린샷 AI 등록 또는 직접 입력</h3><p>증권사·은행·토스·카카오페이 화면을 캡처해 올리면 AI가 읽어 자산으로 등록합니다(로그인 필요). 저장 전에 고칠 수 있고, 직접 입력도 됩니다.</p></div><div class="stage"><div class="ph"><img src="img/asset-3.jpg" alt="자산을 한눈에 스크린샷 AI 등록 또는 직접 입력 화면" width="480" height="1039" loading="lazy"></div></div></div><div class="feat"><div class="ft"><span class="n">기능 4</span><h3>자산분석</h3><p>내 자산분석은 지금 포트폴리오를 요약하고, AI 프리미엄 분석은 자산 배분, 집중도, 리스크, 리밸런싱 포인트를 정리합니다.</p></div><div class="stage"><div class="ph"><img src="img/asset-4.jpg" alt="자산을 한눈에 자산분석 화면" width="480" height="1039" loading="lazy"></div></div></div><div class="minis"><div><b>투자브리핑과 종목분석</b><span>AI가 오늘의 시장 흐름, 주요 이슈, 주목 섹터, 리스크를 요약합니다. 종목명이나 티커를 넣으면 기업 개요, 실적, 주가 흐름, 리스크를 정리해 줍니다.</span></div><div><b>현재가 갱신과 수익률 랭킹</b><span>주식 현재가를 불러와 평가금액을 갱신합니다. 랭킹은 AI 캡처로 등록한 자산의 수익률로 상위 7명을 보여 주며, 별명만 공개하고 보유 종목과 금액은 기본으로 숨깁니다.</span></div></div></div></section>
+<section class="sec"><div class="wrap"><h2>이렇게 써요</h2><ol class="steps"><li>로그인 없이 직접 입력으로 시작할 수 있습니다. 이 경우 자산 목록은 이 기기 브라우저에 저장됩니다.</li><li>구글이나 이메일로 로그인하면 스크린샷 AI 등록, 투자브리핑, AI 분석, 랭킹을 쓸 수 있습니다.</li><li>한 달에 한 번 자산을 업데이트하고 변동 추이를 확인합니다.</li></ol></div></section>
+<section class="sec"><div class="wrap"><h2>요금</h2><div class="price"><p style="margin:0;color:var(--ink);font-size:16px">무료로 쓸 수 있습니다. AI 기능(스크린샷 분석, 포트폴리오 분석, 종목분석, 투자브리핑)은 합쳐서 하루 30회까지 쓸 수 있습니다.</p></div></div></section>
+<section class="sec w"><div class="wrap"><h2>자주 묻는 질문</h2><details><summary>로그인 없이 쓸 수 있나요?</summary><p>네. 직접 입력, 자산현황, 기본 자산분석은 로그인 없이 됩니다. 스크린샷 AI 등록과 AI 분석, 랭킹 참여는 로그인이 필요합니다.</p></details><details><summary>투자 조언을 해 주나요?</summary><p>아니요. 분석과 브리핑은 참고 정보이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.</p></details><details><summary>랭킹에 내 정보가 보이나요?</summary><p>최대 5자의 별명과 수익률만 보이는 것이 기본입니다. 보유 종목, 계좌명, 상세 금액은 기본으로 공개하지 않습니다.</p></details><details><summary>탈퇴하면 데이터는 어떻게 되나요?</summary><p>설정의 서비스 탈퇴 및 데이터 삭제에서 계정과 데이터를 지울 수 있습니다. 자세한 내용은 계정 삭제 안내를 보세요.</p></details></div></section>
+
+<section class="sec"><div class="wrap"><h2>개인정보와 계정</h2><p style="color:var(--sub);margin:0">수집하는 정보와 보관 기간, 계정과 데이터 삭제 방법을 아래에서 확인할 수 있습니다.</p><div class="links2"><a class="btn ln" href="../privacy.html">개인정보처리방침</a><a class="btn ln" href="../delete-account.html">계정·데이터 삭제 안내</a><a class="btn ln" href="../">곳간링크 홈으로</a></div></div></section>
+</main>
+<section class="contact" id="contact"><div class="wrap">
+<div><h2>도입, 제휴, 불편한 점 모두 들려주세요</h2><p>보내 주신 메일은 대표가 직접 읽고 답합니다. pleasetwo1@gmail.com</p></div>
+<a class="btn" href="mailto:pleasetwo1@gmail.com">메일 보내기</a>
+</div></section>
+
+<footer id="company"><div class="wrap">
+<div class="top"><a class="brand" href="../">곳간<b>링크</b></a>
+<div class="links"><a href="../#apps">앱별 개인정보처리방침</a><a href="../delete-account.html">계정·데이터 삭제 안내</a><a href="mailto:pleasetwo1@gmail.com">문의</a></div></div>
+<dl>
+<div><dt>상호</dt><dd>산지프레시 (SANJI FRESH) · 브랜드 곳간링크</dd></div>
+<div><dt>대표자</dt><dd>양준모</dd></div>
+<div><dt>사업자등록번호</dt><dd>831-79-00598</dd></div>
+<div><dt>통신판매업 신고</dt><dd>제2026-서울강동-1206호</dd></div>
+<div><dt>소재지</dt><dd>서울특별시 강동구</dd></div>
+<div><dt>개인정보 보호책임자</dt><dd>양준모</dd></div>
+<div><dt>문의</dt><dd>pleasetwo1@gmail.com</dd></div>
+</dl>
+<p class="cp">© 2026 산지프레시 (SANJI FRESH). 곳간링크는 산지프레시의 앱 브랜드입니다. 앱마다 개인정보처리방침이 따로 있으며, 각 앱 화면에서도 볼 수 있습니다.</p>
+</div></footer>
+</body>
+</html>

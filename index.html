@@ -74,6 +74,8 @@ header nav .cta{background:var(--gold);color:var(--g);font-weight:700;opacity:1;
 .app .note a{color:var(--sub)}
 .stage{background:var(--bg);border-radius:28px;padding:36px 0;display:grid;place-items:center}
 .app:nth-of-type(odd) .stage{background:#e9e2d2}
+.app h2 a.dl{text-decoration:none}.app h2 a.dl:hover{text-decoration:underline;text-decoration-thickness:2px}
+a.stage{transition:transform .15s}a.stage:hover{transform:translateY(-3px)}
 .stage .ph{position:static;width:min(260px,62%);transform:none}
 
 .band{position:relative;color:#fff;background:var(--g) center/cover no-repeat}
@@ -151,70 +153,70 @@ footer .cp{color:#8fa597;font-size:13px;margin:0}
 </div></section>
 
 <nav class="row" aria-label="앱 바로가기"><ul>
-<li><a href="#bid"><img class="ic" src="shots/i-bid.png" alt="" width="56" height="56">공공입찰AI<small>맞는 입찰만</small></a></li>
-<li><a href="#note"><img class="ic" src="shots/i-note.png" alt="" width="56" height="56">업무노트<small>방문·거래처 기록</small></a></li>
-<li><a href="#asset"><img class="ic" src="shots/i-asset.png" alt="" width="56" height="56">자산을 한눈에<small>예금·주식·코인</small></a></li>
-<li><a href="#near"><img class="ic" src="shots/i-near.png" alt="" width="56" height="56">Korea Near Me<small>외국인 여행 지도</small></a></li>
-<li><a href="#data"><img class="ic" src="shots/i-data.png" alt="" width="56" height="56">곳간링크 데이터<small>공공데이터 레이더</small></a></li>
+<li><a href="apps/bid.html"><img class="ic" src="shots/i-bid.png" alt="" width="56" height="56">공공입찰AI<small>맞는 입찰만</small></a></li>
+<li><a href="apps/note.html"><img class="ic" src="shots/i-note.png" alt="" width="56" height="56">업무노트<small>방문·거래처 기록</small></a></li>
+<li><a href="apps/asset.html"><img class="ic" src="shots/i-asset.png" alt="" width="56" height="56">자산을 한눈에<small>예금·주식·코인</small></a></li>
+<li><a href="apps/near.html"><img class="ic" src="shots/i-near.png" alt="" width="56" height="56">Korea Near Me<small>외국인 여행 지도</small></a></li>
+<li><a href="apps/data.html"><img class="ic" src="shots/i-data.png" alt="" width="56" height="56">곳간링크 데이터<small>공공데이터 레이더</small></a></li>
 </ul></nav>
 
 <main id="apps">
 <section class="app" id="bid"><div class="wrap">
 <div class="txt">
 <div class="tag"><img src="shots/i-bid.png" alt="">공공입찰AI · 사업자용</div>
-<h2>나라장터 공고, 우리 회사에 맞는 것만 받아 보세요</h2>
+<h2><a class="dl" href="apps/bid.html">나라장터 공고, 우리 회사에 맞는 것만 받아 보세요</a></h2>
 <p class="lead">수백 건의 공고를 일일이 열어 보지 않아도 됩니다. AI가 공고를 읽고 조건에 맞는 입찰만 골라 요약해 드립니다.</p>
-<ul class="pts"><li>업종·지역·금액 조건에 맞는 공고만 추천</li><li>긴 공고문을 핵심만 요약</li><li>마감이 다가오면 알림</li></ul>
-<div class="btns"><a class="btn gr" href="https://bid.gotganlink.com/">웹에서 시작하기</a></div>
+<ul class="pts"><li>관심키워드·지역·면허에 맞는 공고만 모아 보기</li><li>예상 경쟁과 AI 제안 투찰가 확인</li><li>새 공고·개찰 결과 휴대폰 알림</li></ul>
+<div class="btns"><a class="btn gr" href="https://bid.gotganlink.com/">웹에서 시작하기</a><a class="btn ln" href="apps/bid.html">자세히 보기 →</a></div>
 <p class="note"><a href="https://bid.gotganlink.com/privacy.html">개인정보처리방침</a></p>
 </div>
-<div class="stage"><div class="ph"><img src="shots/bid.jpg" alt="공공입찰AI 대시보드 화면(예시 공고)" width="540" height="1169" loading="lazy"></div></div>
+<a class="stage" href="apps/bid.html" aria-label="자세히 보기"><div class="ph"><img src="shots/bid.jpg" alt="공공입찰AI 대시보드 화면(예시 공고)" width="540" height="1169" loading="lazy"></div></a>
 </div></section>
 
 <section class="app" id="note"><div class="wrap">
 <div class="txt">
 <div class="tag"><img src="shots/i-note.png" alt="">업무노트 · 영업·현장</div>
-<h2>다음에 누구를 찾아갈지, 휴대폰이 기억합니다</h2>
+<h2><a class="dl" href="apps/note.html">다음에 누구를 찾아갈지, 휴대폰이 기억합니다</a></h2>
 <p class="lead">거래처, 방문 기록, 해야 할 일을 한곳에 적어 두는 영업 수첩입니다. 현장에서 바로 적고 사무실에서 이어 봅니다.</p>
 <ul class="pts"><li>거래처별 방문 기록을 한 화면에</li><li>해야 할 일과 다음 방문 정리</li><li>휴대폰과 PC에서 같은 기록</li></ul>
-<div class="btns"><a class="btn gr" href="https://note.gotganlink.com/">웹에서 시작하기</a></div>
+<div class="btns"><a class="btn gr" href="https://note.gotganlink.com/">웹에서 시작하기</a><a class="btn ln" href="apps/note.html">자세히 보기 →</a></div>
 </div>
-<div class="stage"><div class="ph"><img src="shots/note.jpg" alt="업무노트 거래처 목록 화면(예시 데이터)" width="540" height="1169" loading="lazy"></div></div>
+<a class="stage" href="apps/note.html" aria-label="자세히 보기"><div class="ph"><img src="shots/note.jpg" alt="업무노트 거래처 목록 화면(예시 데이터)" width="540" height="1169" loading="lazy"></div></a>
 </div></section>
 
 <section class="app" id="asset"><div class="wrap">
 <div class="txt">
 <div class="tag"><img src="shots/i-asset.png" alt="">자산을 한눈에 · 개인 자산</div>
-<h2>흩어진 예금·주식·코인을 한 장에</h2>
+<h2><a class="dl" href="apps/asset.html">흩어진 예금·주식·코인을 한 장에</a></h2>
 <p class="lead">여러 곳에 나뉜 자산을 한곳에 모아 보고, AI가 지금 상황을 쉬운 말로 풀어 드립니다.</p>
 <ul class="pts"><li>예금, 주식, 코인을 한 화면에서</li><li>AI가 자산 현황을 쉽게 설명</li><li>원할 때 계정과 데이터 삭제</li></ul>
-<div class="btns"><a class="btn gr" href="https://asset.gotganlink.com/">웹에서 시작하기</a></div>
+<div class="btns"><a class="btn gr" href="https://asset.gotganlink.com/">웹에서 시작하기</a><a class="btn ln" href="apps/asset.html">자세히 보기 →</a></div>
 <p class="note"><a href="privacy.html">개인정보처리방침</a> · <a href="delete-account.html">계정 삭제</a></p>
 </div>
-<div class="stage"><div class="ph"><img src="shots/asset.jpg" alt="자산을 한눈에 포트폴리오 화면(예시 자산)" width="540" height="1169" loading="lazy"></div></div>
+<a class="stage" href="apps/asset.html" aria-label="자세히 보기"><div class="ph"><img src="shots/asset.jpg" alt="자산을 한눈에 포트폴리오 화면(예시 자산)" width="540" height="1169" loading="lazy"></div></a>
 </div></section>
 
 <section class="app" id="near"><div class="wrap">
 <div class="txt">
 <div class="tag"><img src="shots/i-near.png" alt="">Korea Near Me · 외국인 여행자</div>
-<h2>한국 여행 중 필요한 곳, 10개 언어 지도로</h2>
+<h2><a class="dl" href="apps/near.html">한국 여행 중 필요한 곳, 10개 언어 지도로</a></h2>
 <p class="lead">주변 무료 와이파이, 화장실, 병원, 약국, 숙소를 지도에서 바로 찾고, 급할 때는 112·119·1330에 한 번에 전화합니다.</p>
 <ul class="pts"><li>10개 언어 지원</li><li>와이파이·화장실·병원·약국·숙소 지도</li><li>112·119·1330 긴급 전화 바로 연결</li></ul>
-<div class="btns"><a class="btn gr" href="https://near.gotganlink.com/">Open on the web</a></div>
+<div class="btns"><a class="btn gr" href="https://near.gotganlink.com/">Open on the web</a><a class="btn ln" href="apps/near.html">자세히 보기 →</a></div>
 <p class="note"><a href="https://near.gotganlink.com/privacy.html">Privacy</a></p>
 </div>
-<div class="stage"><div class="ph"><img src="shots/near.jpg" alt="Korea Near Me 와이파이 지도 화면" width="540" height="960" loading="lazy"></div></div>
+<a class="stage" href="apps/near.html" aria-label="자세히 보기"><div class="ph"><img src="shots/near.jpg" alt="Korea Near Me 와이파이 지도 화면" width="540" height="960" loading="lazy"></div></a>
 </div></section>
 
 <section class="app" id="data"><div class="wrap">
 <div class="txt">
 <div class="tag"><img src="shots/i-data.png" alt="">곳간링크 데이터 · 공공데이터</div>
-<h2>장사와 영업에 쓸 공공데이터만 골라서</h2>
-<p class="lead">수입 원가, 축제·행사, 노후 아파트 보수처럼 매출과 바로 이어지는 공공데이터 소식을 모아 알려 드립니다.</p>
-<ul class="pts"><li>수입 원가 변화</li><li>지역 축제·행사 일정</li><li>노후 아파트 보수 수요</li></ul>
-<div class="btns"><span class="btn off">곧 열립니다</span></div>
+<h2><a class="dl" href="apps/data.html">장사와 영업에 쓸 공공데이터만 골라서</a></h2>
+<p class="lead">개업·폐업, 수입 원가, 축제·행사처럼 매출과 바로 이어지는 공공데이터 소식을 모아 알려 드립니다.</p>
+<ul class="pts"><li>수입 원가 변화</li><li>지역 축제·행사 일정</li><li>새로 연 가게와 문 닫은 가게</li></ul>
+<div class="btns"><span class="btn off">곧 열립니다</span><a class="btn ln" href="apps/data.html">자세히 보기 →</a></div>
 </div>
-<div class="stage" style="background:url(img/data.jpg) center/cover"><div class="ph"><img src="shots/data.jpg" alt="곳간링크 데이터 홈 화면" width="540" height="960" loading="lazy"></div></div>
+<a class="stage" href="apps/data.html" aria-label="자세히 보기" style="background:url(img/data.jpg) center/cover"><div class="ph"><img src="shots/data.jpg" alt="곳간링크 데이터 홈 화면" width="540" height="960" loading="lazy"></div></a>
 </div></section>
 </main>
 
