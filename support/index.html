@@ -129,7 +129,7 @@ footer a{margin-right:14px}
 <script>
 (function(){
   // 데이터팀이 만든 저장 주소(https)를 여기에 넣습니다. 비어 있으면 폼은 '준비 중'으로 잠깁니다.
-  var ENDPOINT = '';
+  var ENDPOINT = 'https://data.gotganlink.com/api/preorder';
   var f = document.getElementById('f'), go = document.getElementById('go'), msg = document.getElementById('msg');
   var q = new URLSearchParams(location.search);
   var src = (q.get('utm_source') || 'direct').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40) || 'direct';
