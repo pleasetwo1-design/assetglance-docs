@@ -53,28 +53,54 @@ header nav .cta{background:var(--gold);color:var(--g);font-weight:700;opacity:1;
 .hero .facts li::before{content:"✓ ";color:var(--gold);font-weight:800}
 .ph{position:absolute;bottom:-40px;width:clamp(150px,18vw,220px);border-radius:30px;background:#0b1f14;padding:8px;box-shadow:0 24px 50px #0006}
 .ph img{width:100%;height:auto;border-radius:23px;background:#fff}
-.news{position:relative;padding:8px 0 48px}
-.news-h{display:flex;align-items:center;justify-content:space-between;margin:0 4px 12px;font-size:14px;font-weight:700;letter-spacing:.02em;opacity:.9}
-.news-h span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-right:8px;vertical-align:1px;box-shadow:0 0 0 4px #e0a52633}
-.deck{position:relative;height:330px}
-.card{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:18px;align-items:center;padding:26px 26px 26px 28px;border-radius:22px;background:#fff;color:var(--ink);text-decoration:none;box-shadow:0 24px 50px #0005;opacity:0;transform:translateX(40px) scale(.97);transition:opacity .5s,transform .5s;pointer-events:none;overflow:hidden}
-.card.on{opacity:1;transform:none;pointer-events:auto;z-index:2}
-.card.prev{opacity:0;transform:translateX(-40px) scale(.97)}
-.card .tag{display:inline-block;font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--bg);color:var(--g2);margin-bottom:12px}
+.news{position:relative;padding:8px 0 56px}
+.news-h{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 2px 18px}
+.news-h .lbl{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:800;letter-spacing:.04em}
+.news-h .lbl i{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #e0a52633;animation:ping 2s ease-out infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 #e0a52688}100%{box-shadow:0 0 0 10px #e0a52600}}
+.news-h .ctl{display:flex;align-items:center;gap:6px}
+.news-h .cnt{font-size:13px;font-weight:700;opacity:.75;min-width:3.2em;text-align:center;font-variant-numeric:tabular-nums}
+.news-h .ar{width:36px;height:36px;border-radius:50%;border:1.5px solid #ffffff55;background:none;color:#fff;cursor:pointer;display:grid;place-items:center;font-size:16px;line-height:1}
+.news-h .ar:hover{background:#ffffff1a}
+.news-h .ar:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.deck{position:relative;height:340px;margin-right:36px}
+.card{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr) 40%;border-radius:24px;background:#fff;color:var(--ink);text-decoration:none;box-shadow:0 26px 56px #00000059;overflow:hidden;opacity:0;transform:translate(60px,0) scale(.96);transition:opacity .55s,transform .55s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.card.on{opacity:1;transform:none;pointer-events:auto;z-index:3}
+.card.n1{opacity:.55;transform:translate(18px,-14px) scale(.955);z-index:2}
+.card.n2{opacity:.28;transform:translate(36px,-28px) scale(.91);z-index:1}
+.card.prev{opacity:0;transform:translate(-70px,0) scale(.96) rotate(-2deg);z-index:4}
+.card.n1 *,.card.n2 *{visibility:hidden}
+.card .tx{padding:28px 22px 26px 30px;display:flex;flex-direction:column}
+.card .meta{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.card .tag{font-size:12.5px;font-weight:800;padding:5px 11px;border-radius:999px;background:color-mix(in srgb,var(--ac) 14%,#fff);color:var(--ac)}
 .card .tag.new{background:var(--gold);color:var(--g)}
-.card h3{font-size:clamp(21px,2.3vw,26px);font-weight:800;margin-bottom:8px}
-.card p{font-size:15px;color:var(--sub);margin:0 0 16px;max-width:none;opacity:1}
-.card .go{font-weight:800;color:var(--g2);font-size:15px}
-.card .go::after{content:" →"}
-.card:hover .go{text-decoration:underline}
-.card .pic{align-self:stretch;display:flex;align-items:center;justify-content:center}
-.card .pic img{width:120px;border-radius:16px;box-shadow:0 8px 20px #0003;border:5px solid #0b1f14;background:#fff}
-.card .pic img.ic2{width:104px;border:0;border-radius:24px}
-.dots{display:flex;gap:6px;align-items:center}
-.dots button{width:34px;height:34px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
-.dots button::before{content:"";width:8px;height:8px;border-radius:999px;background:#ffffff66;transition:width .3s,background .3s}
-.dots button[aria-current=true]::before{width:22px;background:var(--gold)}
-.dots button:focus-visible{outline:2px solid #fff;border-radius:8px}
+.card time{font-size:13px;color:var(--sub);font-weight:600}
+.card h3{font-size:clamp(21px,2.2vw,26px);font-weight:800;margin-bottom:10px}
+.card p{font-size:15px;color:var(--sub);margin:0;max-width:none;opacity:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .go{margin-top:auto;padding-top:16px;font-weight:800;color:var(--ac);font-size:15px;display:inline-flex;align-items:center;gap:6px}
+.card .go::after{content:"→";transition:transform .2s}
+.card:hover .go::after{transform:translateX(4px)}
+.card .vis{position:relative;background:linear-gradient(150deg,var(--ac2),var(--ac));overflow:hidden}
+.card .vis::before,.card .vis::after{content:"";position:absolute;border-radius:50%;background:#ffffff1f}
+.card .vis::before{width:220px;height:220px;right:-70px;top:-80px}
+.card .vis::after{width:120px;height:120px;left:-40px;bottom:-30px;background:#ffffff14}
+.card .phone{position:absolute;left:50%;top:34px;width:58%;max-width:170px;transform:translateX(-50%) rotate(-6deg);border-radius:26px;background:#0b1f14;padding:6px;box-shadow:0 20px 40px #0006;transition:transform .5s}
+.card .phone img{border-radius:20px;background:#fff;width:100%}
+.card.on:hover .phone{transform:translateX(-50%) rotate(-3deg) translateY(-6px)}
+.card .icon{position:absolute;left:50%;top:50%;width:112px;height:112px;transform:translate(-50%,-50%);border-radius:28px;background:#fff;padding:14px;box-shadow:0 18px 40px #0004}
+.card .icon img{width:100%;border-radius:18px}
+.card .spark{position:absolute;color:#fff;font-size:18px;opacity:.85;animation:tw 2.4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25;transform:scale(.7)}}
+.bars{display:flex;gap:6px;margin:16px 38px 0 2px}
+.bars button{flex:1;height:22px;border:0;background:none;padding:0;cursor:pointer;display:flex;align-items:center}
+.bars button span{display:block;width:100%;height:4px;border-radius:4px;background:#ffffff38;overflow:hidden}
+.bars button span::after{content:"";display:block;height:100%;width:0;background:var(--gold)}
+.bars button.done span::after{width:100%}
+.bars button[aria-current=true] span::after{animation:fill var(--dur,5s) linear forwards}
+.news.paused .bars button[aria-current=true] span::after{animation-play-state:paused}
+@keyframes fill{to{width:100%}}
+.bars button:focus-visible{outline:2px solid #fff;border-radius:4px}
+@media (prefers-reduced-motion:reduce){.card,.card .phone{transition:none}.news-h .lbl i,.card .spark{animation:none}.bars button[aria-current=true] span::after{animation:none;width:100%}}
 
 .row{background:#fff;border-bottom:1px solid var(--line)}
 .row ul{list-style:none;margin:0 auto;padding:18px 20px;max-width:1160px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
@@ -144,7 +170,14 @@ footer .links a{padding:0 2px}
  .hero .wrap,.app .wrap,.trust .wrap{grid-template-columns:minmax(0,1fr)}
  .app:nth-of-type(even) .txt{order:0}
  .ph{width:150px}
- .news{padding-bottom:36px}
+ .news{padding-bottom:40px}
+ .deck{height:450px;margin-right:16px}
+ .card{grid-template-columns:minmax(0,1fr);grid-template-rows:170px auto}
+ .card .vis{order:-1}
+ .card .phone{top:22px;width:40%;max-width:130px}
+ .card .icon{width:92px;height:92px;padding:11px;border-radius:24px}
+ .card .tx{padding:20px 20px 22px}
+ .bars{margin-right:18px}
  .app{padding:52px 0}
  header nav a:not(.cta){display:none}
 }
@@ -154,13 +187,10 @@ footer .links a{padding:0 2px}
  .row a{font-size:12px;padding:8px 2px}
  .ic{width:46px;height:46px}
  .ph{width:132px;border-radius:24px;padding:6px}
- .deck{height:300px}
- .card{grid-template-columns:minmax(0,1fr) 84px;gap:12px;padding:20px 18px}
- .card .pic img{width:84px;border-width:4px;border-radius:12px}
- .card .pic img.ic2{width:72px;border-radius:18px}
- .card p{font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:12px}
+ .deck{height:430px;min-height:0}
+ .card{grid-template-rows:150px auto}
+ .card p{font-size:14px;-webkit-line-clamp:2}
  .card h3{font-size:20px}
- .deck{height:290px}
  .ph img{border-radius:19px}
  .tgrid{grid-template-columns:minmax(0,1fr)}
  .hero p,.app .lead,.band p{font-size:17px}
@@ -187,15 +217,16 @@ footer .links a{padding:0 2px}
 <div class="btns"><a class="btn y" href="#apps">앱 둘러보기</a><a class="btn o" href="#contact">도입·제휴 문의</a></div>
 <ul class="facts"><li>웹에서 바로 사용</li><li>입찰AI Google Play 출시</li><li>개인정보처리방침 공개</li></ul>
 </div>
-<section class="news" aria-label="새소식" aria-roledescription="carousel">
-<div class="news-h"><span>새소식</span><div class="dots" id="dots"></div></div>
+<section class="news" id="news" aria-label="새소식" aria-roledescription="carousel">
+<div class="news-h"><div class="lbl"><i></i>새소식</div><div class="ctl"><button type="button" class="ar" id="nPrev" aria-label="이전 소식">←</button><span class="cnt" id="nCnt">1 / 5</span><button type="button" class="ar" id="nNext" aria-label="다음 소식">→</button></div></div>
 <div class="deck" id="deck">
-<a class="card" href="support/"><div><span class="tag new">사전예약</span><h3>지원사업 찾기, 출시 알림 받기</h3><p>흩어진 정부 지원사업 공고 중 우리 회사 업력·업종·지역에 맞는 것만 골라 보여 주는 서비스를 준비하고 있어요. 이메일만 남기면 출시될 때 알려 드려요.</p><span class="go">알림 신청하기</span></div><div class="pic"><img class="ic2" src="shots/i-data.png" alt=""></div></a>
-<a class="card" href="#study"><div><span class="tag">새 앱</span><h3>별빛공부를 홈페이지에 추가했어요</h3><p>문제를 풀어 몬스터를 물리치는 초등 4~6학년 공부 게임. 광고·결제·회원가입이 없어요.</p><span class="go">별빛공부 보기</span></div><div class="pic"><img class="ic2" src="shots/i-study.png" alt=""></div></a>
-<a class="card" href="apps/bid.html"><div><span class="tag">업데이트</span><h3>공공입찰AI, Google Play에서 받으세요</h3><p>나라장터 입찰 AI. 지금은 공사 공고부터, 용역·물품은 준비 중이에요. 예상 경쟁과 AI 예상 투찰가를 미리 확인하세요.</p><span class="go">자세히 보기</span></div><div class="pic"><img src="shots/bid.jpg" alt=""></div></a>
-<a class="card" href="apps/note.html"><div><span class="tag">업데이트</span><h3>업무노트 휴대폰 화면 새 단장</h3><p>거래처 방문 기록을 휴대폰에서 더 쉽게. 아래 메뉴를 정리하고 휴대폰 연락처에서 담당자를 바로 불러올 수 있어요.</p><span class="go">자세히 보기</span></div><div class="pic"><img src="shots/note.jpg" alt=""></div></a>
-<a class="card" href="apps/asset.html"><div><span class="tag">앱 소개</span><h3>흩어진 자산을 한눈에</h3><p>예금·주식·코인을 한 화면에 모아 순자산 흐름을 봐요.</p><span class="go">자세히 보기</span></div><div class="pic"><img src="shots/asset.jpg" alt=""></div></a>
+<a class="card" href="support/" style="--ac:#b7791f;--ac2:#f2c25a" aria-roledescription="slide"><div class="tx"><div class="meta"><span class="tag new">사전예약</span><time>12.19</time></div><h3>지원사업 찾기, 출시 알림 받기</h3><p>흩어진 정부 지원사업 공고 중 우리 회사 업력·업종·지역에 맞는 것만 골라 보여 주는 서비스를 준비하고 있어요. 이메일만 남기면 출시될 때 알려 드려요.</p><span class="go">알림 신청하기</span></div><div class="vis" aria-hidden="true"><div class="icon"><img src="shots/i-data.png" alt=""></div><span class="spark" style="left:18%;top:20%">✦</span><span class="spark" style="right:16%;bottom:18%;animation-delay:1.1s">✦</span></div></a>
+<a class="card" href="#study" style="--ac:#4b2fb0;--ac2:#8a6cf0" aria-roledescription="slide"><div class="tx"><div class="meta"><span class="tag">새 앱</span><time>12.18</time></div><h3>별빛공부를 홈페이지에 추가했어요</h3><p>문제를 풀어 몬스터를 물리치는 초등 4~6학년 공부 게임. 광고·결제·회원가입이 없어요.</p><span class="go">별빛공부 보기</span></div><div class="vis" aria-hidden="true"><div class="icon"><img src="shots/i-study.png" alt=""></div><span class="spark" style="left:18%;top:20%">✦</span><span class="spark" style="right:16%;bottom:18%;animation-delay:1.1s">✦</span></div></a>
+<a class="card" href="apps/bid.html" style="--ac:#1f2d6b;--ac2:#4a64c8" aria-roledescription="slide"><div class="tx"><div class="meta"><span class="tag">업데이트</span><time>12.18</time></div><h3>공공입찰AI, Google Play에서 받으세요</h3><p>나라장터 입찰 AI. 지금은 공사 공고부터, 용역·물품은 준비 중이에요. 예상 경쟁과 AI 예상 투찰가를 미리 확인하세요.</p><span class="go">자세히 보기</span></div><div class="vis" aria-hidden="true"><div class="phone"><img src="shots/bid.jpg" alt="" loading="lazy"></div></div></a>
+<a class="card" href="apps/note.html" style="--ac:#1d6b43;--ac2:#45a874" aria-roledescription="slide"><div class="tx"><div class="meta"><span class="tag">업데이트</span><time>12.18</time></div><h3>업무노트 휴대폰 화면 새 단장</h3><p>거래처 방문 기록을 휴대폰에서 더 쉽게. 아래 메뉴를 정리하고 휴대폰 연락처에서 담당자를 바로 불러올 수 있어요.</p><span class="go">자세히 보기</span></div><div class="vis" aria-hidden="true"><div class="phone"><img src="shots/note.jpg" alt="" loading="lazy"></div></div></a>
+<a class="card" href="apps/asset.html" style="--ac:#0e5d5b;--ac2:#2fa39b" aria-roledescription="slide"><div class="tx"><div class="meta"><span class="tag">앱 소개</span></div><h3>흩어진 자산을 한눈에</h3><p>예금·주식·코인을 한 화면에 모아 순자산 흐름을 봐요.</p><span class="go">자세히 보기</span></div><div class="vis" aria-hidden="true"><div class="phone"><img src="shots/asset.jpg" alt="" loading="lazy"></div></div></a>
 </div>
+<div class="bars" id="dots" role="tablist" aria-label="소식 고르기"></div>
 </section>
 </div></section>
 
@@ -325,13 +356,22 @@ footer .links a{padding:0 2px}
 </div></footer>
 <script>(function(){var els=document.querySelectorAll('[data-bg]');function go(e){e.style.backgroundImage='url('+e.getAttribute('data-bg')+')'}if(!('IntersectionObserver'in window)){els.forEach(go);return}var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){go(x.target);io.unobserve(x.target)}})},{rootMargin:'400px'});els.forEach(function(e){io.observe(e)})})();</script>
 <script>
-(function(){var d=document.getElementById('deck');if(!d)return;var c=[].slice.call(d.querySelectorAll('.card')),dots=document.getElementById('dots'),i=0,t=null,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-c.forEach(function(el,k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',(k+1)+'번째 소식');b.addEventListener('click',function(){show(k);restart()});dots.appendChild(b)});
-function show(k){c[i].classList.remove('on');c[i].classList.add('prev');var old=c[i];setTimeout(function(){old.classList.remove('prev')},500);i=(k+c.length)%c.length;c[i].classList.add('on');c.forEach(function(el,n){el.setAttribute('aria-hidden',n!==i);el.tabIndex=n===i?0:-1});[].forEach.call(dots.children,function(b,n){b.setAttribute('aria-current',n===i)})}
-function restart(){clearInterval(t);if(!still)t=setInterval(function(){show(i+1)},4500)}
-d.addEventListener('mouseenter',function(){clearInterval(t)});d.addEventListener('mouseleave',restart);d.addEventListener('focusin',function(){clearInterval(t)});d.addEventListener('focusout',restart);
-var x0=null;d.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;clearInterval(t)},{passive:true});d.addEventListener('touchend',function(e){if(x0==null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){show(i+(dx<0?1:-1))}x0=null;restart()});
-c[0].classList.add('on');show(0);restart()})();
+(function(){var d=document.getElementById('deck');if(!d)return;var box=document.getElementById('news'),c=[].slice.call(d.querySelectorAll('.card')),bars=document.getElementById('dots'),cnt=document.getElementById('nCnt'),i=0,t=null,DUR=5000,still=matchMedia('(prefers-reduced-motion: reduce)').matches,hold=false;
+box.style.setProperty('--dur',DUR+'ms');
+c.forEach(function(el,k){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-label',(k+1)+'번째 소식');b.innerHTML='<span></span>';b.addEventListener('click',function(){show(k)});bars.appendChild(b)});
+function show(k){var old=c[i];var n=(k+c.length)%c.length;if(n!==i){old.className='card prev';setTimeout(function(){if(old.classList.contains('prev'))old.className='card'+cls(c.indexOf(old))},560)}i=n;
+ c.forEach(function(el,m){if(el===old&&m!==i)return;el.className='card'+cls(m)});
+ c.forEach(function(el,m){el.setAttribute('aria-hidden',m!==i);el.tabIndex=m===i?0:-1});
+ [].forEach.call(bars.children,function(b,m){b.setAttribute('aria-current',m===i);b.classList.toggle('done',m<i);var s=b.firstChild;s.replaceWith(s.cloneNode(true))});
+ cnt.textContent=(i+1)+' / '+c.length;restart()}
+function cls(m){var r=(m-i+c.length)%c.length;return r===0?' on':r===1?' n1':r===2?' n2':''}
+function restart(){clearTimeout(t);if(!still&&!hold)t=setTimeout(function(){show(i+1)},DUR)}
+function pause(v){hold=v;box.classList.toggle('paused',v);if(v)clearTimeout(t);else restart()}
+document.getElementById('nPrev').addEventListener('click',function(){show(i-1)});document.getElementById('nNext').addEventListener('click',function(){show(i+1)});
+d.addEventListener('mouseenter',function(){pause(true)});d.addEventListener('mouseleave',function(){pause(false)});d.addEventListener('focusin',function(){pause(true)});d.addEventListener('focusout',function(){pause(false)});
+document.addEventListener('visibilitychange',function(){pause(document.hidden)});
+var x0=null;d.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;pause(true)},{passive:true});d.addEventListener('touchend',function(e){if(x0==null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;hold=false;box.classList.remove('paused');if(Math.abs(dx)>40)show(i+(dx<0?1:-1));else restart()});
+show(0)})();
 </script>
 </body>
 </html>
