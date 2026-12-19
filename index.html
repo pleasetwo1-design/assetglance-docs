@@ -51,9 +51,11 @@ header nav a.cta{margin-left:8px;border:1px solid var(--ink);border-radius:8px;c
 .hero{padding:72px 0 64px}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:56px;align-items:start}
 .eyebrow{font-size:14px;color:var(--mute);margin-bottom:18px}
-.hero h1{font-size:clamp(30px,4.2vw,52px);line-height:1.18}
+.hero h1{font-size:clamp(30px,3.1vw,44px);line-height:1.22}
+.hero h1 .ln{white-space:nowrap}
+@media(max-width:560px){.hero h1 .ln{white-space:normal}}
 .hero .lead{font-size:18px;color:var(--sub);margin:22px 0 32px;max-width:32em}
-.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:44px 0 0;padding:20px 0 0;border-top:1px solid var(--line);list-style:none}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:44px 0 0;padding:20px 0 0;border-top:1px solid var(--line);list-style:none}
 .nums li{padding-right:16px}
 .nums b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.02em}
 .nums span{font-size:14px;color:var(--mute)}
@@ -190,20 +192,19 @@ footer .links a:hover{text-decoration:underline}
 <section class="hero" id="top"><div class="wrap">
 <div>
 <p class="eyebrow">곳간링크 · 서울 강동구 산지프레시의 앱 브랜드</p>
-<h1>입찰 공고 찾기부터 거래처 기록까지, 작은 회사가 매일 쓰는 앱</h1>
-<p class="lead">나라장터 입찰, 영업 방문 기록, 자산 정리, 외국인 여행 지도, 초등 공부 게임. 필요한 일을 하나씩 앱으로 만들어 직접 운영합니다.</p>
-<div class="acts"><a class="btn" href="#apps">앱 6개 보기</a><a class="tlink" href="#contact">도입·제휴 문의</a></div>
+<h1><span class="ln">찾고, 적고, 정리하는 일을</span><br><span class="ln">앱으로 하나씩 덜어 드립니다</span></h1>
+<p class="lead">입찰 공고 찾기, 거래처 방문 기록, 흩어진 자산 정리, 외국인 여행 안내, 아이 공부 습관, 사업에 사용할 시장 소식까지.<br>곳간링크가 직접 만들어 갑니다.</p>
+<div class="acts"><a class="btn" href="#apps">앱 보기</a><a class="tlink" href="#contact">도입·제휴 문의</a></div>
 <ul class="nums">
-<li><b>5개</b><span>운영 중인 앱</span></li>
-<li><b>1개</b><span>Google Play 출시<br>(공공입찰AI)</span></li>
-<li><b>4개</b><span>개인정보처리방침 공개</span></li>
+<li><b>6개</b><span>지금 쓸 수 있는 앱</span></li>
+<li><b>1,050건</b><span>지원사업 공고<br>(12/19 기준)</span></li>
 </ul>
 </div>
 
 <section class="news" id="news" aria-label="새소식" aria-roledescription="carousel">
 <div class="news-h"><div class="lbl"><b>NEW</b>새소식</div><div class="ctl"><button type="button" class="ar" id="nPrev" aria-label="이전 소식">←</button><span class="cnt" id="nCnt">1 / 5</span><button type="button" class="ar" id="nNext" aria-label="다음 소식">→</button></div></div>
 <div class="deck" id="deck">
-<a class="card" href="support/" aria-roledescription="slide"><div class="shot"><img src="shots/support.jpg" alt="" loading="eager"></div><div class="tx"><p class="meta"><b>사전예약</b>12.19</p><h3>지원사업 찾기 출시 알림 신청</h3><p>정부 지원사업 공고를 업력·업종·지역으로 걸러 보는 서비스입니다. 이메일을 남기면 출시 때 한 번 알립니다.</p></div></a>
+<a class="card" href="https://jiwon.gotganlink.com/" aria-roledescription="slide"><div class="shot"><img src="shots/support.jpg" alt="" loading="eager"></div><div class="tx"><p class="meta"><b>새로 공개</b>12.19</p><h3>지원사업 찾기 공개</h3><p>정부 지원사업 공고 1,050건(12/19 기준)을 업력·업종·지역으로 걸러 봅니다. 지금 바로 쓸 수 있습니다.</p></div></a>
 <a class="card" href="#study" aria-roledescription="slide"><div class="shot"><img src="shots/study.jpg" alt="" loading="lazy"></div><div class="tx"><p class="meta"><b>새 앱</b>12.18</p><h3>별빛공부 소개 추가</h3><p>문제를 풀어 몬스터를 물리치는 초등 4~6학년 공부 게임. 광고·결제·회원가입 없음.</p></div></a>
 <a class="card" href="apps/bid.html" aria-roledescription="slide"><div class="shot"><img src="shots/bid.jpg" alt="" loading="lazy"></div><div class="tx"><p class="meta"><b>업데이트</b>12.18</p><h3>공공입찰AI Google Play 출시</h3><p>나라장터 입찰 AI. 지금은 공사 공고부터, 용역·물품은 준비 중입니다.</p></div></a>
 <a class="card" href="apps/note.html" aria-roledescription="slide"><div class="shot"><img src="shots/note.jpg" alt="" loading="lazy"></div><div class="tx"><p class="meta"><b>업데이트</b>12.18</p><h3>업무노트 휴대폰 화면 개편</h3><p>아래 메뉴를 4칸으로 줄이고, 휴대폰 연락처에서 담당자를 불러오는 기능을 넣었습니다.</p></div></a>
@@ -257,10 +258,11 @@ footer .links a:hover{text-decoration:underline}
 <section class="sec" id="more"><div class="wrap">
 <h2>그 밖의 앱과 준비 중인 서비스</h2>
 <ul class="list">
-<li id="near"><img src="shots/i-near.png" alt=""><h3>Korea Near Me<small>외국인 여행자 · 10개 언어</small></h3><p>와이파이·화장실·병원·약국·숙소를 지도에서 찾고, 112·119·1330에 바로 전화합니다.<span class="st">무료 · 가입 없음 · <a href="https://near.gotganlink.com/privacy.html">Privacy</a></span></p><div class="go"><a class="tlink" href="https://near.gotganlink.com/">Open</a><a class="tlink" href="apps/near.html">자세히</a></div></li>
+<li id="support"><img src="shots/i-data.png" alt=""><h3>지원사업 찾기<span class="badge">새로 공개</span><small>사업자 · 정부 지원사업</small></h3><p>정부 지원사업 공고 1,050건(12/19 기준)을 업력·업종·지역으로 걸러 봅니다.<span class="st">무료 · 메일 알림 기능은 준비 중</span></p><div class="go"><a class="tlink" href="https://jiwon.gotganlink.com/">지금 쓰기</a><a class="tlink" href="support/">알림 신청</a></div></li>
+<li id="near"><img src="shots/i-near.png" alt=""><h3>Korea Near Me<small>외국인 여행자 · 10개 언어</small></h3><p>화장실·병원·약국·ATM을 지도에서 찾고, 112·119·1330에 바로 전화합니다.<span class="st">무료 · 가입 없음 · <a href="https://near.gotganlink.com/privacy.html">Privacy</a></span></p><div class="go"><a class="tlink" href="https://near.gotganlink.com/">Open</a><a class="tlink" href="apps/near.html">자세히</a></div></li>
 <li id="study"><img src="shots/i-study.png" alt=""><h3>별빛공부<small>초등 4~6학년 · 가족</small></h3><p>수학·국어·영어 문제를 풀어 몬스터를 물리치는 공부 게임. 보호자는 부모 폰에서 기록을 봅니다.<span class="st">무료 · 가입 없음 · 광고 없음 · <a href="https://study.gotganlink.com/privacy.html">개인정보처리방침</a></span></p><div class="go"><a class="tlink" href="https://study.gotganlink.com/">열기</a></div></li>
 <li id="data"><img src="shots/i-data.png" alt=""><h3>곳간링크 데이터<small>사업 소식 레이더</small></h3><p>개업·폐업, 수입 원가, 지역 축제·행사 일정을 모아 봅니다.<span class="st">준비 중</span></p><div class="go"><a class="tlink" href="apps/data.html">자세히</a></div></li>
-<li id="support"><img src="shots/i-data.png" alt=""><h3>지원사업 찾기<span class="badge">사전예약</span><small>사업자 · 정부 지원사업</small></h3><p>정부 지원사업 공고를 업력·업종·지역으로 걸러 봅니다. 출시 알림을 신청할 수 있습니다.<span class="st">준비 중</span></p><div class="go"><a class="tlink" href="support/">알림 신청</a></div></li>
+
 </ul>
 </div></section>
 </main>
