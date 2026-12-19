@@ -51,12 +51,30 @@ header nav .cta{background:var(--gold);color:var(--g);font-weight:700;opacity:1;
 .btn.off{background:#ece6d8;color:var(--sub)}
 .hero .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:30px 0 48px;padding:0;list-style:none;font-size:14px;opacity:.85}
 .hero .facts li::before{content:"✓ ";color:var(--gold);font-weight:800}
-.phones{position:relative;height:520px}
 .ph{position:absolute;bottom:-40px;width:clamp(150px,18vw,220px);border-radius:30px;background:#0b1f14;padding:8px;box-shadow:0 24px 50px #0006}
 .ph img{width:100%;height:auto;border-radius:23px;background:#fff}
-.ph.a{left:4%;bottom:-70px;transform:rotate(-6deg)}
-.ph.b{left:50%;transform:translateX(-50%);bottom:-10px;z-index:2}
-.ph.c{right:4%;bottom:-70px;transform:rotate(6deg)}
+.news{position:relative;padding:8px 0 48px}
+.news-h{display:flex;align-items:center;justify-content:space-between;margin:0 4px 12px;font-size:14px;font-weight:700;letter-spacing:.02em;opacity:.9}
+.news-h span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-right:8px;vertical-align:1px;box-shadow:0 0 0 4px #e0a52633}
+.deck{position:relative;height:330px}
+.card{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:18px;align-items:center;padding:26px 26px 26px 28px;border-radius:22px;background:#fff;color:var(--ink);text-decoration:none;box-shadow:0 24px 50px #0005;opacity:0;transform:translateX(40px) scale(.97);transition:opacity .5s,transform .5s;pointer-events:none;overflow:hidden}
+.card.on{opacity:1;transform:none;pointer-events:auto;z-index:2}
+.card.prev{opacity:0;transform:translateX(-40px) scale(.97)}
+.card .tag{display:inline-block;font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--bg);color:var(--g2);margin-bottom:12px}
+.card .tag.new{background:var(--gold);color:var(--g)}
+.card h3{font-size:clamp(21px,2.3vw,26px);font-weight:800;margin-bottom:8px}
+.card p{font-size:15px;color:var(--sub);margin:0 0 16px;max-width:none;opacity:1}
+.card .go{font-weight:800;color:var(--g2);font-size:15px}
+.card .go::after{content:" →"}
+.card:hover .go{text-decoration:underline}
+.card .pic{align-self:stretch;display:flex;align-items:center;justify-content:center}
+.card .pic img{width:120px;border-radius:16px;box-shadow:0 8px 20px #0003;border:5px solid #0b1f14;background:#fff}
+.card .pic img.ic2{width:104px;border:0;border-radius:24px}
+.dots{display:flex;gap:6px;align-items:center}
+.dots button{width:34px;height:34px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.dots button::before{content:"";width:8px;height:8px;border-radius:999px;background:#ffffff66;transition:width .3s,background .3s}
+.dots button[aria-current=true]::before{width:22px;background:var(--gold)}
+.dots button:focus-visible{outline:2px solid #fff;border-radius:8px}
 
 .row{background:#fff;border-bottom:1px solid var(--line)}
 .row ul{list-style:none;margin:0 auto;padding:18px 20px;max-width:1160px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
@@ -125,8 +143,8 @@ footer .links a{padding:0 2px}
 @media (max-width:860px){
  .hero .wrap,.app .wrap,.trust .wrap{grid-template-columns:minmax(0,1fr)}
  .app:nth-of-type(even) .txt{order:0}
- .phones{height:380px}
  .ph{width:150px}
+ .news{padding-bottom:36px}
  .app{padding:52px 0}
  header nav a:not(.cta){display:none}
 }
@@ -135,8 +153,14 @@ footer .links a{padding:0 2px}
  .row small{display:none}
  .row a{font-size:12px;padding:8px 2px}
  .ic{width:46px;height:46px}
- .phones{height:330px}
  .ph{width:132px;border-radius:24px;padding:6px}
+ .deck{height:300px}
+ .card{grid-template-columns:minmax(0,1fr) 84px;gap:12px;padding:20px 18px}
+ .card .pic img{width:84px;border-width:4px;border-radius:12px}
+ .card .pic img.ic2{width:72px;border-radius:18px}
+ .card p{font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:12px}
+ .card h3{font-size:20px}
+ .deck{height:290px}
  .ph img{border-radius:19px}
  .tgrid{grid-template-columns:minmax(0,1fr)}
  .hero p,.app .lead,.band p{font-size:17px}
@@ -144,7 +168,6 @@ footer .links a{padding:0 2px}
  .hero h1{font-size:30px}
  .hero p{margin:12px 0 18px}
  .hero .facts{margin:16px 0 18px;gap:4px 16px}
- .phones{height:235px}
  .ph{width:104px;border-radius:20px;padding:5px}
  .ph img{border-radius:16px}
  .row ul{padding:10px 8px}
@@ -164,11 +187,16 @@ footer .links a{padding:0 2px}
 <div class="btns"><a class="btn y" href="#apps">앱 둘러보기</a><a class="btn o" href="#contact">도입·제휴 문의</a></div>
 <ul class="facts"><li>웹에서 바로 사용</li><li>입찰AI Google Play 출시</li><li>개인정보처리방침 공개</li></ul>
 </div>
-<div class="phones" aria-hidden="true">
-<div class="ph a"><img src="shots/asset.jpg" alt=""></div>
-<div class="ph b"><img src="shots/bid.jpg" alt=""></div>
-<div class="ph c"><img src="shots/near.jpg" alt=""></div>
+<section class="news" aria-label="새소식" aria-roledescription="carousel">
+<div class="news-h"><span>새소식</span><div class="dots" id="dots"></div></div>
+<div class="deck" id="deck">
+<a class="card" href="support/"><div><span class="tag new">사전예약</span><h3>지원사업 찾기, 출시 알림 받기</h3><p>흩어진 정부 지원사업 공고 중 우리 회사 업력·업종·지역에 맞는 것만 골라 보여 주는 서비스를 준비하고 있어요. 이메일만 남기면 출시될 때 알려 드려요.</p><span class="go">알림 신청하기</span></div><div class="pic"><img class="ic2" src="shots/i-data.png" alt=""></div></a>
+<a class="card" href="#study"><div><span class="tag">새 앱</span><h3>별빛공부를 홈페이지에 추가했어요</h3><p>문제를 풀어 몬스터를 물리치는 초등 4~6학년 공부 게임. 광고·결제·회원가입이 없어요.</p><span class="go">별빛공부 보기</span></div><div class="pic"><img class="ic2" src="shots/i-study.png" alt=""></div></a>
+<a class="card" href="apps/bid.html"><div><span class="tag">업데이트</span><h3>공공입찰AI, Google Play에서 받으세요</h3><p>나라장터 입찰 AI. 지금은 공사 공고부터, 용역·물품은 준비 중이에요. 예상 경쟁과 AI 예상 투찰가를 미리 확인하세요.</p><span class="go">자세히 보기</span></div><div class="pic"><img src="shots/bid.jpg" alt=""></div></a>
+<a class="card" href="apps/note.html"><div><span class="tag">업데이트</span><h3>업무노트 휴대폰 화면 새 단장</h3><p>거래처 방문 기록을 휴대폰에서 더 쉽게. 아래 메뉴를 정리하고 휴대폰 연락처에서 담당자를 바로 불러올 수 있어요.</p><span class="go">자세히 보기</span></div><div class="pic"><img src="shots/note.jpg" alt=""></div></a>
+<a class="card" href="apps/asset.html"><div><span class="tag">앱 소개</span><h3>흩어진 자산을 한눈에</h3><p>예금·주식·코인을 한 화면에 모아 순자산 흐름을 봐요.</p><span class="go">자세히 보기</span></div><div class="pic"><img src="shots/asset.jpg" alt=""></div></a>
 </div>
+</section>
 </div></section>
 
 <nav class="row" aria-label="앱 바로가기"><ul>
@@ -296,5 +324,14 @@ footer .links a{padding:0 2px}
 <p class="cp">© 2026 산지프레시 (SANJI FRESH). 곳간링크는 산지프레시의 앱 브랜드입니다. 개인정보처리방침은 앱별로 따로 있습니다(업무노트는 준비 중).</p>
 </div></footer>
 <script>(function(){var els=document.querySelectorAll('[data-bg]');function go(e){e.style.backgroundImage='url('+e.getAttribute('data-bg')+')'}if(!('IntersectionObserver'in window)){els.forEach(go);return}var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){go(x.target);io.unobserve(x.target)}})},{rootMargin:'400px'});els.forEach(function(e){io.observe(e)})})();</script>
+<script>
+(function(){var d=document.getElementById('deck');if(!d)return;var c=[].slice.call(d.querySelectorAll('.card')),dots=document.getElementById('dots'),i=0,t=null,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+c.forEach(function(el,k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',(k+1)+'번째 소식');b.addEventListener('click',function(){show(k);restart()});dots.appendChild(b)});
+function show(k){c[i].classList.remove('on');c[i].classList.add('prev');var old=c[i];setTimeout(function(){old.classList.remove('prev')},500);i=(k+c.length)%c.length;c[i].classList.add('on');c.forEach(function(el,n){el.setAttribute('aria-hidden',n!==i);el.tabIndex=n===i?0:-1});[].forEach.call(dots.children,function(b,n){b.setAttribute('aria-current',n===i)})}
+function restart(){clearInterval(t);if(!still)t=setInterval(function(){show(i+1)},4500)}
+d.addEventListener('mouseenter',function(){clearInterval(t)});d.addEventListener('mouseleave',restart);d.addEventListener('focusin',function(){clearInterval(t)});d.addEventListener('focusout',restart);
+var x0=null;d.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;clearInterval(t)},{passive:true});d.addEventListener('touchend',function(e){if(x0==null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){show(i+(dx<0?1:-1))}x0=null;restart()});
+c[0].classList.add('on');show(0);restart()})();
+</script>
 </body>
 </html>
