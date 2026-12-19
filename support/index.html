@@ -14,67 +14,71 @@
 <meta property="og:image" content="https://gotganlink.com/img/hero.jpg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
 <style>
-:root{--g:#12452b;--g2:#1d6b43;--bg:#f7f3ea;--ink:#16231b;--sub:#5d6a61;--gold:#e0a526;--line:#e4ddcc;--card:#fff;--err:#b3261e}
+:root{--brand:#12452b;--gold:#e0a526;--ink:#111;--sub:#4a4a4a;--mute:#5f5f5f;--line:#e6e6e6;--bg2:#f6f6f4;--err:#b3261e}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;word-break:keep-all}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.65 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;word-break:keep-all}
 a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-h1,h2{line-height:1.25;margin:0;letter-spacing:-.02em}
-header{background:var(--g);color:#fff}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.brand{font-weight:800;font-size:21px;text-decoration:none}
-.brand b{color:var(--gold)}
-header nav a{text-decoration:none;font-size:15px;opacity:.9}
-.hero{background:var(--g);color:#fff;padding:40px 0 56px}
-.tag{display:inline-block;background:#ffffff1f;border-radius:99px;padding:4px 12px;font-size:14px;margin-bottom:14px}
-.hero h1{font-size:clamp(28px,4.6vw,44px);font-weight:800;max-width:18em}
-.hero p{font-size:18px;opacity:.9;margin:16px 0 0;max-width:36em}
-main .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding-top:36px;padding-bottom:56px;align-items:start}
-.pts{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.pts li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
-.pts b{display:block;font-size:18px;margin-bottom:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+h1,h2{line-height:1.25;margin:0;letter-spacing:-.02em;font-weight:700}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;font-size:19px;letter-spacing:-.02em;min-height:44px}
+header nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-size:15px;color:var(--sub)}
+.hero{padding:56px 0 40px}
+.tag{font-size:14px;color:var(--mute);margin:0 0 16px}
+.tag b{display:inline-block;margin-right:8px;padding:1px 8px;border-radius:4px;background:var(--gold);color:#111;font-size:12px}
+.hero h1{font-size:clamp(28px,4vw,48px);max-width:17em}
+.hero p{font-size:18px;color:var(--sub);margin:18px 0 0;max-width:36em}
+main .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:56px;padding-top:8px;padding-bottom:72px;align-items:start}
+.pts{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.pts li{display:grid;grid-template-columns:160px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.pts b{font-size:17px}
 .pts span{color:var(--sub)}
-.eg{margin-top:14px;background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:16px 20px}
-.eg small{color:var(--sub)}
-.eg table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
-.eg td{padding:7px 0;border-top:1px solid var(--line)}
-.eg td:last-child{text-align:right;color:var(--g2);font-weight:700;white-space:nowrap}
-form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 10px 30px #12452b14}
-form h2{font-size:22px;margin-bottom:4px}
+.eg{margin-top:40px}
+.eg h2{font-size:17px;margin-bottom:6px}
+.eg small{color:var(--mute);font-size:14px}
+.eg table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
+.eg th{text-align:left;font-size:13px;color:var(--mute);font-weight:400;padding:6px 0;border-bottom:1px solid var(--ink)}
+.eg th:last-child,.eg td:last-child{text-align:right}
+.eg td{padding:12px 0;border-bottom:1px solid var(--line)}
+.eg td:last-child{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+form{border:1px solid var(--line);border-radius:12px;padding:28px;background:#fff}
+form h2{font-size:24px;margin-bottom:6px}
 form .lead{color:var(--sub);margin:0 0 18px;font-size:15px}
 label{display:block;font-weight:700;font-size:15px;margin:14px 0 6px}
 label em{font-style:normal;color:var(--err);font-weight:700}
-label small{font-weight:400;color:var(--sub)}
-input[type=email],select{width:100%;height:48px;border:1.5px solid var(--line);border-radius:12px;padding:0 12px;font:inherit;background:#fff;color:var(--ink)}
-input:focus,select:focus{outline:2px solid var(--g2);outline-offset:1px}
+label small{font-weight:400;color:var(--mute)}
+input[type=email],select{width:100%;height:48px;border:1px solid #c9c9c9;border-radius:8px;padding:0 12px;font:inherit;background:#fff;color:var(--ink)}
+input:focus,select:focus{outline:2px solid var(--brand);outline-offset:1px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
-.agree{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-size:14px;color:var(--ink)}
-.agree input{width:20px;height:20px;margin-top:2px;flex:none}
-.agree a{color:var(--g2)}
+.agree{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-size:14px;color:var(--ink);font-weight:400}
+.agree input{width:22px;height:22px;margin-top:1px;flex:none}
+.agree a{color:var(--brand)}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-button{width:100%;min-height:52px;margin-top:18px;border:0;border-radius:14px;background:var(--gold);color:var(--g);font:inherit;font-weight:800;font-size:17px;cursor:pointer}
-button:disabled{background:#ece6d8;color:var(--sub);cursor:default}
+button{width:100%;min-height:52px;margin-top:18px;border:0;border-radius:8px;background:var(--brand);color:#fff;font:inherit;font-weight:700;font-size:17px;cursor:pointer}
+button:hover{background:#0c3520}
+button:disabled{background:#e6e6e6;color:var(--mute);cursor:default}
 .msg{margin:12px 0 0;font-size:15px;min-height:1.6em}
 .msg.err{color:var(--err)}
-.done{text-align:center;padding:24px 6px}
-.done b{display:block;font-size:20px;margin-bottom:6px;color:var(--g)}
-.no{margin:14px 0 0;font-size:13px;color:var(--sub)}
-footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:13px;color:var(--sub)}
-footer a{margin-right:14px}
-@media (max-width:760px){main .wrap{grid-template-columns:1fr}form{order:-1}.hero{padding:28px 0 36px}.hero p{font-size:16px}}
+.done{padding:24px 0}
+.done b{display:block;font-size:20px;margin-bottom:6px}
+.no{margin:14px 0 0;font-size:13px;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:16px 0 40px;font-size:14px;color:var(--mute)}
+footer a{display:inline-flex;align-items:center;min-height:44px;margin-right:16px;color:var(--sub);text-decoration:none}
+@media (max-width:860px){.wrap{padding:0 20px}main .wrap{grid-template-columns:1fr;gap:40px}form{order:-1;padding:20px}.hero{padding:32px 0 28px}.hero p{font-size:16px}.pts li{grid-template-columns:1fr;gap:2px}}
 @media (max-width:380px){.two{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-<a class="brand" href="/">곳간<b>링크</b></a>
+<a class="logo" href="/" aria-label="곳간링크 홈"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="6" fill="#12452b"/><path d="M6 13 15 6l9 7" fill="none" stroke="#e0a526" stroke-width="2.6" stroke-linejoin="round"/><rect x="9" y="15" width="12" height="9" fill="#fff"/><path d="M9 19.5h12" stroke="#12452b" stroke-width="1.6"/></svg>곳간링크</a>
 <nav><a href="/#apps">다른 앱 보기</a></nav>
 </div></header>
 
 <section class="hero"><div class="wrap">
-<span class="tag">곳간링크 지원사업 찾기 · 출시 준비 중</span>
-<h1>우리 회사가 받을 수 있는 정부 지원사업, 놓치고 계시진 않나요?</h1>
-<p>곳간링크 지원사업 찾기는 여러 기관에 흩어진 지원사업 공고를 모아, 우리 회사 업력·업종·지역에 맞는 것만 골라 보여 주는 서비스입니다. 지금 출시 준비 중이며, 출시되면 메일로 알려 드립니다.</p>
+<p class="tag"><b>사전예약</b>곳간링크 지원사업 찾기 · 출시 준비 중</p>
+<h1>정부 지원사업 공고 중 우리 회사 업력·업종·지역에 맞는 것만</h1>
+<p>여러 기관에 나뉘어 올라오는 지원사업 공고를 한 목록으로 모으고, 업력·업종·지역 조건으로 신청할 수 있는 것만 추립니다. 출시되면 메일로 한 번 알립니다.</p>
 </div></section>
 
 <main><div class="wrap">
@@ -82,11 +86,13 @@ footer a{margin-right:14px}
 <ul class="pts">
 <li><b>공고를 한곳에</b><span>중기부 등 여러 기관 공고를 한 목록으로 봅니다.</span></li>
 <li><b>맞는 것만</b><span>업력, 업종, 지역 조건으로 우리 회사가 신청할 수 있는 공고만 추립니다.</span></li>
-<li><b>마감 임박 표시</b><span>출시 후 서비스 화면에서 마감이 다가오는 공고를 먼저 보여 드립니다.</span></li>
+<li><b>마감일 순서</b><span>출시 후 서비스 화면에서 마감이 가까운 공고를 위에 둡니다.</span></li>
 </ul>
 <div class="eg" aria-label="예시 화면">
-<small>예시 화면입니다. 실제 공고와 다를 수 있어요.</small>
+<h2>목록 예시</h2>
+<small>예시입니다. 실제 공고와 다릅니다.</small>
 <table>
+<tr><th>공고</th><th>마감</th></tr>
 <tr><td>창업 3년 이내 기업 판로 지원(예시)</td><td>마감 D-5</td></tr>
 <tr><td>제조기업 공정 개선 지원(예시)</td><td>마감 D-12</td></tr>
 <tr><td>지역 소상공인 시설 개선(예시)</td><td>마감 D-20</td></tr>
@@ -97,7 +103,7 @@ footer a{margin-right:14px}
 <form id="f" novalidate>
 <div id="body">
 <h2>출시 알림 받기</h2>
-<p class="lead">이메일만 필수예요. 회사 정보를 알려 주시면 맞는 공고 위주로 준비합니다.</p>
+<p class="lead">이메일만 필수입니다. 회사 정보를 남기면 맞는 공고 위주로 준비합니다.</p>
 <label for="email">이메일 <em>*</em></label>
 <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@company.com" required>
 <div class="two">
