@@ -39,8 +39,11 @@ header nav .cta{background:var(--gold);color:var(--g);font-weight:700;opacity:1;
 
 .hero{background:var(--g);color:#fff;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:center;padding-top:56px;padding-bottom:0}
-.hero h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+.hero h1{font-size:clamp(28px,3.4vw,44px);font-weight:800}
 .hero h1 em{font-style:normal;color:var(--gold)}
+.hero h1 .ln{white-space:nowrap}
+@media(max-width:400px){.hero h1{font-size:26px!important}}
+@media(max-width:340px){.hero h1 .ln{white-space:normal}}
 .hero p{font-size:18px;opacity:.88;margin:18px 0 28px;max-width:34em}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
@@ -212,8 +215,8 @@ footer .links a{padding:0 2px}
 
 <section class="hero" id="top"><div class="wrap">
 <div>
-<h1>찾고, 적고, 정리하는 일을<br><em>앱 하나씩</em> 덜어 드립니다</h1>
-<p>입찰 공고 찾기, 거래처 방문 기록, 흩어진 자산 정리, 외국인 여행 안내, 아이 공부 습관, 사업에 쓸 시장 소식까지. 곳간링크가 직접 만들고 매일 고치는 앱 여섯 개입니다.</p>
+<h1><span class="ln">찾고, 적고, 정리하는 일을</span><br><span class="ln"><em>앱으로 하나씩</em> 덜어 드립니다</span></h1>
+<p>입찰 공고 찾기, 거래처 방문 기록, 흩어진 자산 정리, 외국인 여행 안내, 아이 공부 습관, 사업에 사용할 시장 소식까지.<br>곳간링크가 직접 만들어 갑니다.</p>
 <div class="btns"><a class="btn y" href="#apps">앱 둘러보기</a><a class="btn o" href="#contact">도입·제휴 문의</a></div>
 <ul class="facts"><li>웹에서 바로 사용</li><li>입찰AI Google Play 출시</li><li>개인정보처리방침 공개</li></ul>
 </div>
