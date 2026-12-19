@@ -55,6 +55,7 @@ header nav .cta{background:var(--gold);color:var(--g);font-weight:700;opacity:1;
 .eyebrow{font-size:14px;opacity:.8;margin:0 0 14px}
 .hnums{display:flex;gap:40px;margin:30px 0 48px;padding:18px 0 0;border-top:1px solid #ffffff33;list-style:none}.hnums b{display:block;font-size:28px;line-height:1.15}.hnums span{font-size:14px;opacity:.85}
 @media(max-width:560px){.hnums{margin:18px 0 22px;gap:28px}.hnums b{font-size:22px}}
+.hgap{height:48px}@media(max-width:560px){.hgap{height:22px}}
 .hero .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:30px 0 48px;padding:0;list-style:none;font-size:14px;opacity:.85}
 .hero .facts li::before{content:"✓ ";color:var(--gold);font-weight:800}
 .ph{position:absolute;bottom:-40px;width:clamp(150px,18vw,220px);border-radius:30px;background:#0b1f14;padding:8px;box-shadow:0 24px 50px #0006}
@@ -217,6 +218,7 @@ footer .links a{padding:0 2px}
  .eyebrow{font-size:14px;opacity:.8;margin:0 0 14px}
 .hnums{display:flex;gap:40px;margin:30px 0 48px;padding:18px 0 0;border-top:1px solid #ffffff33;list-style:none}.hnums b{display:block;font-size:28px;line-height:1.15}.hnums span{font-size:14px;opacity:.85}
 @media(max-width:560px){.hnums{margin:18px 0 22px;gap:28px}.hnums b{font-size:22px}}
+.hgap{height:48px}@media(max-width:560px){.hgap{height:22px}}
 .hero .facts{margin:16px 0 18px;gap:4px 16px}
  .ph{width:104px;border-radius:20px;padding:5px}
  .ph img{border-radius:16px}
@@ -262,11 +264,10 @@ footer .links a{padding:0 2px}
 
 <section class="hero" id="top"><div class="wrap">
 <div>
-<p class="eyebrow">곳간링크 · 서울 강동구 산지프레시의 앱 브랜드</p>
 <h1><span class="ln">찾고, 적고, 정리하는 일을</span><br><span class="ln"><em>앱으로 하나씩</em> 덜어 드립니다</span></h1>
 <p>입찰 공고 찾기, 거래처 방문 기록, 흩어진 자산 정리, 외국인 여행 안내, 아이 공부 습관, 사업에 사용할 시장 소식까지.<br>곳간링크가 직접 만들어 갑니다.</p>
 <div class="btns"><a class="btn y" href="#apps">앱 둘러보기</a><a class="btn o" href="#contact">도입·제휴 문의</a></div>
-<ul class="hnums"><li><b>6개</b><span>지금 쓸 수 있는 앱</span></li><li><b>1,050건</b><span>지원사업 공고(12/19 기준)</span></li></ul>
+<div class="hgap"></div>
 </div>
 <section class="news" id="news" aria-label="새소식" aria-roledescription="carousel">
 <div class="news-h"><div class="lbl"><i></i>새소식</div><div class="ctl"><button type="button" class="ar" id="nPrev" aria-label="이전 소식">←</button><span class="cnt" id="nCnt">1 / 5</span><button type="button" class="ar" id="nNext" aria-label="다음 소식">→</button></div></div>
