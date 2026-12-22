@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>곳간링크 | 일과 생활에 필요한 앱</title>
-<meta name="description" content="곳간링크는 일과 생활에 필요한 앱을 만듭니다. 입찰AI, 업무노트, 자산을 한눈에, Korea Near Me, 별빛공부, 곳간링크 데이터까지, 일과 생활에 필요한 정보를 한곳에 모았습니다.">
+<meta name="description" content="곳간링크는 일과 생활에 필요한 앱을 만듭니다. 입찰AI, 업무노트, 곳간링크 자산, Korea Near Me, 별빛공부, 곳간링크 데이터까지, 일과 생활에 필요한 정보를 한곳에 모았습니다.">
 <meta name="naver-site-verification" content="e429ecc09834bd6d85894c503ae4c01645ae1163">
 <link rel="canonical" href="https://gotganlink.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="곳간링크">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="곳간링크 | 일과 생활에 필요한 앱">
-<meta property="og:description" content="곳간링크는 일과 생활에 필요한 앱을 만듭니다. 입찰AI, 업무노트, 자산을 한눈에, Korea Near Me, 별빛공부, 곳간링크 데이터까지, 일과 생활에 필요한 정보를 한곳에 모았습니다.">
+<meta property="og:description" content="곳간링크는 일과 생활에 필요한 앱을 만듭니다. 입찰AI, 업무노트, 곳간링크 자산, Korea Near Me, 별빛공부, 곳간링크 데이터까지, 일과 생활에 필요한 정보를 한곳에 모았습니다.">
 <meta property="og:url" content="https://gotganlink.com/">
 <meta property="og:image" content="https://gotganlink.com/img/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -205,6 +205,35 @@ footer .links a{padding:0 2px}
  .ph img{border-radius:16px}
  .row ul{padding:10px 8px}
 }
+
+/* 10초 체험 (12/22) */
+.try{background:var(--g);color:#fff;padding:8px 0 64px}
+.try .pill{display:inline-block;background:var(--gold);color:var(--g);font-weight:800;font-size:15px;padding:6px 14px;border-radius:999px;margin:0 0 16px}
+.try .tgrid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.try .tc{background:#fff;color:var(--ink);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:12px;min-height:100%}
+.try .tc .k{font-size:13px;font-weight:700;color:var(--g2);display:flex;justify-content:space-between;gap:8px}
+.try .tc .k i{font-style:normal;font-weight:700;font-size:11.5px;color:var(--sub);background:#efeadf;border-radius:6px;padding:2px 7px;white-space:nowrap}
+.try .tc h3{margin:0;font-size:20px;line-height:1.35}
+.try .box{background:#f3f1ec;border-radius:14px;padding:14px;flex:1;display:flex;flex-direction:column;gap:8px}
+.try label.f{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px}
+.try label.f span{white-space:nowrap}
+.try label.f input{border:0;outline:0;text-align:right;font-weight:700;font-size:15px;font-family:inherit;flex:1;width:auto;min-width:0;background:transparent;color:var(--ink)}
+.try .res{background:var(--g);color:#fff;border-radius:10px;padding:12px;font-size:14px;font-weight:700}
+.try .res b{color:var(--gold);font-size:22px;margin-left:4px}
+.try .sm{font-size:12.5px;color:var(--sub);margin:0}
+.try .chips{display:flex;flex-wrap:wrap;gap:6px}
+.try .chips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-weight:600;font-size:13px;font-family:inherit;color:var(--ink);cursor:pointer}
+.try .chips button[aria-pressed=true]{background:var(--g);border-color:var(--g);color:#fff}
+.try ul.ex{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.try ul.ex li{background:#fff;border-radius:8px;padding:8px 12px;font-size:13.5px;display:flex;justify-content:space-between;gap:8px}
+.try ul.ex li b{color:#c0392b;font-size:12.5px;white-space:nowrap}
+.try .q{text-align:center;font-weight:800;font-size:20px;margin:4px 0}
+.try .ans{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.try .ans button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px;font-weight:700;font-size:15px;font-family:inherit;color:var(--ink);cursor:pointer}
+.try .ans button.ok{background:#e6f4ea;border-color:var(--g2);color:var(--g2)}
+.try .ans button.no{background:#fdecea;border-color:#e0a0a0;color:#b03a2e}
+.try .tc .btn{justify-content:center;text-align:center}
+@media(max-width:900px){.try .tgrid3{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -223,7 +252,7 @@ footer .links a{padding:0 2px}
 <section class="news" id="news" aria-label="새소식" aria-roledescription="carousel">
 <div class="news-h"><div class="lbl"><i></i>새소식</div><div class="ctl"><button type="button" class="ar" id="nPrev" aria-label="이전 소식">←</button><span class="cnt" id="nCnt">1 / 5</span><button type="button" class="ar" id="nNext" aria-label="다음 소식">→</button></div></div>
 <div class="deck" id="deck">
-<a class="card" href="support/" style="--ac:#b7791f;--ac2:#f2c25a" aria-roledescription="slide"><div class="tx"><div class="meta"><span class="tag new">사전예약</span><time>12.19</time></div><h3>지원사업 찾기, 출시 알림 받기</h3><p>흩어진 정부 지원사업 공고 중 우리 회사 업력·업종·지역에 맞는 것만 골라 보여 주는 서비스를 준비하고 있어요. 이메일만 남기면 출시될 때 알려 드려요.</p><span class="go">알림 신청하기</span></div><div class="vis" aria-hidden="true"><div class="icon"><img src="shots/i-data.png" alt=""></div><span class="spark" style="left:18%;top:20%">✦</span><span class="spark" style="right:16%;bottom:18%;animation-delay:1.1s">✦</span></div></a>
+<a class="card" href="https://jiwon.gotganlink.com/" style="--ac:#b7791f;--ac2:#f2c25a" aria-roledescription="slide"><div class="tx"><div class="meta"><span class="tag new">새 서비스</span><time>12.19</time></div><h3>정부 지원사업 찾기를 열었어요</h3><p>흩어진 정부 지원사업 공고를 지역·업종별로 모아 볼 수 있어요. 민간 서비스이며 정부 기관이 아닙니다.</p><span class="go">공고 검색하기</span></div><div class="vis" aria-hidden="true"><div class="icon"><img src="shots/i-jiwon.png" alt=""></div><span class="spark" style="left:18%;top:20%">✦</span><span class="spark" style="right:16%;bottom:18%;animation-delay:1.1s">✦</span></div></a>
 <a class="card" href="#study" style="--ac:#4b2fb0;--ac2:#8a6cf0" aria-roledescription="slide"><div class="tx"><div class="meta"><span class="tag">새 앱</span><time>12.18</time></div><h3>별빛공부를 홈페이지에 추가했어요</h3><p>문제를 풀어 몬스터를 물리치는 초등 4~6학년 공부 게임. 광고·결제·회원가입이 없어요.</p><span class="go">별빛공부 보기</span></div><div class="vis" aria-hidden="true"><div class="icon"><img src="shots/i-study.png" alt=""></div><span class="spark" style="left:18%;top:20%">✦</span><span class="spark" style="right:16%;bottom:18%;animation-delay:1.1s">✦</span></div></a>
 <a class="card" href="apps/bid.html" style="--ac:#1f2d6b;--ac2:#4a64c8" aria-roledescription="slide"><div class="tx"><div class="meta"><span class="tag">업데이트</span><time>12.18</time></div><h3>입찰AI, Google Play에서 받으세요</h3><p>나라장터 입찰 AI. 지금은 공사 공고부터, 용역·물품은 준비 중이에요. 예상 경쟁과 AI 예상 투찰가를 미리 확인하세요.</p><span class="go">자세히 보기</span></div><div class="vis" aria-hidden="true"><div class="phone"><img src="shots/bid.jpg" alt="" loading="lazy"></div></div></a>
 <a class="card" href="apps/note.html" style="--ac:#1d6b43;--ac2:#45a874" aria-roledescription="slide"><div class="tx"><div class="meta"><span class="tag">업데이트</span><time>12.18</time></div><h3>업무노트 휴대폰 화면 새 단장</h3><p>거래처 방문 기록을 휴대폰에서 더 쉽게. 아래 메뉴를 정리하고 휴대폰 연락처에서 담당자를 바로 불러올 수 있어요.</p><span class="go">자세히 보기</span></div><div class="vis" aria-hidden="true"><div class="phone"><img src="shots/note.jpg" alt="" loading="lazy"></div></div></a>
@@ -233,13 +262,52 @@ footer .links a{padding:0 2px}
 </section>
 </div></section>
 
+
+<section class="try" id="try" aria-label="10초 체험"><div class="wrap">
+<p class="pill">10초 체험</p>
+<div class="tgrid3">
+<div class="tc">
+<div class="k">나라장터 입찰 AI<i>예시 화면</i></div>
+<h3>투찰가, 바로 계산해 보기</h3>
+<div class="box">
+<label class="f"><span>기초금액(원)</span><input id="tBase" inputmode="numeric" value="100,000,000" aria-label="기초금액"></label>
+<label class="f"><span>낙찰하한율(%)</span><input id="tRate" inputmode="decimal" value="87.745" aria-label="낙찰하한율"></label>
+<div class="res" aria-live="polite"><span style="display:block;font-size:13px">하한선 금액</span><b id="tOut" style="margin-left:0">87,745,000원</b></div>
+<p class="sm">예시 계산입니다. 실제 하한선은 공고의 예정가격·평가 기준에 따라 달라요.</p>
+</div>
+<a class="btn y" href="https://bid.gotganlink.com/calculator">계산기 열기 →</a>
+</div>
+<div class="tc">
+<div class="k">정부 지원사업 찾기<i>예시 화면</i></div>
+<h3>우리 지역 공고만 보기</h3>
+<div class="box">
+<div class="chips" id="tReg"><button type="button" aria-pressed="true" data-r="서울">서울</button><button type="button" aria-pressed="false" data-r="경기">경기</button><button type="button" aria-pressed="false" data-r="부산">부산</button></div>
+<ul class="ex" id="tList"></ul>
+<p class="sm">민간 서비스입니다. 정부 기관이 아니며, 신청은 각 공고의 기관 누리집에서 합니다.</p>
+</div>
+<a class="btn y" href="https://jiwon.gotganlink.com/">공고 검색하기 →</a>
+</div>
+<div class="tc">
+<div class="k">별빛공부 · 초등 4~6학년<i>예시 문제</i></div>
+<h3>문제 1개 풀어 보기</h3>
+<div class="box">
+<p class="q">3/4 + 1/8 = ?</p>
+<div class="ans" id="tAns"><button type="button">4/12</button><button type="button" data-ok="1">7/8</button><button type="button">4/8</button><button type="button">1/2</button></div>
+<p class="sm" id="tMsg" aria-live="polite">맞히면 몬스터에게 별 공격!</p>
+</div>
+<a class="btn y" href="#study">별빛공부 보기 →</a>
+</div>
+</div>
+</div></section>
+
 <nav class="row" aria-label="앱 바로가기"><ul>
 <li><a href="apps/bid.html"><img class="ic" src="shots/i-bid.png" alt="" width="56" height="56">입찰AI<small>맞는 입찰만</small></a></li>
 <li><a href="apps/note.html"><img class="ic" src="shots/i-note.png" alt="" width="56" height="56">업무노트<small>방문·거래처 기록</small></a></li>
-<li><a href="apps/asset.html"><img class="ic" src="shots/i-asset.png" alt="" width="56" height="56">자산을 한눈에<small>예금·주식·코인</small></a></li>
+<li><a href="apps/asset.html"><img class="ic" src="shots/i-asset.png" alt="" width="56" height="56">곳간링크 자산<small>예금·주식·코인</small></a></li>
 <li><a href="apps/near.html"><img class="ic" src="shots/i-near.png" alt="" width="56" height="56">Korea Near Me<small>외국인 여행 지도</small></a></li>
 <li><a href="#study"><img class="ic" src="shots/i-study.png" alt="" width="56" height="56">별빛공부<small>초등 공부 게임</small></a></li>
 <li><a href="apps/data.html"><img class="ic" src="shots/i-data.png" alt="" width="56" height="56">곳간링크 데이터<small>사업 소식 레이더</small></a></li>
+<li><a href="https://jiwon.gotganlink.com/"><img class="ic" src="shots/i-jiwon.png" alt="" width="56" height="56">정부 지원사업 찾기<small>민간 서비스 · 정부 기관 아님</small></a></li>
 </ul></nav>
 
 <main id="apps">
@@ -250,7 +318,7 @@ footer .links a{padding:0 2px}
 <p class="lead">수백 건의 공고를 일일이 열어 보지 않아도 됩니다. 관심키워드와 지역·면허에 맞는 공고를 모아 보여 주고, 예상 경쟁과 AI 제안 투찰가를 미리 알려 드립니다.</p>
 <ul class="pts"><li>관심키워드·지역·면허에 맞는 공고만 모아 보기</li><li>예상 경쟁과 AI 예상 투찰가 확인</li><li>새 공고·투찰 마감·개찰 결과 휴대폰 알림</li></ul>
 <div class="btns"><a class="btn gr" href="https://play.google.com/store/apps/details?id=kr.gotganlink.bid">Google Play에서 받기</a><a class="btn ln" href="https://bid.gotganlink.com/">웹에서 시작하기</a><a class="btn ln" href="apps/bid.html">자세히 보기 →</a></div>
-<p class="price1">무료: 공고 검색·개찰결과, AI 하루 1회 · 유료: AI 이용권(Google Play 앱에서 구매, 판매 시작 시 안내)</p>
+<p class="price1">무료: 공고 검색·개찰결과, AI 하루 1회(월 10회까지) · 유료: AI 이용권(Google Play 앱에서 구매)</p>
 <p class="note"><a href="https://bid.gotganlink.com/privacy.html">개인정보처리방침</a></p>
 </div>
 <a class="stage" href="apps/bid.html" aria-label="자세히 보기"><div class="ph"><img src="shots/bid.jpg" alt="입찰AI 대시보드 화면(예시 공고)" width="540" height="1169" loading="lazy"></div></a>
@@ -262,7 +330,7 @@ footer .links a{padding:0 2px}
 <h2><a class="dl" href="apps/note.html">다음에 누구를 찾아갈지, 휴대폰이 기억합니다</a></h2>
 <p class="lead">거래처, 방문 기록, 해야 할 일을 한곳에 적어 두는 영업 수첩입니다. 현장에서 바로 적고 사무실에서 이어 봅니다.</p>
 <ul class="pts"><li>거래처별 방문 기록을 한 화면에</li><li>해야 할 일과 다음 방문 정리</li><li>휴대폰과 PC에서 같은 기록</li></ul>
-<p class="price1">전부 무료 · 유료 기능 없음(현재)</p>
+<p class="price1">유료 기능 없음(현재)</p>
 <div class="btns"><a class="btn gr" href="https://note.gotganlink.com/">웹에서 시작하기</a><a class="btn ln" href="apps/note.html">자세히 보기 →</a></div>
 </div>
 <a class="stage" href="apps/note.html" aria-label="자세히 보기"><div class="ph"><img src="shots/note.jpg" alt="업무노트 거래처 목록 화면(예시 데이터)" width="540" height="1169" loading="lazy"></div></a>
@@ -270,28 +338,28 @@ footer .links a{padding:0 2px}
 
 <section class="app" id="asset"><div class="wrap">
 <div class="txt">
-<div class="tag"><img src="shots/i-asset.png" alt="">자산을 한눈에 · 개인 자산</div>
+<div class="tag"><img src="shots/i-asset.png" alt="">곳간링크 자산 · 개인 자산</div>
 <h2><a class="dl" href="apps/asset.html">흩어진 예금·주식·코인을 한 장에</a></h2>
 <p class="lead">여러 곳에 나뉜 자산을 한곳에 모아 보고, AI가 지금 상황을 쉬운 말로 풀어 드립니다.</p>
 <ul class="pts"><li>예금, 주식, 코인을 한 화면에서</li><li>AI가 자산 현황을 쉽게 설명</li><li>원할 때 계정과 데이터 삭제</li></ul>
 <div class="btns"><a class="btn gr" href="https://asset.gotganlink.com/">웹에서 시작하기</a><a class="btn ln" href="apps/asset.html">자세히 보기 →</a></div>
-<p class="price1">전부 무료 · 로그인 없이 시작, 구글 또는 이메일 로그인</p>
+<p class="price1">로그인 없이 시작, 원하면 구글·이메일로 로그인</p>
 <p class="note"><a href="privacy.html">개인정보처리방침</a> · <a href="delete-account.html">계정 삭제</a></p>
 </div>
-<a class="stage" href="apps/asset.html" aria-label="자세히 보기"><div class="ph"><img src="shots/asset.jpg" alt="자산을 한눈에 포트폴리오 화면(예시 자산)" width="540" height="1169" loading="lazy"></div></a>
+<a class="stage" href="apps/asset.html" aria-label="자세히 보기"><div class="ph"><img src="shots/asset.jpg" alt="곳간링크 자산 포트폴리오 화면(예시 자산)" width="540" height="1169" loading="lazy"></div></a>
 </div></section>
 
 <section class="app" id="near"><div class="wrap">
 <div class="txt">
 <div class="tag"><img src="shots/i-near.png" alt="">Korea Near Me · 외국인 여행자</div>
 <h2><a class="dl" href="apps/near.html">한국 여행 중 필요한 곳, 10개 언어 지도로</a></h2>
-<p class="lead">주변 무료 와이파이, 화장실, 병원, 약국, 숙소를 지도에서 바로 찾고, 급할 때는 112·119·1330에 한 번에 전화합니다.</p>
-<ul class="pts"><li>10개 언어 지원</li><li>와이파이·화장실·병원·약국·숙소 지도</li><li>112·119·1330 긴급 전화 바로 연결</li></ul>
+<p class="lead">주변 화장실, 병원, 약국, 숙소를 지도에서 바로 찾고, 급할 때는 112·119·1330에 한 번에 전화합니다.</p>
+<ul class="pts"><li>10개 언어 지원</li><li>화장실·병원·약국·숙소 지도</li><li>112·119·1330 긴급 전화 바로 연결</li></ul>
 <div class="btns"><a class="btn gr" href="https://near.gotganlink.com/">Open on the web</a><a class="btn ln" href="apps/near.html">자세히 보기 →</a></div>
 <p class="price1">전부 무료 · 가입 없이 사용</p>
 <p class="note"><a href="https://near.gotganlink.com/privacy.html">Privacy</a></p>
 </div>
-<a class="stage" href="apps/near.html" aria-label="자세히 보기"><div class="ph"><img src="shots/near.jpg" alt="Korea Near Me 와이파이 지도 화면" width="540" height="960" loading="lazy"></div></a>
+<a class="stage" href="apps/near.html" aria-label="자세히 보기"><div class="ph"><img src="shots/near.jpg" alt="Korea Near Me 지도 화면" width="540" height="960" loading="lazy"></div></a>
 </div></section>
 
 <section class="app" id="study"><div class="wrap">
@@ -301,7 +369,7 @@ footer .links a{padding:0 2px}
 <p class="lead">수학·국어·영어 문제를 풀고 독서 기록을 남기며 매일 조금씩 공부하는 습관을 만듭니다. 보호자는 부모 폰에서 아이의 기록을 볼 수 있습니다.</p>
 <ul class="pts"><li>학년에 맞는 문제와 틀린 문제 다시 풀기</li><li>출석·미션·도감으로 매일 이어지는 공부</li><li>보호자 화면에서 학습 기록 확인(선택)</li></ul>
 <div class="btns"><a class="btn gr" href="https://study.gotganlink.com/">웹에서 시작하기</a></div>
-<p class="price1">전부 무료 · 가입 없이 사용 · 광고 없음</p>
+<p class="price1">광고 없음</p>
 <p class="note"><a href="https://study.gotganlink.com/privacy.html">개인정보처리방침</a></p>
 </div>
 <a class="stage" href="https://study.gotganlink.com/" aria-label="별빛공부 열기"><img class="bigic" src="shots/i-study.png" alt="별빛공부 아이콘" width="256" height="256" loading="lazy"></a>
@@ -313,7 +381,7 @@ footer .links a{padding:0 2px}
 <h2><a class="dl" href="apps/data.html">사업과 영업에 쓸 소식만 골라서</a></h2>
 <p class="lead">개업·폐업, 수입 원가, 축제·행사처럼 매출과 바로 이어지는 시장 소식을 모아 알려 드립니다.</p>
 <ul class="pts"><li>수입 원가 변화</li><li>지역 축제·행사 일정</li><li>새로 연 가게와 문 닫은 가게</li></ul>
-<p class="price1">준비 중 · 처음 4주는 무료로 운영할 계획</p>
+<p class="price1">준비 중</p>
 <div class="btns"><span class="btn off">곧 열립니다</span><a class="btn ln" href="apps/data.html">자세히 보기 →</a></div>
 </div>
 <a class="stage" href="apps/data.html" aria-label="자세히 보기"><img class="bigic" src="shots/i-data.png" alt="곳간링크 데이터 아이콘" width="256" height="256" loading="lazy"></a>
@@ -329,7 +397,7 @@ footer .links a{padding:0 2px}
 <div>
 <h2>믿고 맡기실 수 있도록</h2>
 <div class="tgrid">
-<div><b>개인정보처리방침 공개</b><span>입찰AI, 자산을 한눈에, Korea Near Me는 처리방침을 공개했습니다. 업무노트는 공개 준비 중입니다.</span></div>
+<div><b>개인정보처리방침 공개</b><span>입찰AI, 업무노트, 곳간링크 자산, Korea Near Me, 별빛공부는 처리방침을 공개했습니다.</span></div>
 <div><b>언제든 계정 삭제</b><span>앱 안에서, 또는 <a href="delete-account.html">삭제 안내</a>로 요청하세요.</span></div>
 <div><b>공개된 공식 자료 사용</b><span>나라장터처럼 공개된 공식 출처의 자료를 씁니다.</span></div>
 <div><b>사업자 정보 공개</b><span>등록번호와 통신판매업 신고번호를 아래에 밝힙니다.</span></div>
@@ -345,7 +413,7 @@ footer .links a{padding:0 2px}
 
 <footer id="company"><div class="wrap">
 <div class="top"><a class="brand" href="#top">곳간<b>링크</b></a>
-<div class="links"><a href="https://bid.gotganlink.com/privacy.html">입찰AI 개인정보처리방침</a><a href="privacy.html">자산을 한눈에 개인정보처리방침</a><a href="https://near.gotganlink.com/privacy.html">Korea Near Me 개인정보처리방침</a><a href="https://study.gotganlink.com/privacy.html">별빛공부 개인정보처리방침</a><a href="delete-account.html">계정·데이터 삭제 안내</a><a href="mailto:cs@gotganlink.com">문의</a></div></div>
+<div class="links"><a href="https://bid.gotganlink.com/privacy.html">입찰AI 개인정보처리방침</a><a href="privacy.html">곳간링크 자산 개인정보처리방침</a><a href="https://near.gotganlink.com/privacy.html">Korea Near Me 개인정보처리방침</a><a href="https://study.gotganlink.com/privacy.html">별빛공부 개인정보처리방침</a><a href="https://note.gotganlink.com/__access/legal/privacy">업무노트 개인정보처리방침</a><a href="delete-account.html">계정·데이터 삭제 안내</a><a href="mailto:cs@gotganlink.com">문의</a></div></div>
 <dl>
 <div><dt>상호</dt><dd>산지프레시 (SANJI FRESH) · 브랜드 곳간링크</dd></div>
 <div><dt>대표자</dt><dd>양준모</dd></div>
@@ -356,7 +424,7 @@ footer .links a{padding:0 2px}
 <div><dt>개인정보 보호책임자</dt><dd>양준모</dd></div>
 <div><dt>이메일</dt><dd>cs@gotganlink.com</dd></div>
 </dl>
-<p class="cp">© 2026 산지프레시 (SANJI FRESH). 곳간링크는 산지프레시의 앱 브랜드입니다. 개인정보처리방침은 앱별로 따로 있습니다(업무노트는 준비 중).</p>
+<p class="cp">© 2026 산지프레시 (SANJI FRESH). 곳간링크는 산지프레시의 앱 브랜드입니다. 개인정보처리방침은 앱별로 따로 있습니다.</p>
 </div></footer>
 <script>(function(){var els=document.querySelectorAll('[data-bg]');function go(e){e.style.backgroundImage='url('+e.getAttribute('data-bg')+')'}if(!('IntersectionObserver'in window)){els.forEach(go);return}var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){go(x.target);io.unobserve(x.target)}})},{rootMargin:'400px'});els.forEach(function(e){io.observe(e)})})();</script>
 <script>
@@ -376,6 +444,20 @@ d.addEventListener('mouseenter',function(){pause(true)});d.addEventListener('mou
 document.addEventListener('visibilitychange',function(){pause(document.hidden)});
 var x0=null;d.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;pause(true)},{passive:true});d.addEventListener('touchend',function(e){if(x0==null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;hold=false;box.classList.remove('paused');if(Math.abs(dx)>40)show(i+(dx<0?1:-1));else restart()});
 show(0)})();
+</script>
+<script>
+(function(){
+var b=document.getElementById('tBase'),r=document.getElementById('tRate'),o=document.getElementById('tOut');
+function num(v){return parseFloat(String(v).replace(/[^0-9.]/g,''))||0}
+function calc(){var v=Math.floor(num(b.value)*num(r.value)/100);o.textContent=v.toLocaleString('ko-KR')+'원'}
+b.addEventListener('input',function(){var n=String(b.value).replace(/[^0-9]/g,'');b.value=n?Number(n).toLocaleString('ko-KR'):'';calc()});r.addEventListener('input',calc);
+var ex={'서울':['소상공인 경영 개선 지원(예시)','D-3','온라인 판로 지원(예시)','D-9','시설 개선 지원(예시)','D-14'],'경기':['창업 초기 사업화 지원(예시)','D-5','수출 바우처(예시)','D-11','고용 환경 개선(예시)','D-20'],'부산':['지역 특화 제품 판로(예시)','D-2','스마트 상점 지원(예시)','D-8','청년 창업 공간(예시)','D-17']};
+var L=document.getElementById('tList'),R=document.getElementById('tReg');
+function show(k){var a=ex[k],h='';for(var i=0;i<a.length;i+=2)h+='<li><span>'+a[i]+'</span><b>'+a[i+1]+'</b></li>';L.innerHTML=h}
+R.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;[].forEach.call(R.children,function(c){c.setAttribute('aria-pressed',c===t?'true':'false')});show(t.dataset.r)});show('서울');
+var A=document.getElementById('tAns'),M=document.getElementById('tMsg');
+A.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;[].forEach.call(A.children,function(c){c.className=''});if(t.dataset.ok){t.className='ok';M.textContent='정답! 몬스터에게 별 공격 ✦'}else{t.className='no';M.textContent='아쉬워요. 분모를 8로 맞춰 보세요.'}});
+})();
 </script>
 </body>
 </html>
