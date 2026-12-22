@@ -205,6 +205,35 @@ footer .links a{padding:0 2px}
  .ph img{border-radius:16px}
  .row ul{padding:10px 8px}
 }
+
+/* 10초 체험 (12/22) */
+.try{background:var(--g);color:#fff;padding:8px 0 64px}
+.try .pill{display:inline-block;background:var(--gold);color:var(--g);font-weight:800;font-size:15px;padding:6px 14px;border-radius:999px;margin:0 0 16px}
+.try .tgrid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.try .tc{background:#fff;color:var(--ink);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:12px;min-height:100%}
+.try .tc .k{font-size:13px;font-weight:700;color:var(--g2);display:flex;justify-content:space-between;gap:8px}
+.try .tc .k i{font-style:normal;font-weight:700;font-size:11.5px;color:var(--sub);background:#efeadf;border-radius:6px;padding:2px 7px;white-space:nowrap}
+.try .tc h3{margin:0;font-size:20px;line-height:1.35}
+.try .box{background:#f3f1ec;border-radius:14px;padding:14px;flex:1;display:flex;flex-direction:column;gap:8px}
+.try label.f{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px}
+.try label.f span{white-space:nowrap}
+.try label.f input{border:0;outline:0;text-align:right;font-weight:700;font-size:15px;font-family:inherit;flex:1;width:auto;min-width:0;background:transparent;color:var(--ink)}
+.try .res{background:var(--g);color:#fff;border-radius:10px;padding:12px;font-size:14px;font-weight:700}
+.try .res b{color:var(--gold);font-size:22px;margin-left:4px}
+.try .sm{font-size:12.5px;color:var(--sub);margin:0}
+.try .chips{display:flex;flex-wrap:wrap;gap:6px}
+.try .chips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-weight:600;font-size:13px;font-family:inherit;color:var(--ink);cursor:pointer}
+.try .chips button[aria-pressed=true]{background:var(--g);border-color:var(--g);color:#fff}
+.try ul.ex{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.try ul.ex li{background:#fff;border-radius:8px;padding:8px 12px;font-size:13.5px;display:flex;justify-content:space-between;gap:8px}
+.try ul.ex li b{color:#c0392b;font-size:12.5px;white-space:nowrap}
+.try .q{text-align:center;font-weight:800;font-size:20px;margin:4px 0}
+.try .ans{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.try .ans button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px;font-weight:700;font-size:15px;font-family:inherit;color:var(--ink);cursor:pointer}
+.try .ans button.ok{background:#e6f4ea;border-color:var(--g2);color:var(--g2)}
+.try .ans button.no{background:#fdecea;border-color:#e0a0a0;color:#b03a2e}
+.try .tc .btn{justify-content:center;text-align:center}
+@media(max-width:900px){.try .tgrid3{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -231,6 +260,44 @@ footer .links a{padding:0 2px}
 </div>
 <div class="bars" id="dots" role="tablist" aria-label="소식 고르기"></div>
 </section>
+</div></section>
+
+
+<section class="try" id="try" aria-label="10초 체험"><div class="wrap">
+<p class="pill">10초 체험</p>
+<div class="tgrid3">
+<div class="tc">
+<div class="k">나라장터 입찰 AI<i>예시 화면</i></div>
+<h3>투찰가, 바로 계산해 보기</h3>
+<div class="box">
+<label class="f"><span>기초금액(원)</span><input id="tBase" inputmode="numeric" value="100,000,000" aria-label="기초금액"></label>
+<label class="f"><span>낙찰하한율(%)</span><input id="tRate" inputmode="decimal" value="87.745" aria-label="낙찰하한율"></label>
+<div class="res" aria-live="polite"><span style="display:block;font-size:13px">하한선 금액</span><b id="tOut" style="margin-left:0">87,745,000원</b></div>
+<p class="sm">예시 계산입니다. 실제 하한선은 공고의 예정가격·평가 기준에 따라 달라요.</p>
+</div>
+<a class="btn y" href="https://bid.gotganlink.com/calculator">계산기 열기 →</a>
+</div>
+<div class="tc">
+<div class="k">정부 지원사업 찾기<i>예시 화면</i></div>
+<h3>우리 지역 공고만 보기</h3>
+<div class="box">
+<div class="chips" id="tReg"><button type="button" aria-pressed="true" data-r="서울">서울</button><button type="button" aria-pressed="false" data-r="경기">경기</button><button type="button" aria-pressed="false" data-r="부산">부산</button></div>
+<ul class="ex" id="tList"></ul>
+<p class="sm">민간 서비스입니다. 정부 기관이 아니며, 신청은 각 공고의 기관 누리집에서 합니다.</p>
+</div>
+<a class="btn y" href="https://jiwon.gotganlink.com/">공고 검색하기 →</a>
+</div>
+<div class="tc">
+<div class="k">별빛공부 · 초등 4~6학년<i>예시 문제</i></div>
+<h3>문제 1개 풀어 보기</h3>
+<div class="box">
+<p class="q">3/4 + 1/8 = ?</p>
+<div class="ans" id="tAns"><button type="button">4/12</button><button type="button" data-ok="1">7/8</button><button type="button">4/8</button><button type="button">1/2</button></div>
+<p class="sm" id="tMsg" aria-live="polite">맞히면 몬스터에게 별 공격!</p>
+</div>
+<a class="btn y" href="#study">별빛공부 보기 →</a>
+</div>
+</div>
 </div></section>
 
 <nav class="row" aria-label="앱 바로가기"><ul>
@@ -377,6 +444,20 @@ d.addEventListener('mouseenter',function(){pause(true)});d.addEventListener('mou
 document.addEventListener('visibilitychange',function(){pause(document.hidden)});
 var x0=null;d.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;pause(true)},{passive:true});d.addEventListener('touchend',function(e){if(x0==null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;hold=false;box.classList.remove('paused');if(Math.abs(dx)>40)show(i+(dx<0?1:-1));else restart()});
 show(0)})();
+</script>
+<script>
+(function(){
+var b=document.getElementById('tBase'),r=document.getElementById('tRate'),o=document.getElementById('tOut');
+function num(v){return parseFloat(String(v).replace(/[^0-9.]/g,''))||0}
+function calc(){var v=Math.floor(num(b.value)*num(r.value)/100);o.textContent=v.toLocaleString('ko-KR')+'원'}
+b.addEventListener('input',function(){var n=String(b.value).replace(/[^0-9]/g,'');b.value=n?Number(n).toLocaleString('ko-KR'):'';calc()});r.addEventListener('input',calc);
+var ex={'서울':['소상공인 경영 개선 지원(예시)','D-3','온라인 판로 지원(예시)','D-9','시설 개선 지원(예시)','D-14'],'경기':['창업 초기 사업화 지원(예시)','D-5','수출 바우처(예시)','D-11','고용 환경 개선(예시)','D-20'],'부산':['지역 특화 제품 판로(예시)','D-2','스마트 상점 지원(예시)','D-8','청년 창업 공간(예시)','D-17']};
+var L=document.getElementById('tList'),R=document.getElementById('tReg');
+function show(k){var a=ex[k],h='';for(var i=0;i<a.length;i+=2)h+='<li><span>'+a[i]+'</span><b>'+a[i+1]+'</b></li>';L.innerHTML=h}
+R.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;[].forEach.call(R.children,function(c){c.setAttribute('aria-pressed',c===t?'true':'false')});show(t.dataset.r)});show('서울');
+var A=document.getElementById('tAns'),M=document.getElementById('tMsg');
+A.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;[].forEach.call(A.children,function(c){c.className=''});if(t.dataset.ok){t.className='ok';M.textContent='정답! 몬스터에게 별 공격 ✦'}else{t.className='no';M.textContent='아쉬워요. 분모를 8로 맞춰 보세요.'}});
+})();
 </script>
 </body>
 </html>
