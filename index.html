@@ -246,12 +246,22 @@ footer .pol li a{padding:0 15px;font-size:14px}
 .try .ans button.no{background:#fdecea;border-color:#e0a0a0;color:#b03a2e}
 .try .tc .btn{justify-content:center;text-align:center}
 @media(max-width:900px){.try .tgrid3{grid-template-columns:1fr}}
+
+/* 앱 출시 대행 안내 (12/25) */
+.svc{padding:56px 0;background:var(--bg)}
+.svc-b{display:flex;align-items:center;justify-content:space-between;gap:20px 32px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px}
+.svc h2{font-size:clamp(23px,2.8vw,32px);font-weight:800}
+.svc p{margin:10px 0 0;color:var(--sub);font-size:17px}
+.svc .svc-t{margin:0 0 10px;color:var(--g2);font-weight:700;font-size:15px}
+.svc .wait{background:#ece6d8;color:var(--sub);font-size:13px;border-radius:999px;padding:3px 11px;margin-left:6px}
+.svc .btn{flex:none}
+@media(max-width:700px){.svc{padding:40px 0}.svc-b{flex-direction:column;align-items:flex-start;padding:22px}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
 <a class="brand" href="#top">곳간<b>링크</b></a>
-<nav><a href="#apps">앱</a><a href="#trust">개인정보 보호</a><a href="#company">회사 정보</a><a class="cta" href="#contact">문의하기</a></nav>
+<nav><a href="#apps">앱</a><a href="agency/">앱 출시 대행</a><a href="#trust">개인정보 보호</a><a href="#company">회사 정보</a><a class="cta" href="#contact">문의하기</a></nav>
 </div></header>
 
 <section class="hero" id="top"><div class="wrap">
@@ -399,6 +409,15 @@ footer .pol li a{padding:0 15px;font-size:14px}
 <a class="stage" href="apps/data.html" aria-label="자세히 보기"><img class="bigic" src="shots/i-data.png" alt="곳간링크 데이터 아이콘" width="256" height="256" loading="lazy"></a>
 </div></section>
 </main>
+
+<!--앱 대행 시작-->
+<section class="svc" id="agency"><div class="wrap"><div class="svc-b">
+<div><p class="svc-t">앱 출시 대행 · 30일 점검 <span class="wait">준비 중</span></p>
+<h2>직접 만든 앱이 있으신가요?</h2>
+<p>안드로이드 앱의 구글플레이 출시를 대행하고, 출시한 앱은 30일 동안 7일마다 점검해 드립니다.</p></div>
+<a class="btn gr" href="agency/">자세히 보기 →</a>
+</div></div></section>
+<!--앱 대행 끝-->
 
 <section class="band" data-bg="img/hero.webp"><div class="wrap">
 <h2>곳간에 필요한 것을 채워 두듯</h2>
