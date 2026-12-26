@@ -43,23 +43,27 @@ nav a.ask{color:var(--gold);font-weight:700;box-shadow:inset 0 -2px var(--gold)}
 .hero h1 em{font-style:normal;color:var(--gold)}
 .hero p{font-size:19px;margin:22px 0 30px;opacity:.93}
 .look{display:inline-flex;align-items:center;gap:14px;min-height:54px;padding:0 34px;border-radius:999px;background:var(--gold);color:#14351f;font-weight:800;text-decoration:none;font-size:17px}
-.fan{position:relative;height:100%;min-height:400px;align-self:stretch}
-.ph{background:#10151a;border-radius:30px;padding:7px;box-shadow:0 22px 44px #0000005c}
-.ph img{width:100%;border-radius:23px;background:#fff;aspect-ratio:9/18.4;object-fit:cover;object-position:top}
-.fan .ph{position:absolute;width:34%;max-width:200px}
-.fan .pa{left:4%;top:44px;transform:rotate(-7deg)}
-.fan .pc{right:2%;top:52px;transform:rotate(7deg)}
-.fan .pb{left:32%;width:36%;max-width:212px;top:20px;z-index:2}
 .hero h1{position:relative}
 .tick{position:absolute;right:26px;top:-34px;width:34px;height:32px}
+.barn{display:block;width:100%;max-width:520px;margin:0 auto}
+.bi:hover rect{stroke:#e8b12f;stroke-width:4}
+.bi:focus-visible rect{stroke:#1f4f9c;stroke-width:5}
+.ph{background:#10151a;border-radius:30px;padding:7px;box-shadow:0 22px 44px #0000005c}
+.ph img{width:100%;border-radius:23px;background:#fff;aspect-ratio:9/18.4;object-fit:cover;object-position:top}
 .wave{position:relative;z-index:3;display:block;width:100%;height:40px;margin-bottom:-1px}
-.apps{position:relative;overflow:hidden;padding:28px 0 26px;scroll-margin-top:8px}
-.apps::after{content:"";position:absolute;right:-70px;top:70px;width:130px;height:150px;border-radius:50%;background:#f6e7b8;opacity:.5}
-.apps .wrap{position:relative;z-index:1;display:grid;grid-template-columns:220px minmax(0,1fr);gap:20px;align-items:start}
-.apps h2{font-size:25px;font-weight:800}
-.apps h2::after{content:"";display:block;width:52px;height:5px;background:var(--gold);margin-top:14px}
-.sky{width:250px;margin:26px 0 0 -24px;display:block}
-.cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.news{padding:6px 0 0;scroll-margin-top:12px}
+.news .wrap{display:flex}
+.news ul{list-style:none;margin:0;padding:6px 18px;display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));align-items:center;gap:0 18px;width:100%;background:#fff;border-radius:18px;box-shadow:0 6px 18px #1b2a2012}
+.news li:first-child{font-weight:800;color:var(--g)}
+.news a{display:flex;align-items:center;gap:8px;min-height:48px;text-decoration:none;font-size:14.5px}
+.news time{flex:none;font-size:12px;font-weight:700;color:var(--g);background:#e2ece3;border-radius:6px;padding:2px 7px}
+.news a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.apps{padding:30px 0 24px;scroll-margin-top:8px}
+.apps h2{font-size:25px;font-weight:800;margin-bottom:18px}
+.apps h2::after{content:"";display:block;width:52px;height:5px;background:var(--gold);margin-top:10px}
+.groups{display:grid;gap:18px}
+.grp h3{font-size:15px;color:var(--g);margin-bottom:8px}
+.grp ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .c{display:flex;align-items:center;gap:14px;height:100%;min-height:118px;padding:16px;border-radius:22px;background:var(--bg2);text-decoration:none;border:2px solid transparent;box-shadow:0 6px 18px #1b2a2014}
 .c img{width:62px;height:62px;border-radius:16px;background:#fff;flex:none}
 .c b{display:block;font-size:19px;line-height:1.3}
@@ -67,23 +71,50 @@ nav a.ask{color:var(--gold);font-weight:700;box-shadow:inset 0 -2px var(--gold)}
 .c[aria-current=true]{border-color:var(--ac)}
 .c:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
 .detail{padding:6px 0 22px;scroll-margin-top:12px}
-.panel{display:grid;grid-template-columns:300px minmax(0,1fr) 260px;gap:28px;align-items:center;background:var(--bg2);border-radius:28px;padding:0 34px;height:300px;margin-bottom:14px;overflow:hidden}
+.panel{display:grid;grid-template-columns:240px minmax(0,1fr) 300px;gap:26px;align-items:center;background:var(--bg2);border-radius:28px;padding:0 30px;min-height:440px;margin-bottom:14px;overflow:hidden}
+.panel.notry{grid-template-columns:300px minmax(0,1fr)}
 .js .panel{margin:0}
 .js .panel:not(.on){display:none}
-.shot{align-self:stretch;position:relative}
-.shot .ph{position:absolute;left:14px;top:22px;width:220px;transform:rotate(-7deg)}
-.txt{border-left:1px solid #0000001f;padding-left:28px}
+.shot{align-self:stretch;position:relative;min-height:300px}
+.shot .ph{position:absolute;left:8px;top:28px;width:212px;transform:rotate(-6deg)}
+.txt{padding:22px 0 22px 24px;border-left:1px solid #0000001f}
 .chip{display:inline-block;margin:0 0 10px;padding:5px 18px;border-radius:999px;background:var(--ac);color:#fff;font-weight:700;font-size:15px}
-.panel h3{font-size:25px;font-weight:800;margin-bottom:14px;text-wrap:balance}
-.panel ul{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:16px}
-.panel li{position:relative;padding-left:26px}
-.panel li::before{content:"✓";position:absolute;left:0;top:3px;width:18px;height:18px;border-radius:50%;background:var(--ac);color:#fff;font-size:12px;font-weight:800;line-height:18px;text-align:center}
-.gov{margin:10px 0 0;font-size:13px;color:var(--sub)}
-.go{display:flex;flex-direction:column;align-items:center;gap:10px}
-.gp{display:block;width:100%;max-width:240px}
-.web{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;max-width:220px;min-height:56px;border:1.5px solid #27332c;border-radius:999px;background:#fff;font-weight:700;text-decoration:none}
+.txt h3{font-size:24px;font-weight:800;margin-bottom:14px;text-wrap:balance}
+.txt ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.txt li{position:relative;padding-left:26px}
+.txt li::before{content:"✓";position:absolute;left:0;top:3px;width:18px;height:18px;border-radius:50%;background:var(--ac);color:#fff;font-size:12px;font-weight:800;line-height:18px;text-align:center}
+.price{margin:14px 0 0;font-size:14px;font-weight:700}
+.gov{margin:6px 0 0;font-size:13px;color:var(--sub)}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-top:12px}
+.gp{display:block;width:170px;margin-left:-10px}
+.web{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border:1.5px solid #27332c;border-radius:999px;background:#fff;font-weight:700;text-decoration:none;font-size:15px}
 .more{font-size:14px;color:var(--sub);min-height:32px;display:inline-flex;align-items:center}
-.ex{margin:8px 4px 0;font-size:12.5px;color:var(--sub);text-align:right}
+.try{background:#fff;border-radius:18px;padding:18px}
+.tk{margin:0;font-size:13px;font-weight:800;color:var(--ac);display:flex;justify-content:space-between}
+.tk i{font-style:normal;font-size:12px;color:var(--sub);background:#efeadf;border-radius:6px;padding:1px 8px}
+.try h4{margin:6px 0 12px;font-size:18px}
+.try .box{display:grid;gap:10px;font-size:14px}
+.try label{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.try input{width:140px;max-width:60%;min-height:40px;padding:0 10px;border:1px solid #cfcabb;border-radius:10px;font:inherit;text-align:right}
+.res{background:var(--bg2);border-radius:12px;padding:10px 12px}
+.res b{font-size:22px}
+.chips{display:flex;gap:6px}
+.chips button,.ans button{min-height:40px;border:1px solid #cfcabb;background:#fff;border-radius:10px;font:inherit;font-weight:700;color:var(--ink);cursor:pointer}
+.chips button{padding:0 16px;border-radius:999px}
+.chips button[aria-pressed=true]{background:var(--g);border-color:var(--g);color:#fff}
+.try ul.ex{list-style:none;margin:0;padding:0;text-align:left;font-size:13.5px}
+.ex li{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid #eee8da}
+.ex b{flex:none;color:#b5471f}
+.q{margin:0;text-align:center;font-weight:800;font-size:20px}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ans button.ok{background:#1d6b43;color:#fff}
+.ans button.no{background:#f4d4cc}
+.sm{margin:0;font-size:12.5px;color:var(--sub)}
+p.note{margin:8px 4px 0;font-size:12.5px;color:var(--sub);text-align:right}
+.story{padding:6px 0 24px}
+.story .wrap>div{background:#f3ead2;border-radius:24px;padding:28px 34px}
+.story h2{font-size:23px;margin-bottom:10px}
+.story p{margin:0;color:#3f4a43;max-width:640px}
 .soon{padding:4px 0 34px;scroll-margin-top:12px}
 .soon ul{list-style:none;margin:0;padding:10px 22px;display:flex;flex-wrap:wrap;justify-content:space-around;align-items:center;gap:4px 22px;background:#e2ece3;border-radius:18px}
 .soon li+li{border-left:1px solid #12452b33;padding-left:22px}
@@ -113,31 +144,32 @@ footer .cp,footer .tm{color:#9db4a6;font-size:12px;margin:4px 0 0}
  .f1 p{order:3;flex-basis:100%;border:0;padding:0}
  .f1 .ask{margin-left:auto}
  .tick{display:none}
- .hero{grid-template-columns:minmax(0,1fr);gap:8px;min-height:0}
- .fan{min-height:250px;height:250px}
- .fan .ph{max-width:132px;border-radius:20px;padding:5px}
- .fan .ph img{border-radius:16px}
- .fan .pb{max-width:142px}
- .apps .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero{grid-template-columns:minmax(0,1fr);gap:6px;min-height:0}
+ .barn{max-width:360px}
+ .news ul{grid-template-columns:minmax(0,1fr);padding:8px 16px}
+ .news li:first-child{padding:4px 0}
+ .news a{min-height:36px;font-size:14px}
+ .apps{padding-top:20px}
  .apps h2 br{display:none}
  .apps h2{font-size:21px}
- .sky{display:none}
- .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
- .c{flex-direction:column;align-items:flex-start;gap:8px;min-height:0;padding:14px;border-radius:18px}
- .c img{width:46px;height:46px;border-radius:12px}
- .c b{font-size:16px}
+ .groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .grp{display:flex;flex-direction:column}
+ .grp ul{grid-template-columns:minmax(0,1fr);grid-auto-rows:1fr;flex:1;gap:10px}
+ .c{flex-direction:column;align-items:flex-start;gap:8px;min-height:0;padding:13px;border-radius:18px}
+ .c img{width:44px;height:44px;border-radius:12px}
+ .c b{font-size:15.5px}
  .c small{font-size:13px}
- .panel{grid-template-columns:110px minmax(0,1fr);gap:14px;height:auto;padding:18px}
- .shot{align-self:start;height:200px;overflow:hidden}
- .shot .ph{left:0;top:6px;width:104px;border-radius:18px;padding:4px;box-shadow:0 10px 20px #0003}
+ .panel,.panel.notry{grid-template-columns:104px minmax(0,1fr);align-items:start;gap:14px;min-height:0;padding:18px}
+ .shot{grid-row:1/span 2;min-height:180px;height:180px;overflow:hidden}
+ .shot .ph{left:0;top:6px;width:98px;border-radius:18px;padding:4px;box-shadow:0 10px 20px #0003}
  .shot .ph img{border-radius:14px}
- .txt{border:0;padding:0}
- .panel h3{font-size:19px}
- .panel ul{font-size:14px}
- .go{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;justify-content:center}
- .gp{width:170px}
- .web{width:auto;min-height:46px;padding:0 18px}
- .more{width:100%;justify-content:center}
+ .txt{display:contents}
+ .txt .chip{grid-column:2;justify-self:start;align-self:end;margin:0}
+ .panel{grid-template-areas:none}
+ .txt h3{grid-column:2;align-self:start;font-size:19px;margin:0}
+ .txt ul,.price,.gov,.go,.try{grid-column:1/-1}
+ .price,.gov{margin:0}
+ .go{justify-content:center;margin:0}
 }
 @media(max-width:560px){
  nav a:not(.ask){display:none}
@@ -163,16 +195,31 @@ footer .cp,footer .tm{color:#9db4a6;font-size:12px;margin:4px 0 0}
 <div><h1><span>찾고, 적고, 정리하는 일을</span><span><em>앱으로 하나씩</em> 덜어 드립니다</span><svg class="tick" viewBox="0 0 34 32" aria-hidden="true"><path d="M5 4l3 16M29 12L18 26" stroke="#e8b12f" stroke-width="6" stroke-linecap="round" fill="none"/></svg></h1>
 <p>일상과 업무에 필요한 기능을<br>곳간링크가 직접 만들어 갑니다.</p>
 <a class="look" href="#apps">앱 둘러보기 <span aria-hidden="true">→</span></a></div>
-<div class="fan"><div class="ph pa"><img src="shots/bid.jpg" alt="입찰AI 화면(예시)" width="540" height="1169"></div><div class="ph pb"><img src="shots/note.jpg" alt="업무노트 화면(예시)" width="540" height="1169"></div><div class="ph pc"><img src="shots/near.jpg" alt="Korea Near Me 화면" width="540" height="960"></div></div>
+<div><svg class="barn" viewBox="0 0 520 440" role="group" aria-label="곳간 안에 든 곳간링크 앱 여섯 개"><ellipse cx="262" cy="226" rx="252" ry="204" fill="#fff" opacity=".07"/><ellipse cx="260" cy="408" rx="246" ry="26" fill="#0a2a1a"/><path d="M92 176L260 78l168 98v226H92z" fill="#c98f4e"/><path d="M116 176v226" stroke="#a97138" stroke-width="2"/><path d="M142 176v226" stroke="#a97138" stroke-width="2"/><path d="M168 176v226" stroke="#a97138" stroke-width="2"/><path d="M194 176v226" stroke="#a97138" stroke-width="2"/><path d="M220 176v226" stroke="#a97138" stroke-width="2"/><path d="M246 176v226" stroke="#a97138" stroke-width="2"/><path d="M272 176v226" stroke="#a97138" stroke-width="2"/><path d="M298 176v226" stroke="#a97138" stroke-width="2"/><path d="M324 176v226" stroke="#a97138" stroke-width="2"/><path d="M350 176v226" stroke="#a97138" stroke-width="2"/><path d="M376 176v226" stroke="#a97138" stroke-width="2"/><path d="M402 176v226" stroke="#a97138" stroke-width="2"/><path d="M260 26C200 96 122 140 34 170l22 34c80-24 148-62 204-112 56 50 124 88 204 112l22-34C398 140 320 96 260 26z" fill="#47565c"/><path d="M260 26C200 96 122 140 34 170l8 13C130 152 204 108 260 46c56 62 130 106 218 137l8-13C398 140 320 96 260 26z" fill="#74868d"/><circle cx="233" cy="93" r="7" fill="#2f3b40"/><circle cx="287" cy="93" r="7" fill="#2f3b40"/><circle cx="206" cy="110" r="7" fill="#2f3b40"/><circle cx="314" cy="110" r="7" fill="#2f3b40"/><circle cx="179" cy="127" r="7" fill="#2f3b40"/><circle cx="341" cy="127" r="7" fill="#2f3b40"/><circle cx="152" cy="144" r="7" fill="#2f3b40"/><circle cx="368" cy="144" r="7" fill="#2f3b40"/><circle cx="125" cy="161" r="7" fill="#2f3b40"/><circle cx="395" cy="161" r="7" fill="#2f3b40"/><circle cx="98" cy="178" r="7" fill="#2f3b40"/><circle cx="422" cy="178" r="7" fill="#2f3b40"/><circle cx="71" cy="195" r="7" fill="#2f3b40"/><circle cx="449" cy="195" r="7" fill="#2f3b40"/><circle cx="260" cy="30" r="13" fill="#2f3b40"/><rect x="190" y="112" width="140" height="44" rx="8" fill="#fbe9bd" stroke="#7a4b22" stroke-width="5"/><text x="260" y="143" text-anchor="middle" font-size="26" font-weight="800" fill="#3b2410">곳간링크</text><rect x="128" y="190" width="264" height="212" rx="6" fill="#5b3717"/><rect x="138" y="200" width="244" height="202" fill="#ffe7ae"/><path d="M128 190L74 204v208l54-10z" fill="#a9682f" stroke="#5b3717" stroke-width="5"/><path d="M392 190l54 14v208l-54-10z" fill="#a9682f" stroke="#5b3717" stroke-width="5"/><path d="M86 230l30-6v150l-30 6zM434 230l-30-6v150l30 6z" fill="none" stroke="#7a4b22" stroke-width="4"/><circle cx="117" cy="300" r="5" fill="#f1c662"/><circle cx="403" cy="300" r="5" fill="#f1c662"/><a href="#bid" class="bi" data-app="bid" aria-label="입찰AI"><title>입찰AI</title><rect x="152" y="224" width="64" height="64" rx="15" fill="#fff" stroke="#00000022"/><clipPath id="k0"><rect x="152" y="224" width="64" height="64" rx="15"/></clipPath><image href="shots/i-bid.png" x="152" y="224" width="64" height="64" clip-path="url(#k0)"/></a><a href="#note" class="bi" data-app="note" aria-label="업무노트"><title>업무노트</title><rect x="228" y="224" width="64" height="64" rx="15" fill="#fff" stroke="#00000022"/><clipPath id="k1"><rect x="228" y="224" width="64" height="64" rx="15"/></clipPath><image href="shots/i-note.png" x="228" y="224" width="64" height="64" clip-path="url(#k1)"/></a><a href="#jiwon" class="bi" data-app="jiwon" aria-label="정부 지원사업 찾기"><title>정부 지원사업 찾기</title><rect x="304" y="224" width="64" height="64" rx="15" fill="#fff" stroke="#00000022"/><clipPath id="k2"><rect x="304" y="224" width="64" height="64" rx="15"/></clipPath><image href="shots/i-jiwon.png" x="304" y="224" width="64" height="64" clip-path="url(#k2)"/></a><a href="#asset" class="bi" data-app="asset" aria-label="곳간링크 자산"><title>곳간링크 자산</title><rect x="152" y="308" width="64" height="64" rx="15" fill="#fff" stroke="#00000022"/><clipPath id="k3"><rect x="152" y="308" width="64" height="64" rx="15"/></clipPath><image href="shots/i-asset.png" x="152" y="308" width="64" height="64" clip-path="url(#k3)"/></a><a href="#near" class="bi" data-app="near" aria-label="Korea Near Me"><title>Korea Near Me</title><rect x="228" y="308" width="64" height="64" rx="15" fill="#fff" stroke="#00000022"/><clipPath id="k4"><rect x="228" y="308" width="64" height="64" rx="15"/></clipPath><image href="shots/i-near.png" x="228" y="308" width="64" height="64" clip-path="url(#k4)"/></a><a href="#study" class="bi" data-app="study" aria-label="별빛공부"><title>별빛공부</title><rect x="304" y="308" width="64" height="64" rx="15" fill="#fff" stroke="#00000022"/><clipPath id="k5"><rect x="304" y="308" width="64" height="64" rx="15"/></clipPath><image href="shots/i-study.png" x="304" y="308" width="64" height="64" clip-path="url(#k5)"/></a><path d="M138 300h244M138 384h244" stroke="#8a5a2b" stroke-width="8"/><g transform="translate(58 330) scale(1.05)"><path d="M-22 0C-48 18-44 62-24 76h48C44 62 48 18 22 0z" fill="#8a4b2a"/><ellipse cy="0" rx="28" ry="9" fill="#5e2f18"/><path d="M-34 30q34 14 68 0" stroke="#b97a4f" stroke-width="4" fill="none"/></g><g transform="translate(96 368) scale(.62)"><path d="M-22 0C-48 18-44 62-24 76h48C44 62 48 18 22 0z" fill="#8a4b2a"/><ellipse cy="0" rx="28" ry="9" fill="#5e2f18"/><path d="M-34 30q34 14 68 0" stroke="#b97a4f" stroke-width="4" fill="none"/></g><g transform="translate(462 338) scale(.95)"><path d="M-22 0C-48 18-44 62-24 76h48C44 62 48 18 22 0z" fill="#8a4b2a"/><ellipse cy="0" rx="28" ry="9" fill="#5e2f18"/><path d="M-34 30q34 14 68 0" stroke="#b97a4f" stroke-width="4" fill="none"/></g><path d="M30 414q-4-22-18-28 20 2 20 20 4-24 22-28-12 14-14 36z" fill="#4f9a66"/><path d="M140 414q-4-22-18-28 20 2 20 20 4-24 22-28-12 14-14 36z" fill="#4f9a66"/><path d="M488 414q-4-22-18-28 20 2 20 20 4-24 22-28-12 14-14 36z" fill="#4f9a66"/></svg></div>
 </div>
 <svg class="wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26C180 4 420 0 640 14s400 16 560 6V40H0z" fill="#faf8f3"/></svg>
 </div>
 <main>
+<section class="news" aria-label="새소식"><div class="wrap"><ul><li>새소식</li><li><a href="https://jiwon.gotganlink.com/"><time>12.19</time><span>정부 지원사업 찾기를 열었어요</span></a></li><li><a href="#study"><time>12.18</time><span>별빛공부를 홈페이지에 추가했어요</span></a></li><li><a href="apps/bid.html"><time>12.18</time><span>입찰AI, Google Play에서 받으세요</span></a></li></ul></div></section>
 <section class="apps" id="apps"><div class="wrap">
-<div><h2>필요한 순간,<br> 다양한 곳간링크 앱</h2><svg class="sky" viewBox="0 0 260 150" aria-hidden="true"><circle cx="40" cy="80" r="62" fill="#e3eef4"/><path d="M0 130c40-30 80-30 120-8s90 2 140 12v16H0z" fill="#cfe0d4"/><g fill="#b9cbd8"><rect x="150" y="92" width="14" height="40"/><rect x="167" y="80" width="12" height="52"/><rect x="182" y="100" width="18" height="32"/><rect x="203" y="88" width="10" height="44"/></g><path d="M112 132c8-30 34-30 46 0z" fill="#9dbfa9"/><path d="M135 12v26" stroke="#8aa3b5" stroke-width="2"/><rect x="129" y="38" width="12" height="16" rx="4" fill="#8aa3b5"/><path d="M132 54h6l3 58h-12z" fill="#a9bcc9"/><g fill="#6f9c80"><circle cx="34" cy="108" r="15"/><circle cx="52" cy="118" r="10"/><circle cx="234" cy="124" r="11"/></g><path d="M34 112v26M234 128v14" stroke="#5c7d66" stroke-width="3"/><path d="M0 138c70-14 180 8 260-4v16H0z" fill="#b5d0bd"/></svg></div>
-<ul class="cards"><li><a class="c" href="#bid" data-app="bid" style="--ac:#1f4f9c;--bg2:#e6eefb"><img src="shots/i-bid.png" alt="" width="62" height="62"><span><b>입찰AI</b><small>조건에 맞는 입찰 공고만<br>모아 보기</small></span></a></li><li><a class="c" href="#note" data-app="note" style="--ac:#c4532b;--bg2:#fbeade"><img src="shots/i-note.png" alt="" width="62" height="62"><span><b>업무노트</b><small>거래처 방문 기록과<br>다음 할 일</small></span></a></li><li><a class="c" href="#jiwon" data-app="jiwon" style="--ac:#14452f;--bg2:#eef0ee"><img src="shots/i-jiwon.png" alt="" width="62" height="62"><span><b>정부 지원사업 찾기</b><small>지원사업 공고 검색<br>(정부 기관 아님)</small></span></a></li><li><a class="c" href="#asset" data-app="asset" style="--ac:#22344d;--bg2:#e4e8ee"><img src="shots/i-asset.png" alt="" width="62" height="62"><span><b>곳간링크 자산</b><small>예금·주식·코인을<br>한 장에</small></span></a></li><li><a class="c" href="#near" data-app="near" style="--ac:#2866c4;--bg2:#e4eefc"><img src="shots/i-near.png" alt="" width="62" height="62"><span><b>Korea Near Me</b><small>한국 여행자를 위한<br>10개 언어 지도</small></span></a></li><li><a class="c" href="#study" data-app="study" style="--ac:#5a3fb5;--bg2:#ece6fb"><img src="shots/i-study.png" alt="" width="62" height="62"><span><b>별빛공부</b><small>문제를 풀며<br>몬스터 물리치기</small></span></a></li></ul>
+<h2>필요한 순간,<br> 다양한 곳간링크 앱</h2>
+<div class="groups"><div class="grp"><h3>일과 사업</h3><ul><li><a class="c" href="#bid" data-app="bid" style="--ac:#1f4f9c;--bg2:#e6eefb"><img src="shots/i-bid.png" alt="" width="62" height="62"><span><b>입찰AI</b><small>조건에 맞는 입찰 공고만<br>모아 보기</small></span></a></li><li><a class="c" href="#note" data-app="note" style="--ac:#c4532b;--bg2:#fbeade"><img src="shots/i-note.png" alt="" width="62" height="62"><span><b>업무노트</b><small>거래처 방문 기록과<br>다음 할 일</small></span></a></li><li><a class="c" href="#jiwon" data-app="jiwon" style="--ac:#14452f;--bg2:#eef0ee"><img src="shots/i-jiwon.png" alt="" width="62" height="62"><span><b>정부 지원사업 찾기</b><small>지원사업 공고 검색<br>(정부 기관 아님)</small></span></a></li></ul></div><div class="grp"><h3>생활과 배움</h3><ul><li><a class="c" href="#asset" data-app="asset" style="--ac:#22344d;--bg2:#e4e8ee"><img src="shots/i-asset.png" alt="" width="62" height="62"><span><b>곳간링크 자산</b><small>예금·주식·코인을<br>한 장에</small></span></a></li><li><a class="c" href="#near" data-app="near" style="--ac:#2866c4;--bg2:#e4eefc"><img src="shots/i-near.png" alt="" width="62" height="62"><span><b>Korea Near Me</b><small>한국 여행자를 위한<br>10개 언어 지도</small></span></a></li><li><a class="c" href="#study" data-app="study" style="--ac:#5a3fb5;--bg2:#ece6fb"><img src="shots/i-study.png" alt="" width="62" height="62"><span><b>별빛공부</b><small>문제를 풀며<br>몬스터 물리치기</small></span></a></li></ul></div></div>
 </div></section>
-<section class="detail" id="detail" aria-label="고른 앱 설명"><div class="wrap" aria-live="polite"><article class="panel" id="p-bid" data-app="bid" style="--ac:#1f4f9c;--bg2:#e6eefb"><div class="shot"><div class="ph "><img src="shots/bid.jpg" alt="입찰AI 대시보드 화면(예시)" width="540" height="1169" loading="lazy"></div></div><div class="txt"><p class="chip">입찰AI</p><h3>나라장터 공고, 우리 회사에 맞는 것만</h3><ul><li>관심키워드·지역·면허에 맞는 공고만 모아 보기</li><li>예상 경쟁과 하한미달 위험 확인</li><li>새 공고·투찰 마감·개찰 결과 휴대폰 알림</li></ul></div><div class="go"><a class="gp" href="https://play.google.com/store/apps/details?id=kr.gotganlink.bid"><img src="img/google-play-ko.png" alt="Google Play에서 다운로드" width="646" height="250"></a><a class="web" href="https://bid.gotganlink.com/"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg> 웹에서 시작하기</a><a class="more" href="apps/bid.html">입찰AI 자세히 보기 →</a></div></article><article class="panel" id="p-note" data-app="note" style="--ac:#c4532b;--bg2:#fbeade"><div class="shot"><div class="ph "><img src="shots/note.jpg" alt="업무노트 거래처 목록 화면(예시)" width="540" height="1169" loading="lazy"></div></div><div class="txt"><p class="chip">업무노트</p><h3>다음에 누구를 찾아갈지, 휴대폰이 기억합니다</h3><ul><li>거래처별 방문 기록을 한 화면에</li><li>해야 할 일과 다음 방문 정리</li><li>휴대폰과 PC에서 같은 기록</li></ul></div><div class="go"><a class="gp" href="https://play.google.com/store/apps/details?id=com.sanjifresh.gotganlink.worknote"><img src="img/google-play-ko.png" alt="Google Play에서 다운로드" width="646" height="250"></a><a class="web" href="https://note.gotganlink.com/"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg> 웹에서 시작하기</a><a class="more" href="apps/note.html">업무노트 자세히 보기 →</a></div></article><article class="panel" id="p-jiwon" data-app="jiwon" style="--ac:#14452f;--bg2:#eef0ee"><div class="shot"><div class="ph "><img src="shots/jiwon.jpg" alt="정부 지원사업 찾기 공고 목록 화면(예시)" width="540" height="1169" loading="lazy"></div></div><div class="txt"><p class="chip">정부 지원사업 찾기</p><h3>지원사업 공고를 마감일 순으로</h3><ul><li>지역·분야·업력·업종으로 골라 보기</li><li>낱말로 검색하고 공고 원문으로 바로 가기</li><li>로그인하면 내 사업 정보에 맞는 공고 모아 보기</li></ul><p class="gov">민간 서비스이며 정부 기관이 아닙니다. 공고 출처: 기업마당</p></div><div class="go"><a class="web" href="https://jiwon.gotganlink.com/"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg> 웹에서 시작하기</a></div></article><article class="panel" id="p-asset" data-app="asset" style="--ac:#22344d;--bg2:#e4e8ee"><div class="shot"><div class="ph "><img src="shots/asset.jpg" alt="곳간링크 자산 자산 현황 화면(예시)" width="540" height="1169" loading="lazy"></div></div><div class="txt"><p class="chip">곳간링크 자산</p><h3>흩어진 예금·주식·코인을 한 장에</h3><ul><li>예금, 주식, 코인을 한 화면에서</li><li>AI가 자산 현황을 쉽게 설명</li><li>원할 때 계정과 데이터 삭제</li></ul></div><div class="go"><a class="web" href="https://asset.gotganlink.com/"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg> 웹에서 시작하기</a><a class="more" href="apps/asset.html">곳간링크 자산 자세히 보기 →</a></div></article><article class="panel" id="p-near" data-app="near" style="--ac:#2866c4;--bg2:#e4eefc"><div class="shot"><div class="ph "><img src="shots/near.jpg" alt="Korea Near Me 지도 화면(예시)" width="540" height="960" loading="lazy"></div></div><div class="txt"><p class="chip">Korea Near Me</p><h3>한국 여행 중 필요한 곳, 10개 언어 지도로</h3><ul><li>10개 언어 지원</li><li>화장실·병원·약국·숙소 지도</li><li>112·119·1330 긴급 전화 바로 연결</li></ul></div><div class="go"><a class="gp" href="https://play.google.com/store/apps/details?id=kr.gotganlink.nearme"><img src="img/google-play-ko.png" alt="Google Play에서 다운로드" width="646" height="250"></a><a class="web" href="https://near.gotganlink.com/"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg> 웹에서 시작하기</a><a class="more" href="apps/near.html">Korea Near Me 자세히 보기 →</a></div></article><article class="panel" id="p-study" data-app="study" style="--ac:#5a3fb5;--bg2:#ece6fb"><div class="shot"><div class="ph "><img src="shots/study.jpg" alt="별빛공부 첫 화면(예시)" width="540" height="1075" loading="lazy"></div></div><div class="txt"><p class="chip">별빛공부</p><h3>문제를 풀어 몬스터를 물리치는 초등 공부 게임</h3><ul><li>학년에 맞는 문제와 틀린 문제 다시 풀기</li><li>출석·미션·도감으로 매일 이어지는 공부</li><li>보호자 화면에서 학습 기록 확인(선택)</li></ul></div><div class="go"><a class="gp" href="https://play.google.com/store/apps/details?id=kr.gotganlink.study"><img src="img/google-play-ko.png" alt="Google Play에서 다운로드" width="646" height="250"></a><a class="web" href="https://study.gotganlink.com/"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg> 웹에서 시작하기</a></div></article><p class="ex">화면 속 자료는 예시이며 실제 화면과 다를 수 있습니다.</p></div></section>
+<section class="detail" id="detail" aria-label="고른 앱 설명"><div class="wrap"><article class="panel" id="p-bid" data-app="bid" style="--ac:#1f4f9c;--bg2:#e6eefb"><div class="shot"><div class="ph "><img src="shots/bid.jpg" alt="입찰AI 대시보드 화면(예시)" width="540" height="1169" loading="lazy"></div></div><div class="txt"><p class="chip">입찰AI</p><h3>나라장터 공고, 우리 회사에 맞는 것만</h3><ul><li>관심키워드·지역·면허에 맞는 공고만 모아 보기</li><li>예상 경쟁과 하한미달 위험 확인</li><li>새 공고·투찰 마감·개찰 결과 휴대폰 알림</li></ul><p class="price">무료: 공고 검색·개찰결과, AI 하루 1회(월 10회까지) · 유료: AI 이용권(Google Play 앱에서 구매)</p><div class="go"><a class="gp" href="https://play.google.com/store/apps/details?id=kr.gotganlink.bid"><img src="img/google-play-ko.png" alt="Google Play에서 다운로드" width="646" height="250"></a><a class="web" href="https://bid.gotganlink.com/"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg> 웹에서 시작하기</a><a class="more" href="apps/bid.html">입찰AI 자세히 보기 →</a></div></div><div class="try"><p class="tk">10초 체험 <i>예시</i></p><h4>하한선, 바로 계산해 보기</h4><div class="box">
+<label class="f"><span>기초금액(원)</span><input id="tBase" inputmode="numeric" value="100,000,000" aria-label="기초금액"></label>
+<label class="f"><span>낙찰하한율(%)</span><input id="tRate" inputmode="decimal" value="89.745" aria-label="낙찰하한율"></label>
+<div class="res" aria-live="polite"><span style="display:block;font-size:13px">하한선 금액</span><b id="tOut" style="margin-left:0">89,745,000원</b></div>
+<p class="sm">공고문에 적힌 낙찰하한율이 먼저입니다. 예시 계산입니다. 실제 하한선은 공고의 예정가격·평가 기준에 따라 달라요.</p>
+</div></div></article><article class="panel notry" id="p-note" data-app="note" style="--ac:#c4532b;--bg2:#fbeade"><div class="shot"><div class="ph "><img src="shots/note.jpg" alt="업무노트 거래처 목록 화면(예시)" width="540" height="1169" loading="lazy"></div></div><div class="txt"><p class="chip">업무노트</p><h3>다음에 누구를 찾아갈지, 휴대폰이 기억합니다</h3><ul><li>거래처별 방문 기록을 한 화면에</li><li>해야 할 일과 다음 방문 정리</li><li>휴대폰과 PC에서 같은 기록</li></ul><p class="price">유료 기능 없음(현재)</p><div class="go"><a class="gp" href="https://play.google.com/store/apps/details?id=com.sanjifresh.gotganlink.worknote"><img src="img/google-play-ko.png" alt="Google Play에서 다운로드" width="646" height="250"></a><a class="web" href="https://note.gotganlink.com/"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg> 웹에서 시작하기</a><a class="more" href="apps/note.html">업무노트 자세히 보기 →</a></div></div></article><article class="panel" id="p-jiwon" data-app="jiwon" style="--ac:#14452f;--bg2:#eef0ee"><div class="shot"><div class="ph "><img src="shots/jiwon.jpg" alt="정부 지원사업 찾기 공고 목록 화면(예시)" width="540" height="1169" loading="lazy"></div></div><div class="txt"><p class="chip">정부 지원사업 찾기</p><h3>지원사업 공고를 마감일 순으로</h3><ul><li>지역·분야·업력·업종으로 골라 보기</li><li>낱말로 검색하고 공고 원문으로 바로 가기</li><li>로그인하면 내 사업 정보에 맞는 공고 모아 보기</li></ul><p class="price">공고 검색 무료 · 로그인 없이 사용</p><p class="gov">민간 서비스이며 정부 기관이 아닙니다. 공고 출처: 기업마당</p><div class="go"><a class="web" href="https://jiwon.gotganlink.com/"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg> 웹에서 시작하기</a></div></div><div class="try"><p class="tk">10초 체험 <i>예시</i></p><h4>우리 지역 공고만 보기</h4><div class="box">
+<div class="chips" id="tReg"><button type="button" aria-pressed="true" data-r="서울">서울</button><button type="button" aria-pressed="false" data-r="경기">경기</button><button type="button" aria-pressed="false" data-r="부산">부산</button></div>
+<ul class="ex" id="tList"></ul>
+</div></div></article><article class="panel notry" id="p-asset" data-app="asset" style="--ac:#22344d;--bg2:#e4e8ee"><div class="shot"><div class="ph "><img src="shots/asset.jpg" alt="곳간링크 자산 자산 현황 화면(예시)" width="540" height="1169" loading="lazy"></div></div><div class="txt"><p class="chip">곳간링크 자산</p><h3>흩어진 예금·주식·코인을 한 장에</h3><ul><li>예금, 주식, 코인을 한 화면에서</li><li>AI가 자산 현황을 쉽게 설명</li><li>원할 때 계정과 데이터 삭제</li></ul><p class="price">전부 무료 · 로그인 없이 시작</p><div class="go"><a class="web" href="https://asset.gotganlink.com/"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg> 웹에서 시작하기</a><a class="more" href="apps/asset.html">곳간링크 자산 자세히 보기 →</a></div></div></article><article class="panel notry" id="p-near" data-app="near" style="--ac:#2866c4;--bg2:#e4eefc"><div class="shot"><div class="ph "><img src="shots/near.jpg" alt="Korea Near Me 지도 화면(예시)" width="540" height="960" loading="lazy"></div></div><div class="txt"><p class="chip">Korea Near Me</p><h3>한국 여행 중 필요한 곳, 10개 언어 지도로</h3><ul><li>10개 언어 지원</li><li>화장실·병원·약국·숙소 지도</li><li>112·119·1330 긴급 전화 바로 연결</li></ul><p class="price">전부 무료 · 가입 없이 사용</p><div class="go"><a class="gp" href="https://play.google.com/store/apps/details?id=kr.gotganlink.nearme"><img src="img/google-play-ko.png" alt="Google Play에서 다운로드" width="646" height="250"></a><a class="web" href="https://near.gotganlink.com/"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg> 웹에서 시작하기</a><a class="more" href="apps/near.html">Korea Near Me 자세히 보기 →</a></div></div></article><article class="panel" id="p-study" data-app="study" style="--ac:#5a3fb5;--bg2:#ece6fb"><div class="shot"><div class="ph "><img src="shots/study.jpg" alt="별빛공부 첫 화면(예시)" width="540" height="1075" loading="lazy"></div></div><div class="txt"><p class="chip">별빛공부</p><h3>문제를 풀어 몬스터를 물리치는 초등 공부 게임</h3><ul><li>학년에 맞는 문제와 틀린 문제 다시 풀기</li><li>출석·미션·도감으로 매일 이어지는 공부</li><li>보호자 화면에서 학습 기록 확인(선택)</li></ul><p class="price">광고·결제·회원가입 없음</p><div class="go"><a class="gp" href="https://play.google.com/store/apps/details?id=kr.gotganlink.study"><img src="img/google-play-ko.png" alt="Google Play에서 다운로드" width="646" height="250"></a><a class="web" href="https://study.gotganlink.com/"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg> 웹에서 시작하기</a></div></div><div class="try"><p class="tk">10초 체험 <i>예시</i></p><h4>문제 1개 풀어 보기</h4><div class="box">
+<p class="q">3/4 + 1/8 = ?</p>
+<div class="ans" id="tAns"><button type="button">4/12</button><button type="button" data-ok="1">7/8</button><button type="button">4/8</button><button type="button">1/2</button></div>
+<p class="sm" id="tMsg" aria-live="polite">맞히면 몬스터에게 별 공격!</p>
+</div></div></article><p class="note">화면 속 자료는 예시이며 실제 화면과 다를 수 있습니다.</p></div></section>
+<section class="story" aria-label="곳간링크 이야기"><div class="wrap"><div><h2>곳간에 필요한 것을 채워 두듯</h2>
+<p>매일 쓰는 정보를 한곳에 모아 두는 곳, 그래서 이름이 곳간링크입니다. 큰 회사의 기능 목록보다, 오늘 한 번 덜 찾아보게 만드는 일에 집중합니다.</p></div></div></section>
 <section class="soon" id="order" aria-label="준비 중인 서비스"><div class="wrap"><ul>
 <li><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>준비 중인 서비스</li><li id="workshop"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>앱 공방</li><li id="agency"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v11M7 9l5-5 5 5M5 20h14"/></svg><a href="agency/">구글 플레이 앱 등록</a></li><li id="data"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg><a href="apps/data.html">곳간링크 데이터</a></li>
 </ul></div></section>
@@ -197,11 +244,23 @@ footer .cp,footer .tm{color:#9db4a6;font-size:12px;margin:4px 0 0}
 var ids=[].map.call(document.querySelectorAll('.panel'),function(p){return p.dataset.app});
 function pick(k){[].forEach.call(document.querySelectorAll('.panel'),function(p){p.classList.toggle('on',p.dataset.app===k)});
 [].forEach.call(document.querySelectorAll('.c'),function(c){c.setAttribute('aria-current',c.dataset.app===k?'true':'false')})}
-[].forEach.call(document.querySelectorAll('.c'),function(c){c.addEventListener('click',function(e){e.preventDefault();pick(c.dataset.app);history.replaceState(null,'','#'+c.dataset.app);
-var r=document.getElementById('detail').getBoundingClientRect();if(r.bottom>innerHeight||r.top<0)document.getElementById('detail').scrollIntoView({block:'nearest'})})});
+[].forEach.call(document.querySelectorAll('.c,.bi'),function(c){c.addEventListener('click',function(e){e.preventDefault();pick(c.getAttribute('data-app'));history.replaceState(null,'','#'+c.getAttribute('data-app'));
+var r=document.getElementById('detail').getBoundingClientRect();if(c.classList.contains('bi')||r.top>innerHeight-200||r.top<0)document.getElementById('detail').scrollIntoView({block:'nearest'})})});
 function fromHash(go){var k=location.hash.slice(1);if(ids.indexOf(k)<0)return false;pick(k);if(go)document.getElementById('detail').scrollIntoView();return true}
 addEventListener('hashchange',function(){fromHash(true)});
 if(!fromHash(true))pick('bid')})();
+(function(){
+var b=document.getElementById('tBase'),r=document.getElementById('tRate'),o=document.getElementById('tOut');
+function num(v){return parseFloat(String(v).replace(/[^0-9.]/g,''))||0}
+function calc(){var v=Math.floor(num(b.value)*num(r.value)/100);o.textContent=v.toLocaleString('ko-KR')+'원'}
+b.addEventListener('input',function(){var n=String(b.value).replace(/[^0-9]/g,'');b.value=n?Number(n).toLocaleString('ko-KR'):'';calc()});r.addEventListener('input',calc);
+var ex={'서울':['소상공인 경영 개선 지원(예시)','D-3','온라인 판로 지원(예시)','D-9','시설 개선 지원(예시)','D-14'],'경기':['창업 초기 사업화 지원(예시)','D-5','수출 바우처(예시)','D-11','고용 환경 개선(예시)','D-20'],'부산':['지역 특화 제품 판로(예시)','D-2','스마트 상점 지원(예시)','D-8','청년 창업 공간(예시)','D-17']};
+var L=document.getElementById('tList'),R=document.getElementById('tReg');
+function show(k){var a=ex[k],h='';for(var i=0;i<a.length;i+=2)h+='<li><span>'+a[i]+'</span><b>'+a[i+1]+'</b></li>';L.innerHTML=h}
+R.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;[].forEach.call(R.children,function(c){c.setAttribute('aria-pressed',c===t?'true':'false')});show(t.dataset.r)});show('서울');
+var A=document.getElementById('tAns'),M=document.getElementById('tMsg');
+A.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;[].forEach.call(A.children,function(c){c.className=''});if(t.dataset.ok){t.className='ok';M.textContent='정답! 몬스터에게 별 공격 ✦'}else{t.className='no';M.textContent='아쉬워요. 분모를 8로 맞춰 보세요.'}});
+})();
 </script>
 </body>
 </html>
