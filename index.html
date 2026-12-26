@@ -300,6 +300,12 @@ footer .pol li a{padding:0 15px;font-size:14px}
 .make ul.pts li::before{content:"· ";color:var(--g2);font-weight:800}
 .make .btns{margin-top:auto}
 @media(max-width:860px){.grp{padding:32px 0 20px}.make{padding:40px 0 44px}.make .three{grid-template-columns:minmax(0,1fr);gap:16px}.make .art{height:140px}.make .art img{width:84px;height:84px}}
+
+/* 디자인 1·5·6 (12/26) */
+.try .tc>.btn{align-self:flex-start}
+.app .btns .btn.ln[href^="apps/"]{border:0;background:none;padding:0 6px;color:var(--g2);text-decoration:underline;text-underline-offset:4px}
+.newsm{background:var(--g);color:#fff;overflow:hidden}
+.newsm .wrap{padding-top:24px}
 </style>
 </head>
 <body>
@@ -346,6 +352,8 @@ footer .pol li a{padding:0 15px;font-size:14px}
 <li><a href="#order"><img class="ic" src="shots/i-data.png" alt="" width="56" height="56"><span><b>곳간링크 데이터<i>준비 중</i></b><small>농산물 수입원가 · 농산물 시세 · 축제 · 개업·폐업 · 병원·약국</small></span></a></li>
 </ul></div>
 </div></section>
+
+<script>(function(){var n=document.getElementById('news'),s=document.querySelector('.sum');if(!n||!s||!window.matchMedia)return;var home=n.parentNode,mq=matchMedia('(max-width:860px)'),box=document.createElement('div'),w=document.createElement('div');box.className='newsm';w.className='wrap';box.appendChild(w);function go(){if(mq.matches){s.parentNode.insertBefore(box,s.nextSibling);w.appendChild(n)}else{home.appendChild(n);if(box.parentNode)box.parentNode.removeChild(box)}}go();if(mq.addEventListener)mq.addEventListener('change',go);else mq.addListener(go)})();</script>
 
 <main id="apps">
 <div class="grp"><div class="wrap"><h2>바로 쓰는 앱</h2><p>휴대폰에 내려받거나 웹에서 바로 쓰는 앱입니다.</p></div></div>
