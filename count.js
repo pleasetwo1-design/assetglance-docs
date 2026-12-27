@@ -1,7 +1,8 @@
 /* 곳간링크 방문 수 세기(외부 분석 도구 없음).
    넣는 법: <script src="https://gotganlink.com/count.js" data-app="앱이름" defer></script>
    보내는 것: 앱 이름, 종류(visit·return·use), 들어온 곳 분류, 우리 시험인지. 서버는 날짜별 합계만 남깁니다.
-   보내지 않는 것: 기기 번호, 주소 전체, 검색어, 계정. 마지막으로 연 날짜는 이 기기에만 둡니다.
+   보내지 않는 것: 기기 번호, 주소 전체, 검색어, 계정, 날짜. 손님 기기에는 마지막으로 연 날짜 하나만 둡니다.
+   '추적 안 함'이나 GPC를 켠 브라우저에서는 보내지도 저장하지도 않습니다.
    우리 기기 표시: https://gotganlink.com/our.html  /  한 번만 시험으로: 주소에 ?nocount */
 (function () {
   'use strict';
@@ -9,9 +10,10 @@
   var URL_ = 'https://klelhueyneigfkmankcn.supabase.co/rest/v1/rpc/gg_count';
   var KEY = 'sb_publishable_hhkxVSZ6nx06vwa-WFswoQ_6QlCIQ5w'; // 공개용 키(다른 앱 화면에도 있는 값)
   var APPS = ['home', 'radar', 'bid', 'jiwon', 'data', 'note', 'study', 'asset', 'near'];
-  var USE_MAX = 30; // 한 기기가 하루에 보내는 '사용' 상한
+  var USE_MAX = 30, used = 0; // 화면을 한 번 열어 둔 동안 보내는 '사용' 상한(기기에 적지 않음)
   var me = document.currentScript, app = me && me.getAttribute('data-app');
   var gg = window.gg = { use: function () {}, isOur: function () { return false; } };
+  if (navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl === true) return;
   if (APPS.indexOf(app) < 0) return;
   // 실제 주소에서만 셉니다(개발용 localhost·미리보기 제외). 앱 안에 담긴 화면은 data-native="1"
   if (!/(^|\.)gotganlink\.com$/.test(location.hostname) && me.getAttribute('data-native') !== '1') return;
@@ -61,8 +63,7 @@
     if (/(^|\.)(youtube\.com|youtu\.be)$/.test(h)) return 'youtube';
     return 'other';
   }
-  var from = get('sessionStorage', 'gg_src');
-  if (!from) { from = src(); set('sessionStorage', 'gg_src', from); }
+  var from = src();
 
   function send(kind) {
     try {
@@ -82,9 +83,7 @@
   }
   gg.isOur = our;
   gg.use = function () {
-    var d = day(), k = 'gg_use_' + app, v = (get('localStorage', k) || '').split('|'), n = v[0] === d ? +v[1] || 0 : 0;
-    if (n >= USE_MAX || !set('localStorage', k, d + '|' + (n + 1))) return;
-    send('use');
+    if (used++ < USE_MAX) send('use');
   };
   var sel = me.getAttribute('data-use');
   if (sel) document.addEventListener('click', function (e) {
