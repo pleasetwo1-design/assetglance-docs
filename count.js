@@ -3,6 +3,9 @@
    보내는 것: 앱 이름, 종류(visit·return·use), 들어온 곳 분류, 우리 시험인지. 서버는 날짜별 합계만 남깁니다.
    보내지 않는 것: 기기 번호, 주소 전체, 검색어, 계정, 날짜. 손님 기기에는 마지막으로 연 날짜 하나만 둡니다.
    '추적 안 함'이나 GPC를 켠 브라우저에서는 보내지도 저장하지도 않습니다.
+   저장 안 하는 방식: data-nostore="1" 을 붙이면 기기에 저장하지도, 저장된 값을 읽지도 않습니다(쿠키 포함).
+     열 때 visit 한 번과 use만 보내고, 들어온 곳은 utm_source만, 시험은 주소의 ?nocount만 봅니다.
+     니얼미는 이 파일의 지문(integrity)을 적어 두므로, 이 파일을 고치면 니얼미의 integrity와 ?v= 도 함께 바꿔야 합니다.
    우리 기기 표시: https://gotganlink.com/our.html  /  한 번만 시험으로: 주소에 ?nocount */
 (function () {
   'use strict';
@@ -12,6 +15,7 @@
   var APPS = ['home', 'radar', 'bid', 'jiwon', 'data', 'note', 'study', 'asset', 'near'];
   var USE_MAX = 30, used = 0; // 화면을 한 번 열어 둔 동안 보내는 '사용' 상한(기기에 적지 않음)
   var me = document.currentScript, app = me && me.getAttribute('data-app');
+  var nostore = !!me && me.getAttribute('data-nostore') === '1';
   var gg = window.gg = { use: function () {}, isOur: function () { return false; } };
   if (navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl === true) return;
   if (APPS.indexOf(app) < 0) return;
@@ -35,9 +39,9 @@
     }
     return get('localStorage', 'gg_our') === '1';
   }
-  if (/[?&]nocount\b/.test(location.search)) set('sessionStorage', 'gg_nocount', '1');
+  if (!nostore && /[?&]nocount\b/.test(location.search)) set('sessionStorage', 'gg_nocount', '1');
   var once = /[?&]nocount\b/.test(location.search);
-  function test() { return !!(navigator.webdriver || /HeadlessChrome/.test(ua) || once || get('sessionStorage', 'gg_nocount') || our()); }
+  function test() { if (nostore) return once; return !!(navigator.webdriver || /HeadlessChrome/.test(ua) || once || get('sessionStorage', 'gg_nocount') || our()); }
 
   function name(s) {
     s = (s || '').toLowerCase();
@@ -50,6 +54,7 @@
     var u = '', h = '';
     try { u = new URLSearchParams(location.search).get('utm_source') || ''; } catch (e) {}
     if (u) return name(u) || (/^(google|naver|daum|bing)$/i.test(u) ? 'search' : /^(home|gotganlink)$/i.test(u) ? 'home' : 'other');
+    if (nostore) return 'direct';
     var r = document.referrer || '';
     if (!r) return 'direct';
     var a = /^android-app:\/\/([^\/]+)/.exec(r);
@@ -81,7 +86,7 @@
     send('visit');
     if (last) send('return');
   }
-  gg.isOur = our;
+  if (!nostore) gg.isOur = our;
   gg.use = function () {
     if (used++ < USE_MAX) send('use');
   };
@@ -89,6 +94,7 @@
   if (sel) document.addEventListener('click', function (e) {
     try { if (e.target.closest && e.target.closest(sel)) gg.use(); } catch (x) {}
   }, true);
+  if (nostore) { send('visit'); return; } // 한 화면에서 한 번, 저장 없음
   // 화면을 닫지 않고 다음 날 다시 볼 때도 셉니다
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') visit(); });
   if (window.requestIdleCallback) requestIdleCallback(visit, { timeout: 3000 }); else setTimeout(visit, 300);
