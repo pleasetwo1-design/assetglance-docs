@@ -137,9 +137,8 @@ header nav .cta{background:var(--gold);color:var(--g);font-weight:700;opacity:1;
 a.stage{transition:transform .15s}a.stage:hover{transform:translateY(-3px)}
 .stage .ph{position:static;width:min(260px,62%);transform:none}
 
-.band{position:relative;color:#fff;background:var(--g) center/cover no-repeat}
-.band::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d2e1ef2 0%,#0d2e1ecc 55%,#0d2e1e40 100%)}
-.band .wrap{position:relative;padding:80px 20px;max-width:1160px}
+.band{color:#fff;background:var(--g)}
+.band .wrap{padding:44px 20px;max-width:1160px}
 .band h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;max-width:16em}
 .band p{font-size:18px;opacity:.9;max-width:32em;margin:16px 0 0}
 
@@ -305,17 +304,12 @@ footer .pol li a{padding:0 15px;font-size:14px}
 @media(max-width:860px){.grp{padding:32px 0 20px}.make{padding:40px 0 44px}.make .three{grid-template-columns:minmax(0,1fr);gap:16px}.make .art{height:140px}.make .art img{width:84px;height:84px}}
 
 .hero .wrap{padding-bottom:48px}
-.hero .barn{width:100%;height:auto;border-radius:24px;display:block}
 .newsband{background:var(--g);color:#fff;border-top:1px solid #ffffff22}
 .newsband .wrap{max-width:720px;margin:0 auto;padding:32px 20px 0}
 @media(max-width:860px){.hero .wrap{padding-bottom:28px}header nav a.keep{display:inline-flex!important;font-size:14px;padding:8px}}
-.barnbox{position:relative;isolation:isolate}.barnbox .slot{position:absolute;aspect-ratio:1;display:block;border-radius:18%;filter:drop-shadow(0 3px 3px #3b1d0066) drop-shadow(0 9px 10px #3b1d0040)}
-.barnbox .slot img,.barnbox .slot svg{display:block;width:100%;height:100%;border-radius:18%;object-fit:cover}
-.barnbox .slot.back{background:#fff;filter:brightness(.9) drop-shadow(0 3px 4px #3b1d0055)}
-.barnbox .slot:hover,.barnbox .slot:focus-visible{filter:brightness(1.06) drop-shadow(0 6px 8px #3b1d0066)}
 .newsband{overflow:hidden}
 .hero .wrap{padding-bottom:28px}
-.nline{grid-column:1/-1;display:flex;align-items:center;gap:12px;background:#ffffff12;border:1px solid #ffffff26;border-radius:14px;padding:6px 8px 6px 18px;min-width:0;margin-top:16px}
+.nline{grid-column:1/-1;display:flex;align-items:center;gap:12px;background:#0d2e1ee6;border:1px solid #ffffff26;border-radius:14px;padding:6px 8px 6px 18px;min-width:0;margin-top:16px}
 .nline b{font-size:14px;color:var(--gold);flex:none}
 .nline .nl{flex:1;min-width:0}
 .nline .ni{display:none;align-items:center;gap:10px;color:#fff;text-decoration:none;min-height:40px;font-size:15px}
@@ -323,6 +317,27 @@ footer .pol li a{padding:0 15px;font-size:14px}
 .nline em{flex:none;font-style:normal;font-size:12px;font-weight:700;border:1px solid #ffffff55;border-radius:99px;padding:1px 9px}
 .nline button{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid #ffffff44;background:none;color:#fff;cursor:pointer}
 @media(max-width:860px){.hero .wrap{padding-bottom:20px}.nline{margin-top:4px;flex-wrap:wrap;gap:4px 8px;padding:8px 8px 8px 14px}.nline b{flex:1}.nline .nl{order:3;flex:1 0 100%}.nline .ni{font-size:14px;gap:8px}}
+
+/* 첫 화면 곳간 그림 (12/29): 글자 쪽은 초록으로 덮어 그림이 늦어도 읽힘 */
+.hero{position:relative}
+.hero .wrap>div{position:relative;z-index:2}
+.scene{display:block;overflow:hidden;z-index:1}
+.scene img{position:absolute;max-width:none}
+.scene::after{content:"";position:absolute;inset:-1px}
+@media(min-width:861px){
+ .hero{--w:min(79.2vw,1340px)}
+ .hero .wrap{grid-template-columns:minmax(0,1fr);min-height:calc(var(--w)*.579);align-content:space-between}
+ .hero .wrap>div:first-child{max-width:min(500px,44vw)}
+ .scene{position:absolute;top:0;right:0;bottom:0;width:var(--w)}
+ .scene img{width:100%;height:100%;object-fit:cover;object-position:50% 48%}
+ .scene::after{background:linear-gradient(90deg,#12452b 8%,#12452bf0 24%,#12452bd0 32%,#12452b00 52%)}
+}
+@media(max-width:860px){
+ .scene{position:relative;height:max(461px,66.67vw);margin:-56px -20px -12px}
+ .scene img{top:0;height:100%;width:max(691px,100%);left:min(0px,100% - 691px)}
+ .scene::after{background:linear-gradient(180deg,#12452b,#12452b00 30%,#12452b00 93%,#12452b)}
+}
+@media(max-width:480px){.scene img{width:481px;left:max(-85px,100% - 481px)}}
 </style>
 <script src="/count.js" data-app="home" data-use='a[href*="play.google.com"],a[href*=".gotganlink.com/"]' defer></script>
 </head>
@@ -339,7 +354,7 @@ footer .pol li a{padding:0 15px;font-size:14px}
 <div class="btns"><a class="btn y" href="#apps">앱 둘러보기</a><a class="btn o" href="trust.html#contact">도입·제휴 문의</a></div>
 </div>
 
-<div class="barnbox"><img class="barn" src="img/barn-empty.jpg" width="943" height="630" alt="곳간링크 곳간 그림"><a class="slot back" href="#order" aria-label="앱 공방 (준비 중)" style="left:35.31%;top:42.70%;width:8.48%;transform:rotate(-6deg);z-index:1"><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="7" y="13" width="24" height="9" rx="4" fill="#c9c1ad"/><rect x="11" y="28" width="20" height="9" rx="4" fill="#1d6b43"/><rect x="34" y="9" width="17" height="38" rx="4" fill="#16231b"/><rect x="36" y="12" width="13" height="32" rx="2" fill="#fff"/><rect x="38" y="36" width="9" height="4" rx="2" fill="#e0a526"/></svg></a><a class="slot back" href="#data" aria-label="곳간링크 데이터 (준비 중)" style="left:46.02%;top:40.63%;width:8.48%;transform:rotate(3deg);z-index:2"><img src="shots/i-data.png" alt=""></a><a class="slot back" href="#order" aria-label="구글 플레이 앱 등록 (준비 중)" style="left:56.73%;top:43.02%;width:8.48%;transform:rotate(7deg);z-index:3"><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="9" y="9" width="21" height="38" rx="5" fill="#16231b"/><rect x="11" y="12" width="17" height="32" rx="3" fill="#fff"/><rect x="15" y="22" width="9" height="9" rx="3" fill="#1d6b43"/><path d="M33 28h13m-5-6l6 6-6 6" fill="none" stroke="#e0a526" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="slot" href="#bid" aria-label="공공입찰서랍" style="left:35.42%;top:51.75%;width:9.12%;transform:rotate(-5deg);z-index:10"><img src="shots/i-bid.png" alt=""></a><a class="slot" href="#note" aria-label="업무노트" style="left:45.49%;top:50.00%;width:9.12%;transform:rotate(3deg);z-index:11"><img src="shots/i-note.png" alt=""></a><a class="slot" href="#asset" aria-label="곳간링크 자산" style="left:55.67%;top:51.90%;width:9.12%;transform:rotate(6deg);z-index:12"><img src="shots/i-asset.png" alt=""></a><a class="slot" href="#near" aria-label="Korea Near Me" style="left:33.72%;top:62.06%;width:8.91%;transform:rotate(4deg);z-index:13"><img src="shots/i-near.png" alt=""></a><a class="slot" href="#study" aria-label="별빛공부" style="left:43.80%;top:60.79%;width:9.54%;transform:rotate(-3deg);z-index:14"><img src="shots/i-study.png" alt=""></a><a class="slot" href="#jiwon" aria-label="정부 지원사업 찾기" style="left:54.93%;top:62.22%;width:8.91%;transform:rotate(-6deg);z-index:15"><img src="shots/i-jiwon.png" alt=""></a></div>
+<picture class="scene"><source media="(max-width:480px)" srcset="img/hero-m.webp" width="962" height="922"><img src="img/hero.webp" width="1536" height="1024" alt="" fetchpriority="high"></picture>
 <div class="nline" id="nline"><b>새소식</b><div class="nl"><a class="ni on" href="https://jiwon.gotganlink.com/"><em>새 서비스</em><span>정부 지원사업 찾기를 열었어요</span></a><a class="ni" href="#study"><em>새 앱</em><span>별빛공부를 홈페이지에 추가했어요</span></a><a class="ni" href="apps/bid.html"><em>업데이트</em><span>입찰AI가 공공입찰서랍으로 이름을 바꿨습니다</span></a><a class="ni" href="apps/note.html"><em>업데이트</em><span>업무노트 휴대폰 화면 새 단장</span></a><a class="ni" href="apps/asset.html"><em>앱 소개</em><span>흩어진 자산을 한눈에</span></a></div><button type="button" data-d="-1" aria-label="이전 소식">←</button><button type="button" data-d="1" aria-label="다음 소식">→</button></div>
 </div></section>
 
@@ -496,7 +511,7 @@ footer .pol li a{padding:0 15px;font-size:14px}
 </div></section>
 
 
-<section class="band" data-bg="img/hero.webp"><div class="wrap">
+<section class="band"><div class="wrap">
 <h2>곳간에 필요한 것을 채워 두듯</h2>
 <p>매일 쓰는 정보를 한곳에 모아 두는 곳, 그래서 이름이 곳간링크입니다. 큰 회사의 기능 목록보다, 오늘 한 번 덜 찾아보게 만드는 일에 집중합니다.</p>
 </div></section>
@@ -519,7 +534,6 @@ footer .pol li a{padding:0 15px;font-size:14px}
 </dl>
 <p class="cp">© 2026 산지프레시 (SANJI FRESH). 곳간링크는 산지프레시의 앱 브랜드입니다.</p>
 </div></footer>
-<script>(function(){var els=document.querySelectorAll('[data-bg]');function go(e){e.style.backgroundImage='url('+e.getAttribute('data-bg')+')'}if(!('IntersectionObserver'in window)){els.forEach(go);return}var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){go(x.target);io.unobserve(x.target)}})},{rootMargin:'400px'});els.forEach(function(e){io.observe(e)})})();</script>
 <script>
 (function(){var d=document.getElementById('deck');if(!d)return;var box=document.getElementById('news'),c=[].slice.call(d.querySelectorAll('.card')),bars=document.getElementById('dots'),cnt=document.getElementById('nCnt'),i=0,t=null,DUR=5000,still=matchMedia('(prefers-reduced-motion: reduce)').matches,hold=false;
 box.style.setProperty('--dur',DUR+'ms');
