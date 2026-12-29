@@ -338,6 +338,24 @@ footer .pol li a{padding:0 15px;font-size:14px}
  .scene::after{background:linear-gradient(180deg,#12452b,#12452b00 30%,#12452b00 93%,#12452b)}
 }
 @media(max-width:480px){.scene img{width:481px;left:max(-85px,100% - 481px)}}
+/* 넓은 화면(12/29): 낮은 첫 화면, 큰 그림, 새소식은 왼쪽 */
+@media(min-width:1000px){
+ .hero{--h:min(43vw,580px);--w:calc(var(--h)*1.737)}
+ .hero .wrap{min-height:var(--h);grid-template-rows:1fr auto;align-content:stretch;padding-top:44px;padding-bottom:24px}
+ .hero .wrap>div:first-child{align-self:center}
+ .scene{right:max(0px,calc(50% - 800px))}
+ .scene img{object-position:50% 50%}
+ .scene::after{background:
+  linear-gradient(90deg,#12452b 0%,#12452bd9 8%,#12452b99 16%,#12452b55 24%,#12452b22 32%,#12452b00 42%),
+  linear-gradient(0deg,#12452b 0%,#12452b80 5%,#12452b00 14%)}
+ .nline{justify-self:start;width:min(500px,44vw);margin-top:20px}
+}
+@media(min-width:1601px){
+ .scene::after{background:
+  linear-gradient(90deg,#12452b 0%,#12452bd9 8%,#12452b99 16%,#12452b55 24%,#12452b22 32%,#12452b00 42%),
+  linear-gradient(270deg,#12452b 0%,#12452b80 3%,#12452b00 9%),
+  linear-gradient(0deg,#12452b 0%,#12452b80 5%,#12452b00 14%)}
+}
 </style>
 <script src="/count.js" data-app="home" data-use='a[href*="play.google.com"],a[href*=".gotganlink.com/"]' defer></script>
 </head>
@@ -354,7 +372,7 @@ footer .pol li a{padding:0 15px;font-size:14px}
 <div class="btns"><a class="btn y" href="#apps">앱 둘러보기</a><a class="btn o" href="trust.html#contact">도입·제휴 문의</a></div>
 </div>
 
-<picture class="scene"><source media="(max-width:480px)" srcset="img/hero-m.webp" width="962" height="922"><img src="img/hero.webp" width="1536" height="1024" alt="" fetchpriority="high"></picture>
+<picture class="scene"><source media="(max-width:480px)" srcset="img/hero-m.webp" width="962" height="922"><source media="(min-width:1000px)" srcset="img/hero-wide.webp" width="1536" height="884"><img src="img/hero.webp" width="1536" height="1024" alt="" fetchpriority="high"></picture>
 <div class="nline" id="nline"><b>새소식</b><div class="nl"><a class="ni on" href="https://jiwon.gotganlink.com/"><em>새 서비스</em><span>정부 지원사업 찾기를 열었어요</span></a><a class="ni" href="#study"><em>새 앱</em><span>별빛공부를 홈페이지에 추가했어요</span></a><a class="ni" href="apps/bid.html"><em>업데이트</em><span>입찰AI, Google Play에서 받으세요</span></a><a class="ni" href="apps/note.html"><em>업데이트</em><span>업무노트 휴대폰 화면 새 단장</span></a><a class="ni" href="apps/asset.html"><em>앱 소개</em><span>흩어진 자산을 한눈에</span></a></div><button type="button" data-d="-1" aria-label="이전 소식">←</button><button type="button" data-d="1" aria-label="다음 소식">→</button></div>
 </div></section>
 
