@@ -187,7 +187,9 @@ dialog p{text-align:center} dialog small{display:block;text-align:center;color:#
  .tx{padding:78px 16px 0!important}.tx h1{font-size:34px!important;line-height:1.2!important}.tx p{margin-top:6px!important;font-size:15px!important}.tx .bar{display:none}
  .hero>.pic{height:150px!important;object-position:70% 58%!important;margin-top:0!important}
  #works{padding-top:4px!important}#works h2{font-size:22px!important;margin:6px 0 10px!important;padding-left:4px!important}
- .tile{height:148px!important}.tile .art{width:74%!important;left:auto!important;right:0!important}
+ .tile{height:148px!important}.tile .art{width:77%!important;left:auto!important;right:-1%!important;bottom:-4px!important}
+ /* 그림에 함께 들어 있는 카드 테두리가 비치지 않게 왼쪽도 바탕으로 흐림 */
+ .tile .art{-webkit-mask-image:linear-gradient(transparent,#000 30%),linear-gradient(90deg,transparent,#000 34%)!important;mask-image:linear-gradient(transparent,#000 30%),linear-gradient(90deg,transparent,#000 34%)!important;-webkit-mask-composite:source-in!important;mask-composite:intersect!important}
 }
 </style><style>@media(max-width:600px){#soon .w,#ask .w{padding-left:4px!important;padding-right:4px!important}#ways h2{padding-left:4px}#next .w{padding-left:4px;padding-right:4px}}</style>
 </head><body>
